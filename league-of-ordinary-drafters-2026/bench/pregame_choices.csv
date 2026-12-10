@@ -10,11 +10,6 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 1,Marvin Mims Jr.,Chris Rodriguez Jr.,4.86,7.54,0.0,2.3,false,false,false,false,true,,false,false,false,false,,false,false,false
 1,Malik Washington,Chris Rodriguez Jr.,8.22,7.54,6.3,2.3,true,true,false,false,false,,true,false,false,false,,false,false,true
 1,Tyjae Spears,Chris Rodriguez Jr.,9.61,7.54,4.4,2.3,true,true,false,false,false,,false,false,false,false,,false,false,true
-2,TreVeyon Henderson,Elic Ayomanor,9.54,3.06,13.6,8.9,true,true,false,true,true,true,false,false,true,false,,false,false,true
-2,Malik Washington,Elic Ayomanor,9.26,3.06,8.7,8.9,false,true,false,false,true,false,false,false,false,false,true,false,false,true
-2,Tyjae Spears,Elic Ayomanor,7.67,3.06,9.0,8.9,true,true,false,false,false,false,false,false,false,false,false,false,false,false
-2,J.K. Dobbins,Elic Ayomanor,12.88,3.06,3.6,8.9,false,true,false,true,true,false,false,false,false,false,false,false,false,false
-2,Kyle Williams,Elic Ayomanor,3.16,3.06,2.0,8.9,false,true,false,true,true,false,false,false,true,false,false,false,false,false
 2,Isaac TeSlaa,Elic Ayomanor,3.95,3.06,4.6,8.9,false,true,false,true,true,true,false,false,false,false,true,false,false,true
 2,Tory Horton,Elic Ayomanor,2.12,3.06,0.0,8.9,false,false,false,true,true,false,true,false,true,false,,false,false,false
 2,Ray Davis,Elic Ayomanor,4.26,3.06,0.0,8.9,false,true,false,true,true,false,false,false,false,false,false,false,false,false
@@ -22,6 +17,13 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 2,Josh Cameron,Elic Ayomanor,1.48,3.06,0.0,8.9,false,false,false,true,true,false,false,false,false,false,false,false,false,false
 2,Chris Rodriguez Jr.,Elic Ayomanor,6.58,3.06,1.3,8.9,false,true,false,true,true,true,false,false,false,false,false,false,false,false
 2,Keon Coleman,Elic Ayomanor,3.1,3.06,12.3,8.9,true,true,false,true,true,true,false,false,false,false,false,false,false,true
+2,TreVeyon Henderson,Elic Ayomanor,9.54,3.06,13.6,8.9,true,true,false,true,true,true,false,false,true,false,,false,false,true
+2,Malik Washington,Elic Ayomanor,9.26,3.06,8.7,8.9,false,true,false,false,true,false,false,false,false,false,true,false,false,true
+2,Tyjae Spears,Elic Ayomanor,7.67,3.06,9.0,8.9,true,true,false,false,false,false,false,false,false,false,false,false,false,false
+2,J.K. Dobbins,Elic Ayomanor,12.88,3.06,3.6,8.9,false,true,false,true,true,false,false,false,false,false,false,false,false,false
+2,Kyle Williams,Elic Ayomanor,3.16,3.06,2.0,8.9,false,true,false,true,true,false,false,false,true,false,false,false,false,false
+3,Ray Davis,Keon Coleman,2.38,6.75,0.0,4.7,false,false,false,false,false,false,false,false,false,true,false,false,false,false
+3,Tyjae Spears,Keon Coleman,7.5,6.75,0.5,4.7,false,true,false,false,false,false,false,false,false,true,false,false,false,false
 3,Chris Rodriguez Jr.,Keon Coleman,4.76,6.75,9.7,4.7,true,false,false,false,false,false,false,false,false,true,false,false,false,false
 3,Elic Ayomanor,Keon Coleman,4.38,6.75,2.1,4.7,false,false,false,false,false,false,false,false,false,true,false,false,false,true
 3,Tory Horton,Keon Coleman,3.58,6.75,7.8,4.7,true,false,false,true,false,false,false,false,false,true,false,false,false,false
@@ -31,8 +33,6 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 3,Jack Bech,Keon Coleman,5.08,6.75,0.0,4.7,false,false,false,false,false,false,true,false,false,true,false,false,false,false
 3,Isaac TeSlaa,Keon Coleman,4.48,6.75,9.6,4.7,true,false,false,false,false,false,true,false,false,true,true,false,false,false
 3,Kyle Williams,Keon Coleman,3.16,6.75,4.4,4.7,false,false,false,false,false,false,false,false,false,true,false,false,false,false
-3,Ray Davis,Keon Coleman,2.38,6.75,0.0,4.7,false,false,false,false,false,false,false,false,false,true,false,false,false,false
-3,Tyjae Spears,Keon Coleman,7.5,6.75,0.5,4.7,false,true,false,false,false,false,false,false,false,true,false,false,false,false
 4,Elic Ayomanor,Ryan Flournoy,5.88,8.17,3.2,7.7,false,false,false,false,false,false,false,,false,false,true,false,false,false
 4,Keon Coleman,Ryan Flournoy,4.82,8.17,23.6,7.7,true,false,true,true,true,false,false,,false,false,false,false,false,true
 4,Tyjae Spears,Ryan Flournoy,7.99,8.17,1.6,7.7,false,false,false,false,false,false,false,,false,false,false,false,false,false
@@ -43,6 +43,9 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 4,Isaac TeSlaa,Ryan Flournoy,4.45,8.17,13.5,7.7,true,false,false,true,true,false,false,,false,false,false,false,false,true
 4,J.K. Dobbins,Ryan Flournoy,8.19,8.17,7.2,7.7,false,true,false,false,false,false,false,,false,false,false,false,false,false
 4,Josh Cameron,Ryan Flournoy,3.73,8.17,6.2,7.7,false,false,false,true,true,false,false,,false,false,false,false,false,false
+5,Konata Mumpfield,Mike Gesicki,1.98,9.7,0.0,7.9,false,false,true,false,true,false,true,,true,false,false,false,false,false
+5,Josh Cameron,Mike Gesicki,3.37,9.7,7.3,7.9,false,false,true,true,false,false,false,,false,false,false,false,false,false
+5,Ryan Flournoy,Mike Gesicki,8.33,9.7,12.0,7.9,true,false,true,true,true,false,true,,false,false,true,false,false,true
 5,Elic Ayomanor,Mike Gesicki,5.33,9.7,2.7,7.9,false,false,true,false,false,true,false,,false,false,false,false,false,true
 5,Chris Rodriguez Jr.,Mike Gesicki,5.39,9.7,2.1,7.9,false,false,true,true,false,false,false,,false,false,false,false,false,false
 5,George Holani,Mike Gesicki,7.08,9.7,5.1,7.9,false,false,true,false,true,false,false,,false,false,false,false,false,false
@@ -50,9 +53,7 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 5,Tyjae Spears,Mike Gesicki,7.52,9.7,9.8,7.9,true,false,true,false,false,false,false,,false,false,false,false,false,true
 5,J.K. Dobbins,Mike Gesicki,9.12,9.7,15.4,7.9,true,false,false,false,false,false,true,,false,false,false,false,false,true
 5,Isaac TeSlaa,Mike Gesicki,6.25,9.7,0.0,7.9,false,false,false,false,true,false,true,,false,false,true,false,false,false
-5,Konata Mumpfield,Mike Gesicki,1.98,9.7,0.0,7.9,false,false,true,false,true,false,true,,true,false,false,false,false,false
-5,Josh Cameron,Mike Gesicki,3.37,9.7,7.3,7.9,false,false,true,true,false,false,false,,false,false,false,false,false,false
-5,Ryan Flournoy,Mike Gesicki,8.33,9.7,12.0,7.9,true,false,true,true,true,false,true,,false,false,true,false,false,true
+6,TreVeyon Henderson,Josh Cameron,5.89,3.52,3.0,0.0,true,true,false,true,true,false,false,,false,false,false,false,false,false
 6,Kyle Williams,Josh Cameron,2.22,3.52,2.2,0.0,true,false,false,true,true,false,false,,false,false,true,false,false,false
 6,Chris Rodriguez Jr.,Josh Cameron,4.04,3.52,5.5,0.0,true,true,false,false,false,false,false,,false,false,false,false,false,false
 6,George Holani,Josh Cameron,6.03,3.52,8.0,0.0,true,true,false,false,false,false,false,,false,false,true,false,false,true
@@ -60,15 +61,14 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 6,Tyjae Spears,Josh Cameron,8.75,3.52,1.8,0.0,true,true,false,false,true,false,false,,false,false,true,false,false,false
 6,Tory Horton,Josh Cameron,3.29,3.52,2.3,0.0,true,false,false,false,false,false,false,,false,false,false,false,false,false
 6,Elic Ayomanor,Josh Cameron,6.09,3.52,1.3,0.0,true,true,false,false,true,false,false,,false,false,true,false,false,true
-6,TreVeyon Henderson,Josh Cameron,5.89,3.52,3.0,0.0,true,true,false,true,true,false,false,,false,false,false,false,false,false
-7,Tory Horton,Ryan Flournoy,3.42,7.01,0.0,11.0,false,false,true,false,false,false,false,,true,false,false,false,false,false
-7,Jahan Dotson,Ryan Flournoy,6.04,7.01,1.6,11.0,false,false,true,false,true,false,false,,false,false,false,false,false,false
-7,Josh Cuevas,Darius Cooper,2.18,9.58,6.5,2.7,true,false,false,true,true,true,false,,false,false,false,false,false,false
-7,Elic Ayomanor,Ryan Flournoy,6.77,7.01,7.4,11.0,false,false,true,false,false,false,false,,false,false,false,false,false,true
 7,Gunnar Helm,Darius Cooper,7.01,9.58,6.9,2.7,true,false,false,true,false,false,false,,false,false,true,false,false,false
 7,George Holani,TreVeyon Henderson,7.12,6.94,3.3,4.3,false,true,true,true,false,true,false,,true,false,true,false,false,true
 7,Daniel Jones,Darius Cooper,11.41,9.58,3.62,2.7,true,true,false,false,false,false,true,,false,false,true,false,false,true
 7,Kyle Williams,Ryan Flournoy,4.78,7.01,0.0,11.0,false,false,false,false,true,false,false,,false,false,false,false,false,false
+7,Tory Horton,Ryan Flournoy,3.42,7.01,0.0,11.0,false,false,true,false,false,false,false,,true,false,false,false,false,false
+7,Jahan Dotson,Ryan Flournoy,6.04,7.01,1.6,11.0,false,false,true,false,true,false,false,,false,false,false,false,false,false
+7,Josh Cuevas,Darius Cooper,2.18,9.58,6.5,2.7,true,false,false,true,true,true,false,,false,false,false,false,false,false
+7,Elic Ayomanor,Ryan Flournoy,6.77,7.01,7.4,11.0,false,false,true,false,false,false,false,,false,false,false,false,false,true
 7,Isaac TeSlaa,Ryan Flournoy,4.66,7.01,2.0,11.0,false,false,true,false,true,false,true,,true,false,,false,false,false
 8,Isaac TeSlaa,Keon Coleman,3.63,8.27,0.0,1.4,false,false,false,false,false,false,true,,false,false,,false,false,false
 8,Gunnar Helm,Keon Coleman,8.08,8.27,17.1,1.4,true,false,false,false,false,true,false,,false,false,,false,false,false
@@ -82,10 +82,6 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 8,Josh Cameron,Keon Coleman,4.62,8.27,0.0,1.4,false,false,false,true,false,false,false,,false,false,,false,false,false
 8,Jack Bech,Keon Coleman,3.12,8.27,0.0,1.4,false,false,false,false,false,false,false,,false,false,,false,false,false
 8,Darius Cooper,Keon Coleman,7.95,8.27,3.9,1.4,true,false,false,false,false,false,false,,false,false,,false,false,true
-9,Jack Bech,Darius Cooper,3.88,8.6,1.9,4.5,false,false,false,false,true,false,false,,false,false,false,false,false,false
-9,George Holani,Darius Cooper,3.31,8.6,0.0,4.5,false,false,false,true,true,false,false,,false,false,false,false,false,false
-9,Daniel Jones,J.J. McCarthy,17.0,15.86,12.3,7.28,true,true,true,false,true,true,false,,false,false,,false,false,true
-9,Keon Coleman,Darius Cooper,8.09,8.6,4.7,4.5,true,false,false,true,true,false,true,,true,false,false,false,false,false
 9,Joe Fagnano,J.J. McCarthy,10.61,15.86,-0.3,7.28,false,false,true,false,true,false,false,,false,false,,false,false,true
 9,Jahan Dotson,Darius Cooper,8.62,8.6,3.6,4.5,false,true,false,false,true,true,true,,false,false,false,false,false,false
 9,Tory Horton,Darius Cooper,6.62,8.6,4.2,4.5,false,false,false,true,true,true,false,,false,false,false,false,false,false
@@ -94,6 +90,10 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 9,Josh Cameron,Darius Cooper,3.63,8.6,1.6,4.5,false,false,false,true,true,true,false,,false,false,false,false,false,false
 9,Kevin Coleman Jr.,Darius Cooper,2.86,8.6,1.6,4.5,false,false,false,false,true,true,false,,false,false,false,false,false,false
 9,Isaac TeSlaa,Darius Cooper,4.54,8.6,1.9,4.5,false,false,false,true,true,false,false,,false,false,false,false,false,false
+9,Jack Bech,Darius Cooper,3.88,8.6,1.9,4.5,false,false,false,false,true,false,false,,false,false,false,false,false,false
+9,George Holani,Darius Cooper,3.31,8.6,0.0,4.5,false,false,false,true,true,false,false,,false,false,false,false,false,false
+9,Daniel Jones,J.J. McCarthy,17.0,15.86,12.3,7.28,true,true,true,false,true,true,false,,false,false,,false,false,true
+9,Keon Coleman,Darius Cooper,8.09,8.6,4.7,4.5,true,false,false,true,true,false,true,,true,false,false,false,false,false
 10,Isaac TeSlaa,Josh Cameron,4.11,4.42,9.9,15.7,false,false,true,false,true,false,true,,false,false,true,false,false,true
 10,Elic Ayomanor,Josh Cameron,9.01,4.42,12.9,15.7,false,true,true,false,false,false,false,,true,false,,false,false,true
 10,Ryan Flournoy,Josh Cameron,8.95,4.42,19.1,15.7,true,true,true,false,true,false,true,,false,false,true,false,false,true
@@ -118,14 +118,14 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 11,Gunnar Helm,Keon Coleman,9.59,9.19,4.4,3.7,true,true,false,false,true,true,true,,false,false,true,false,false,false
 11,Darius Cooper,Malik Washington,3.7,8.92,9.9,7.1,true,false,true,true,false,false,false,,true,false,,false,false,true
 11,Jack Bech,Malik Washington,5.42,8.92,22.8,7.1,true,false,false,true,false,false,false,,false,false,false,false,false,false
-12,Gunnar Helm,Xavier Worthy,6.86,5.02,7.0,0.0,true,true,false,false,true,false,false,,true,false,true,false,false,true
-12,Gavin Bartholomew,Xavier Worthy,2.32,5.02,0.0,0.0,false,false,true,true,false,false,true,,true,false,false,false,false,false
-12,Kyle McCord,Xavier Worthy,14.84,5.02,11.82,0.0,true,true,true,false,false,true,false,,true,false,true,false,false,true
 12,Darius Cooper,Xavier Worthy,2.94,5.02,2.4,0.0,true,false,false,false,true,true,true,,false,false,true,false,false,true
 12,Isaac TeSlaa,Xavier Worthy,4.27,5.02,0.0,0.0,false,false,true,true,true,false,true,,false,false,false,false,false,false
 12,Keon Coleman,Xavier Worthy,6.28,5.02,0.0,0.0,false,true,true,true,false,false,false,,false,false,true,false,false,false
 12,Elic Ayomanor,Xavier Worthy,6.65,5.02,10.8,0.0,true,true,false,false,true,false,false,,true,false,false,false,false,false
 12,Kaleb Johnson,Xavier Worthy,6.29,5.02,4.2,0.0,true,true,false,true,false,false,true,,true,false,,false,false,false
+12,Gunnar Helm,Xavier Worthy,6.86,5.02,7.0,0.0,true,true,false,false,true,false,false,,true,false,true,false,false,true
+12,Gavin Bartholomew,Xavier Worthy,2.32,5.02,0.0,0.0,false,false,true,true,false,false,true,,true,false,false,false,false,false
+12,Kyle McCord,Xavier Worthy,14.84,5.02,11.82,0.0,true,true,true,false,false,true,false,,true,false,true,false,false,true
 13,Ryan Flournoy,Xavier Worthy,8.23,5.6,7.3,8.5,false,true,false,false,true,false,false,,true,false,false,false,false,true
 13,Gavin Bartholomew,Darius Cooper,2.22,5.84,1.5,11.0,false,false,true,true,true,false,true,,false,false,false,false,false,false
 13,Isaac TeSlaa,Xavier Worthy,3.52,5.6,10.8,8.5,true,false,false,true,true,true,false,,true,false,false,false,false,true
