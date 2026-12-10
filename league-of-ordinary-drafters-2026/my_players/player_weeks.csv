@@ -1,0 +1,612 @@
+player,position,week,period,started,played,points,projected,diff
+Davis Allen,TE,1,before,false,true,2.8,2.41,0.39
+Davis Allen,TE,2,before,false,true,2.2,2.66,-0.46
+Davis Allen,TE,3,before,false,true,4.9,0.84,4.06
+Davis Allen,TE,4,before,false,true,0.0,3.39,-3.39
+Davis Allen,TE,5,before,false,true,5.4,1.27,4.13
+Davis Allen,TE,6,before,false,true,0.0,2.09,-2.09
+Davis Allen,TE,7,before,false,true,20.0,3.29,16.71
+Davis Allen,TE,8,with me,false,true,3.8,3.88,-0.08
+Davis Allen,TE,9,after,false,true,0.0,2.91,-2.91
+Davis Allen,TE,10,after,false,true,9.4,4.2,5.2
+Davis Allen,TE,11,after,false,false,,,
+Davis Allen,TE,12,after,false,true,4.4,,
+Davis Allen,TE,13,after,false,false,,,
+Chris Rodriguez Jr.,RB,1,with me,true,true,2.3,7.54,-5.24
+Chris Rodriguez Jr.,RB,2,with me,false,true,1.3,6.58,-5.28
+Chris Rodriguez Jr.,RB,3,with me,false,true,9.7,4.76,4.94
+Chris Rodriguez Jr.,RB,4,with me,false,true,9.5,5.38,4.12
+Chris Rodriguez Jr.,RB,5,with me,false,true,2.1,5.39,-3.29
+Chris Rodriguez Jr.,RB,6,with me,false,true,5.5,4.04,1.46
+Chris Rodriguez Jr.,RB,7,with me,false,false,,,
+Chris Rodriguez Jr.,RB,8,with me,false,true,12.8,6.21,6.59
+Chris Rodriguez Jr.,RB,9,with me,false,true,11.2,5.89,5.31
+Chris Rodriguez Jr.,RB,10,after,false,true,0.5,7.77,-7.27
+Chris Rodriguez Jr.,RB,11,after,false,true,5.1,5.81,-0.71
+Chris Rodriguez Jr.,RB,12,after,false,true,21.8,16.0,5.8
+Chris Rodriguez Jr.,RB,13,after,false,true,3.2,12.65,-9.45
+Jayden Reed,WR,1,with me,true,true,5.0,12.05,-7.05
+Jayden Reed,WR,2,with me,true,true,1.4,11.52,-10.12
+Jayden Reed,WR,3,with me,false,false,,,
+Jayden Reed,WR,4,with me,false,false,,,
+Jayden Reed,WR,5,with me,false,false,,,
+Jayden Reed,WR,6,with me,false,false,,,
+Jayden Reed,WR,7,with me,false,false,,,
+Jayden Reed,WR,8,with me,false,false,,,
+Jayden Reed,WR,9,with me,false,false,,,
+Jayden Reed,WR,10,with me,false,false,,,
+Jayden Reed,WR,11,with me,false,false,,,
+Jayden Reed,WR,12,with me,false,false,,,
+Jayden Reed,WR,13,with me,false,false,,,
+J.J. McCarthy,QB,1,with me,false,false,,,
+J.J. McCarthy,QB,2,with me,false,false,,,
+J.J. McCarthy,QB,3,with me,false,false,,,
+J.J. McCarthy,QB,4,with me,false,false,,,
+J.J. McCarthy,QB,5,with me,false,true,0.2,,
+J.J. McCarthy,QB,6,with me,false,true,18.32,0.87,17.45
+J.J. McCarthy,QB,7,with me,true,true,10.18,13.79,-3.61
+J.J. McCarthy,QB,8,with me,false,false,,,
+J.J. McCarthy,QB,9,with me,true,true,7.28,15.86,-8.58
+J.J. McCarthy,QB,10,with me,false,true,19.12,18.19,0.93
+J.J. McCarthy,QB,11,with me,true,true,16.22,14.72,1.5
+J.J. McCarthy,QB,12,with me,true,true,14.62,18.59,-3.97
+J.J. McCarthy,QB,13,with me,true,true,18.02,16.8,1.22
+Ray Davis,RB,1,with me,false,true,0.3,4.99,-4.69
+Ray Davis,RB,2,with me,false,true,0.0,4.26,-4.26
+Ray Davis,RB,3,with me,false,true,0.0,2.38,-2.38
+Ray Davis,RB,4,after,false,true,1.7,1.07,0.63
+Ray Davis,RB,5,after,false,true,4.3,0.87,3.43
+Ray Davis,RB,6,after,false,true,1.9,1.27,0.63
+Ray Davis,RB,7,after,false,false,,,
+Ray Davis,RB,8,after,false,true,3.0,0.91,2.09
+Ray Davis,RB,9,after,false,true,0.2,0.86,-0.66
+Ray Davis,RB,10,after,false,true,0.8,1.28,-0.48
+Ray Davis,RB,11,after,false,true,1.9,1.95,-0.05
+Ray Davis,RB,12,after,false,true,0.6,0.99,-0.39
+Ray Davis,RB,13,after,false,true,0.0,1.01,-1.01
+Will Shipley,RB,1,before,false,true,2.2,1.27,0.93
+Will Shipley,RB,2,before,false,true,4.9,2.33,2.57
+Will Shipley,RB,3,before,false,true,2.1,2.68,-0.58
+Will Shipley,RB,4,before,false,true,2.3,2.36,-0.06
+Will Shipley,RB,5,with me,true,true,8.3,10.45,-2.15
+Will Shipley,RB,6,with me,false,false,,,
+Will Shipley,RB,7,after,false,false,,,
+Will Shipley,RB,8,after,false,false,,,
+Will Shipley,RB,9,after,false,false,,,
+Will Shipley,RB,10,after,false,false,,,
+Will Shipley,RB,11,after,false,true,0.9,3.37,-2.47
+Will Shipley,RB,12,after,false,true,4.6,5.68,-1.08
+Will Shipley,RB,13,after,false,true,3.1,7.56,-4.46
+Malik Washington,WR,1,with me,false,true,6.3,8.22,-1.92
+Malik Washington,WR,2,with me,false,true,8.7,9.26,-0.56
+Malik Washington,WR,3,with me,true,true,11.1,10.14,0.96
+Malik Washington,WR,4,with me,true,true,12.0,8.87,3.13
+Malik Washington,WR,5,with me,true,true,12.1,11.48,0.62
+Malik Washington,WR,6,with me,false,false,,,
+Malik Washington,WR,7,with me,true,true,6.5,9.65,-3.15
+Malik Washington,WR,8,with me,true,true,15.0,9.15,5.85
+Malik Washington,WR,9,with me,true,true,4.1,11.01,-6.91
+Malik Washington,WR,10,with me,false,true,15.36,9.42,5.94
+Malik Washington,WR,11,with me,true,true,7.1,8.92,-1.82
+Malik Washington,WR,12,with me,true,true,3.3,9.93,-6.63
+Malik Washington,WR,13,with me,false,false,,,
+Xavier Worthy,WR,1,with me,true,true,4.8,8.19,-3.39
+Xavier Worthy,WR,2,with me,true,true,13.5,9.81,3.69
+Xavier Worthy,WR,3,with me,true,true,4.0,10.41,-6.41
+Xavier Worthy,WR,4,with me,true,true,11.0,9.69,1.31
+Xavier Worthy,WR,5,with me,false,false,,,
+Xavier Worthy,WR,6,with me,true,true,14.3,10.62,3.68
+Xavier Worthy,WR,7,with me,true,true,4.1,11.11,-7.01
+Xavier Worthy,WR,8,with me,true,true,4.3,9.43,-5.13
+Xavier Worthy,WR,9,with me,true,true,10.8,10.25,0.55
+Xavier Worthy,WR,10,with me,false,true,0.0,8.28,-8.28
+Xavier Worthy,WR,11,with me,false,true,11.8,6.81,4.99
+Xavier Worthy,WR,12,with me,true,true,0.0,5.02,-5.02
+Xavier Worthy,WR,13,with me,true,true,8.5,5.6,2.9
+Keon Coleman,WR,1,with me,false,true,1.1,4.37,-3.27
+Keon Coleman,WR,2,with me,false,true,12.3,3.1,9.2
+Keon Coleman,WR,3,with me,true,true,4.7,6.75,-2.05
+Keon Coleman,WR,4,with me,false,true,23.6,4.82,18.78
+Keon Coleman,WR,5,with me,true,true,7.7,11.16,-3.46
+Keon Coleman,WR,6,with me,true,true,15.9,10.61,5.29
+Keon Coleman,WR,7,with me,false,false,,,
+Keon Coleman,WR,8,with me,true,true,1.4,8.27,-6.87
+Keon Coleman,WR,9,with me,false,true,4.7,8.09,-3.39
+Keon Coleman,WR,10,with me,false,true,2.1,7.48,-5.38
+Keon Coleman,WR,11,with me,true,true,3.7,9.19,-5.49
+Keon Coleman,WR,12,with me,false,true,0.0,6.28,-6.28
+Keon Coleman,WR,13,with me,false,false,,,
+Kimani Vidal,RB,1,before,false,true,0.0,1.36,-1.36
+Kimani Vidal,RB,2,before,false,true,0.0,0.78,-0.78
+Kimani Vidal,RB,3,before,false,true,3.0,0.87,2.13
+Kimani Vidal,RB,4,before,false,true,11.6,1.7,9.9
+Kimani Vidal,RB,5,before,false,true,12.6,6.02,6.58
+Kimani Vidal,RB,6,before,false,true,7.0,7.07,-0.07
+Kimani Vidal,RB,7,before,false,false,,,
+Kimani Vidal,RB,8,before,false,true,5.0,6.97,-1.97
+Kimani Vidal,RB,9,before,false,true,4.6,7.55,-2.95
+Kimani Vidal,RB,10,before,false,true,3.4,6.85,-3.45
+Kimani Vidal,RB,11,before,false,true,7.4,7.03,0.37
+Kimani Vidal,RB,12,with me,true,true,6.9,8.49,-1.59
+Kimani Vidal,RB,13,with me,false,false,,,
+Ryan Flournoy,WR,1,with me,false,true,4.2,6.82,-2.62
+Ryan Flournoy,WR,2,with me,false,true,7.3,7.74,-0.44
+Ryan Flournoy,WR,3,with me,false,true,4.2,7.82,-3.62
+Ryan Flournoy,WR,4,with me,true,true,7.7,8.17,-0.47
+Ryan Flournoy,WR,5,with me,false,true,12.0,8.33,3.67
+Ryan Flournoy,WR,6,with me,true,true,17.0,8.15,8.85
+Ryan Flournoy,WR,7,with me,true,true,11.0,7.01,3.99
+Ryan Flournoy,WR,8,with me,true,true,13.1,9.2,3.9
+Ryan Flournoy,WR,9,with me,true,true,7.3,12.02,-4.72
+Ryan Flournoy,WR,10,with me,false,true,19.1,8.95,10.15
+Ryan Flournoy,WR,11,with me,true,true,2.1,9.99,-7.89
+Ryan Flournoy,WR,12,with me,true,true,0.0,7.98,-7.98
+Ryan Flournoy,WR,13,with me,false,true,7.3,8.23,-0.93
+Will Reichard,K,1,with me,true,true,7.0,8.25,-1.25
+Will Reichard,K,2,with me,true,true,9.0,8.46,0.54
+Will Reichard,K,3,with me,true,true,15.0,8.58,6.42
+Will Reichard,K,4,with me,true,true,17.0,9.88,7.12
+Will Reichard,K,5,with me,true,true,15.0,9.47,5.53
+Will Reichard,K,6,with me,true,false,,,
+Will Reichard,K,7,with me,true,true,9.0,10.52,-1.52
+Will Reichard,K,8,with me,true,true,-2.0,9.97,-11.97
+Will Reichard,K,9,with me,true,true,8.0,9.93,-1.93
+Will Reichard,K,10,with me,true,true,12.0,9.5,2.5
+Will Reichard,K,11,with me,true,true,-2.0,9.37,-11.37
+Will Reichard,K,12,with me,true,true,4.0,9.93,-5.93
+Will Reichard,K,13,with me,true,true,9.0,10.25,-1.25
+George Holani,RB,1,before,false,true,2.9,5.6,-2.7
+George Holani,RB,2,before,false,true,2.5,7.91,-5.41
+George Holani,RB,3,before,false,true,10.8,5.65,5.15
+George Holani,RB,4,with me,false,true,3.0,7.42,-4.42
+George Holani,RB,5,with me,false,true,5.1,7.08,-1.98
+George Holani,RB,6,with me,false,true,8.0,6.03,1.97
+George Holani,RB,7,with me,false,true,3.3,7.12,-3.82
+George Holani,RB,8,with me,false,true,0.9,4.54,-3.64
+George Holani,RB,9,with me,false,true,0.0,3.31,-3.31
+George Holani,RB,10,with me,false,true,0.0,2.48,-2.48
+George Holani,RB,11,after,false,false,,,
+George Holani,RB,12,after,false,false,,,
+George Holani,RB,13,after,false,false,,,
+Jack Bech,WR,1,with me,false,true,11.3,5.58,5.72
+Jack Bech,WR,2,with me,true,true,4.5,5.39,-0.89
+Jack Bech,WR,3,with me,false,true,0.0,5.08,-5.08
+Jack Bech,WR,4,with me,false,false,,,
+Jack Bech,WR,5,with me,false,false,,,
+Jack Bech,WR,6,with me,false,false,,,
+Jack Bech,WR,7,with me,false,false,,,
+Jack Bech,WR,8,with me,false,true,0.0,3.12,-3.12
+Jack Bech,WR,9,with me,false,true,1.9,3.88,-1.98
+Jack Bech,WR,10,with me,false,true,3.0,3.84,-0.84
+Jack Bech,WR,11,with me,false,true,22.8,5.42,17.38
+Jack Bech,WR,12,with me,true,true,1.3,6.85,-5.55
+Jack Bech,WR,13,with me,false,false,,,
+Jayden Higgins,WR,1,before,false,false,,,
+Jayden Higgins,WR,2,before,false,false,,,
+Jayden Higgins,WR,3,before,false,false,,,
+Jayden Higgins,WR,4,before,false,false,,,
+Jayden Higgins,WR,5,before,false,false,,,
+Jayden Higgins,WR,6,before,false,false,,,
+Jayden Higgins,WR,7,before,false,false,,,
+Jayden Higgins,WR,8,with me,false,false,,,
+Jayden Higgins,WR,9,with me,false,false,,,
+Jayden Higgins,WR,10,with me,false,false,,,
+Jayden Higgins,WR,11,with me,false,false,,,
+Jayden Higgins,WR,12,with me,false,false,,,
+Jayden Higgins,WR,13,with me,false,false,,,
+Kyle McCord,QB,1,before,false,false,,,
+Kyle McCord,QB,2,before,false,false,,,
+Kyle McCord,QB,3,before,false,false,,,
+Kyle McCord,QB,4,before,false,false,,,
+Kyle McCord,QB,5,before,false,false,,,
+Kyle McCord,QB,6,before,false,false,,,
+Kyle McCord,QB,7,before,false,false,,,
+Kyle McCord,QB,8,before,false,false,,,
+Kyle McCord,QB,9,before,false,false,,,
+Kyle McCord,QB,10,with me,false,true,12.76,13.08,-0.32
+Kyle McCord,QB,11,with me,true,true,2.98,11.49,-8.51
+Kyle McCord,QB,12,with me,false,true,11.82,14.84,-3.02
+Kyle McCord,QB,13,with me,true,true,12.78,7.89,4.89
+Tory Horton,WR,1,with me,false,false,,,
+Tory Horton,WR,2,with me,false,true,0.0,2.12,-2.12
+Tory Horton,WR,3,with me,false,true,7.8,3.58,4.22
+Tory Horton,WR,4,with me,false,true,7.6,4.08,3.52
+Tory Horton,WR,5,with me,false,true,0.0,3.92,-3.92
+Tory Horton,WR,6,with me,false,true,2.3,3.29,-0.99
+Tory Horton,WR,7,with me,false,true,0.0,3.42,-3.42
+Tory Horton,WR,8,with me,false,true,7.6,6.86,0.74
+Tory Horton,WR,9,with me,false,true,4.2,6.62,-2.42
+Tory Horton,WR,10,after,false,true,0.0,2.83,-2.83
+Tory Horton,WR,11,after,false,false,,,
+Tory Horton,WR,12,after,false,true,0.0,2.52,-2.52
+Tory Horton,WR,13,after,false,true,0.0,2.79,-2.79
+Elic Ayomanor,WR,1,with me,false,true,8.1,2.89,5.21
+Elic Ayomanor,WR,2,with me,true,true,8.9,3.06,5.84
+Elic Ayomanor,WR,3,with me,false,true,2.1,4.38,-2.28
+Elic Ayomanor,WR,4,with me,false,true,3.2,5.88,-2.68
+Elic Ayomanor,WR,5,with me,false,true,2.7,5.33,-2.63
+Elic Ayomanor,WR,6,with me,false,true,1.3,6.09,-4.79
+Elic Ayomanor,WR,7,with me,false,true,7.4,6.77,0.63
+Elic Ayomanor,WR,8,with me,true,true,6.4,8.73,-2.33
+Elic Ayomanor,WR,9,with me,false,false,,,
+Elic Ayomanor,WR,10,with me,false,true,12.9,9.01,3.89
+Elic Ayomanor,WR,11,with me,true,true,5.7,10.14,-4.44
+Elic Ayomanor,WR,12,with me,false,true,10.8,6.65,4.15
+Elic Ayomanor,WR,13,with me,true,true,10.4,7.37,3.03
+Gunnar Helm,TE,1,with me,true,true,8.8,9.14,-0.34
+Gunnar Helm,TE,2,with me,true,true,4.3,7.69,-3.39
+Gunnar Helm,TE,3,with me,true,true,4.4,9.2,-4.8
+Gunnar Helm,TE,4,with me,true,true,4.0,8.88,-4.88
+Gunnar Helm,TE,5,with me,true,true,0.0,6.33,-6.33
+Gunnar Helm,TE,6,with me,true,true,0.0,6.73,-6.73
+Gunnar Helm,TE,7,with me,false,true,6.9,7.01,-0.11
+Gunnar Helm,TE,8,with me,false,true,17.1,8.08,9.02
+Gunnar Helm,TE,9,with me,false,false,,,
+Gunnar Helm,TE,10,with me,true,true,8.3,9.06,-0.76
+Gunnar Helm,TE,11,with me,false,true,4.4,9.59,-5.19
+Gunnar Helm,TE,12,with me,false,true,7.0,6.86,0.14
+Gunnar Helm,TE,13,with me,false,true,0.0,8.34,-8.34
+Kaleb Johnson,RB,1,before,false,true,0.0,3.07,-3.07
+Kaleb Johnson,RB,2,before,false,true,3.2,1.74,1.46
+Kaleb Johnson,RB,3,before,false,true,2.6,4.52,-1.92
+Kaleb Johnson,RB,4,before,false,true,2.2,5.66,-3.46
+Kaleb Johnson,RB,5,before,false,true,2.6,7.21,-4.61
+Kaleb Johnson,RB,6,before,false,true,-0.2,4.24,-4.44
+Kaleb Johnson,RB,7,before,false,false,,,
+Kaleb Johnson,RB,8,before,false,false,,,
+Kaleb Johnson,RB,9,before,false,true,12.8,0.61,12.19
+Kaleb Johnson,RB,10,with me,false,true,4.2,6.55,-2.35
+Kaleb Johnson,RB,11,with me,false,false,,,
+Kaleb Johnson,RB,12,with me,false,true,4.2,6.29,-2.09
+Kaleb Johnson,RB,13,with me,true,true,1.2,2.01,-0.81
+TreVeyon Henderson,RB,1,with me,false,false,,,
+TreVeyon Henderson,RB,2,with me,false,true,13.6,9.54,4.06
+TreVeyon Henderson,RB,3,with me,true,true,3.9,12.63,-8.73
+TreVeyon Henderson,RB,4,with me,true,true,4.2,9.6,-5.4
+TreVeyon Henderson,RB,5,with me,true,true,4.8,10.93,-6.13
+TreVeyon Henderson,RB,6,with me,false,true,3.0,5.89,-2.89
+TreVeyon Henderson,RB,7,with me,true,true,4.3,6.94,-2.64
+TreVeyon Henderson,RB,8,after,false,false,,,
+TreVeyon Henderson,RB,9,after,false,false,,,
+TreVeyon Henderson,RB,10,after,false,false,,,
+TreVeyon Henderson,RB,11,after,false,false,,,
+TreVeyon Henderson,RB,12,after,false,false,,,
+TreVeyon Henderson,RB,13,after,false,false,,,
+Isaac TeSlaa,WR,1,with me,false,true,0.0,5.12,-5.12
+Isaac TeSlaa,WR,2,with me,false,true,4.6,3.95,0.65
+Isaac TeSlaa,WR,3,with me,false,true,9.6,4.48,5.12
+Isaac TeSlaa,WR,4,with me,false,true,13.5,4.45,9.05
+Isaac TeSlaa,WR,5,with me,false,true,0.0,6.25,-6.25
+Isaac TeSlaa,WR,6,with me,false,false,,,
+Isaac TeSlaa,WR,7,with me,false,true,2.0,4.66,-2.66
+Isaac TeSlaa,WR,8,with me,false,true,0.0,3.63,-3.63
+Isaac TeSlaa,WR,9,with me,false,true,1.9,4.54,-2.64
+Isaac TeSlaa,WR,10,with me,false,true,9.9,4.11,5.79
+Isaac TeSlaa,WR,11,with me,false,true,0.0,3.9,-3.9
+Isaac TeSlaa,WR,12,with me,false,true,0.0,4.27,-4.27
+Isaac TeSlaa,WR,13,with me,false,true,10.8,3.52,7.28
+Kyle Williams,WR,1,with me,false,true,0.0,0.36,-0.36
+Kyle Williams,WR,2,with me,false,true,2.0,3.16,-1.16
+Kyle Williams,WR,3,with me,false,true,4.4,3.16,1.24
+Kyle Williams,WR,4,between stints,false,true,0.0,3.37,-3.37
+Kyle Williams,WR,5,between stints,false,true,18.1,2.98,15.12
+Kyle Williams,WR,6,with me,false,true,2.2,2.22,-0.02
+Kyle Williams,WR,7,with me,false,true,0.0,4.78,-4.78
+Kyle Williams,WR,8,with me,false,true,11.3,8.64,2.66
+Kyle Williams,WR,9,with me,false,true,0.0,6.44,-6.44
+Kyle Williams,WR,10,after,false,true,0.0,1.99,-1.99
+Kyle Williams,WR,11,after,false,false,,,
+Kyle Williams,WR,12,after,false,true,0.0,4.34,-4.34
+Kyle Williams,WR,13,after,false,true,0.0,5.73,-5.73
+Gavin Bartholomew,TE,1,before,false,true,0.0,,
+Gavin Bartholomew,TE,2,before,false,true,0.0,,
+Gavin Bartholomew,TE,3,before,false,true,0.0,,
+Gavin Bartholomew,TE,4,before,false,true,1.9,2.58,-0.68
+Gavin Bartholomew,TE,5,before,false,true,10.8,2.6,8.2
+Gavin Bartholomew,TE,6,before,false,false,,,
+Gavin Bartholomew,TE,7,before,false,true,3.2,0.88,2.32
+Gavin Bartholomew,TE,8,before,false,true,0.0,2.16,-2.16
+Gavin Bartholomew,TE,9,before,false,true,0.0,2.75,-2.75
+Gavin Bartholomew,TE,10,before,false,true,14.1,7.55,6.55
+Gavin Bartholomew,TE,11,with me,false,true,2.0,2.64,-0.64
+Gavin Bartholomew,TE,12,with me,false,true,0.0,2.32,-2.32
+Gavin Bartholomew,TE,13,with me,false,true,1.5,2.22,-0.72
+Konata Mumpfield,WR,1,before,false,true,0.0,1.79,-1.79
+Konata Mumpfield,WR,2,before,false,true,2.2,3.54,-1.34
+Konata Mumpfield,WR,3,before,false,true,19.3,2.01,17.29
+Konata Mumpfield,WR,4,with me,false,true,1.7,2.27,-0.57
+Konata Mumpfield,WR,5,with me,false,true,0.0,1.98,-1.98
+Konata Mumpfield,WR,6,after,false,true,3.5,1.92,1.58
+Konata Mumpfield,WR,7,after,false,true,2.5,5.02,-2.52
+Konata Mumpfield,WR,8,after,false,true,0.0,4.51,-4.51
+Konata Mumpfield,WR,9,after,false,true,4.0,4.93,-0.93
+Konata Mumpfield,WR,10,after,false,true,11.1,7.42,3.68
+Konata Mumpfield,WR,11,after,false,false,,,
+Konata Mumpfield,WR,12,after,false,true,10.9,8.38,2.52
+Konata Mumpfield,WR,13,after,false,true,6.3,8.59,-2.29
+Darius Cooper,WR,1,before,false,true,0.0,0.54,-0.54
+Darius Cooper,WR,2,before,false,true,10.6,0.52,10.08
+Darius Cooper,WR,3,before,false,true,0.0,2.44,-2.44
+Darius Cooper,WR,4,before,false,true,18.3,5.71,12.59
+Darius Cooper,WR,5,before,false,true,15.1,7.23,7.87
+Darius Cooper,WR,6,before,false,true,1.9,4.6,-2.7
+Darius Cooper,WR,7,with me,true,true,2.7,9.58,-6.88
+Darius Cooper,WR,8,with me,false,true,3.9,7.95,-4.05
+Darius Cooper,WR,9,with me,true,true,4.5,8.6,-4.1
+Darius Cooper,WR,10,with me,true,false,,,
+Darius Cooper,WR,11,with me,false,true,9.9,3.7,6.2
+Darius Cooper,WR,12,with me,false,true,2.4,2.94,-0.54
+Darius Cooper,WR,13,with me,true,true,11.0,5.84,5.16
+Josh Cuevas,TE,1,before,false,true,0.0,1.03,-1.03
+Josh Cuevas,TE,2,before,false,true,0.0,1.0,-1.0
+Josh Cuevas,TE,3,before,false,true,2.9,1.23,1.67
+Josh Cuevas,TE,4,before,false,true,0.0,1.06,-1.06
+Josh Cuevas,TE,5,before,false,true,5.6,1.07,4.53
+Josh Cuevas,TE,6,before,false,true,16.4,3.03,13.37
+Josh Cuevas,TE,7,with me,false,true,6.5,2.18,4.32
+Josh Cuevas,TE,8,with me,false,true,3.0,2.1,0.9
+Josh Cuevas,TE,9,after,false,true,0.0,1.82,-1.82
+Josh Cuevas,TE,10,after,false,true,8.2,3.05,5.15
+Josh Cuevas,TE,11,after,false,true,2.3,2.98,-0.68
+Josh Cuevas,TE,12,after,false,true,0.0,3.17,-3.17
+Josh Cuevas,TE,13,after,false,false,,,
+Malachi Fields,WR,1,with me,false,true,4.5,7.85,-3.35
+Malachi Fields,WR,2,with me,false,true,5.0,5.9,-0.9
+Malachi Fields,WR,3,with me,false,true,3.9,6.17,-2.27
+Malachi Fields,WR,4,with me,false,true,13.2,5.33,7.87
+Malachi Fields,WR,5,with me,false,true,4.0,5.39,-1.39
+Malachi Fields,WR,6,with me,false,true,3.9,5.5,-1.6
+Malachi Fields,WR,7,with me,false,true,12.3,5.3,7.0
+Malachi Fields,WR,8,with me,false,false,,,
+Malachi Fields,WR,9,with me,false,true,7.0,6.35,0.65
+Malachi Fields,WR,10,with me,false,true,9.2,6.5,2.7
+Malachi Fields,WR,11,with me,false,true,4.5,6.12,-1.62
+Malachi Fields,WR,12,with me,false,true,24.0,7.85,16.15
+Malachi Fields,WR,13,with me,false,true,4.4,7.92,-3.52
+Kenyon Sadiq,TE,1,with me,false,true,12.9,5.27,7.63
+Kenyon Sadiq,TE,2,with me,false,true,4.7,6.85,-2.15
+Kenyon Sadiq,TE,3,with me,false,true,27.0,10.5,16.5
+Kenyon Sadiq,TE,4,with me,false,true,0.0,13.16,-13.16
+Kenyon Sadiq,TE,5,with me,false,true,1.3,10.46,-9.16
+Kenyon Sadiq,TE,6,with me,false,true,2.7,6.77,-4.07
+Kenyon Sadiq,TE,7,with me,false,true,2.1,5.79,-3.69
+Kenyon Sadiq,TE,8,with me,false,true,3.7,4.73,-1.03
+Kenyon Sadiq,TE,9,with me,false,true,10.9,4.69,6.21
+Kenyon Sadiq,TE,10,with me,false,true,1.8,6.43,-4.63
+Kenyon Sadiq,TE,11,with me,false,true,7.5,7.7,-0.2
+Kenyon Sadiq,TE,12,with me,false,true,3.9,7.29,-3.39
+Kenyon Sadiq,TE,13,with me,false,false,,,
+Kevin Coleman Jr.,WR,1,with me,false,true,0.0,2.67,-2.67
+Kevin Coleman Jr.,WR,2,between stints,false,true,0.0,1.41,-1.41
+Kevin Coleman Jr.,WR,3,between stints,false,true,1.3,5.01,-3.71
+Kevin Coleman Jr.,WR,4,between stints,false,true,1.3,4.57,-3.27
+Kevin Coleman Jr.,WR,5,between stints,false,true,12.0,5.22,6.78
+Kevin Coleman Jr.,WR,6,between stints,false,false,,,
+Kevin Coleman Jr.,WR,7,between stints,false,true,0.0,2.26,-2.26
+Kevin Coleman Jr.,WR,8,between stints,false,true,13.6,2.04,11.56
+Kevin Coleman Jr.,WR,9,with me,false,true,1.6,2.86,-1.26
+Kevin Coleman Jr.,WR,10,with me,false,true,1.6,5.12,-3.52
+Kevin Coleman Jr.,WR,11,after,false,true,0.0,1.94,-1.94
+Kevin Coleman Jr.,WR,12,after,false,true,1.1,2.25,-1.15
+Kevin Coleman Jr.,WR,13,after,false,true,3.9,3.3,0.6
+Denzel Boston,WR,1,with me,false,true,13.9,7.0,6.9
+Denzel Boston,WR,2,with me,false,true,20.5,8.87,11.63
+Denzel Boston,WR,3,with me,false,true,8.1,10.09,-1.99
+Denzel Boston,WR,4,with me,false,true,12.9,10.6,2.3
+Denzel Boston,WR,5,with me,false,true,13.6,9.95,3.65
+Denzel Boston,WR,6,with me,false,true,2.5,10.95,-8.45
+Denzel Boston,WR,7,with me,false,true,5.7,10.89,-5.19
+Denzel Boston,WR,8,with me,false,true,9.7,10.5,-0.8
+Denzel Boston,WR,9,with me,false,true,15.8,10.75,5.05
+Denzel Boston,WR,10,with me,false,true,2.6,10.71,-8.11
+Denzel Boston,WR,11,with me,false,false,,,
+Denzel Boston,WR,12,with me,false,false,,,
+Denzel Boston,WR,13,with me,false,true,2.9,8.62,-5.72
+Joe Fagnano,QB,1,before,false,false,,,
+Joe Fagnano,QB,2,before,false,false,,,
+Joe Fagnano,QB,3,before,false,false,,,
+Joe Fagnano,QB,4,before,false,false,,,
+Joe Fagnano,QB,5,before,false,false,,,
+Joe Fagnano,QB,6,before,false,false,,,
+Joe Fagnano,QB,7,before,false,false,,,
+Joe Fagnano,QB,8,before,false,true,-0.06,,
+Joe Fagnano,QB,9,with me,false,true,-0.3,10.61,-10.91
+Joe Fagnano,QB,10,after,false,false,,,
+Joe Fagnano,QB,11,after,false,false,,,
+Joe Fagnano,QB,12,after,false,false,,,
+Joe Fagnano,QB,13,after,false,false,,,
+Josh Cameron,WR,1,before,false,true,10.0,0.44,9.56
+Josh Cameron,WR,2,with me,false,true,0.0,1.48,-1.48
+Josh Cameron,WR,3,with me,false,true,8.2,2.36,5.84
+Josh Cameron,WR,4,with me,false,true,6.2,3.73,2.47
+Josh Cameron,WR,5,with me,false,true,7.3,3.37,3.93
+Josh Cameron,WR,6,with me,true,true,0.0,3.52,-3.52
+Josh Cameron,WR,7,with me,false,false,,,
+Josh Cameron,WR,8,with me,false,true,0.0,4.62,-4.62
+Josh Cameron,WR,9,with me,false,true,1.6,3.63,-2.03
+Josh Cameron,WR,10,with me,true,true,15.7,4.42,11.28
+Josh Cameron,WR,11,with me,false,true,7.4,3.71,3.69
+Josh Cameron,WR,12,with me,true,true,10.8,9.38,1.42
+Josh Cameron,WR,13,with me,true,true,3.5,8.42,-4.92
+Garrett Nussmeier,QB,1,with me,false,false,,,
+Garrett Nussmeier,QB,2,with me,false,false,,,
+Garrett Nussmeier,QB,3,with me,false,false,,,
+Garrett Nussmeier,QB,4,with me,false,false,,,
+Garrett Nussmeier,QB,5,with me,false,false,,,
+Garrett Nussmeier,QB,6,with me,false,false,,,
+Garrett Nussmeier,QB,7,with me,false,false,,,
+Garrett Nussmeier,QB,8,with me,false,false,,,
+Garrett Nussmeier,QB,9,with me,false,false,,,
+Garrett Nussmeier,QB,10,with me,false,false,,,
+Garrett Nussmeier,QB,11,with me,false,false,,,
+Garrett Nussmeier,QB,12,with me,false,false,,,
+Garrett Nussmeier,QB,13,with me,false,false,,,
+Kaytron Allen,RB,1,with me,false,true,1.6,0.94,0.66
+Kaytron Allen,RB,2,with me,false,true,2.4,3.24,-0.84
+Kaytron Allen,RB,3,with me,false,true,0.0,1.94,-1.94
+Kaytron Allen,RB,4,with me,false,true,0.1,3.62,-3.52
+Kaytron Allen,RB,5,with me,false,false,,,
+Kaytron Allen,RB,6,with me,false,false,,,
+Kaytron Allen,RB,7,with me,false,true,0.0,,
+Kaytron Allen,RB,8,with me,false,true,0.0,1.16,-1.16
+Kaytron Allen,RB,9,with me,false,true,5.5,2.48,3.02
+Kaytron Allen,RB,10,with me,false,true,0.6,2.98,-2.38
+Kaytron Allen,RB,11,with me,false,true,0.0,2.24,-2.24
+Kaytron Allen,RB,12,with me,false,true,0.0,2.53,-2.53
+Kaytron Allen,RB,13,with me,false,true,3.1,0.61,2.49
+Athan Kaliakmanis,QB,1,before,false,false,,,
+Athan Kaliakmanis,QB,2,before,false,false,,,
+Athan Kaliakmanis,QB,3,before,false,false,,,
+Athan Kaliakmanis,QB,4,before,false,true,13.04,,
+Athan Kaliakmanis,QB,5,with me,false,false,,,
+Athan Kaliakmanis,QB,6,with me,false,false,,,
+Athan Kaliakmanis,QB,7,after,false,false,,,
+Athan Kaliakmanis,QB,8,after,false,false,,,
+Athan Kaliakmanis,QB,9,after,false,false,,,
+Athan Kaliakmanis,QB,10,after,false,false,,,
+Athan Kaliakmanis,QB,11,after,false,false,,,
+Athan Kaliakmanis,QB,12,after,false,false,,,
+Athan Kaliakmanis,QB,13,after,false,false,,,
+Mike Gesicki,TE,1,with me,true,true,21.3,8.09,13.21
+Mike Gesicki,TE,2,with me,true,true,0.0,6.99,-6.99
+Mike Gesicki,TE,3,with me,true,true,14.2,7.65,6.55
+Mike Gesicki,TE,4,with me,true,true,14.5,9.59,4.91
+Mike Gesicki,TE,5,with me,true,true,7.9,9.7,-1.8
+Mike Gesicki,TE,6,with me,false,false,,,
+Mike Gesicki,TE,7,with me,true,true,8.1,9.63,-1.53
+Mike Gesicki,TE,8,with me,true,true,19.6,9.19,10.41
+Mike Gesicki,TE,9,with me,true,true,4.1,11.73,-7.63
+Mike Gesicki,TE,10,with me,false,true,2.4,11.32,-8.92
+Mike Gesicki,TE,11,with me,true,true,15.2,10.56,4.64
+Mike Gesicki,TE,12,with me,true,true,2.6,10.81,-8.21
+Mike Gesicki,TE,13,with me,true,true,2.7,8.31,-5.61
+Drew Lock,QB,1,before,false,true,14.78,,
+Drew Lock,QB,2,before,false,true,27.4,14.43,12.97
+Drew Lock,QB,3,before,false,false,,,
+Drew Lock,QB,4,with me,false,false,,,
+Drew Lock,QB,5,with me,false,false,,,
+Drew Lock,QB,6,with me,false,false,,,
+Drew Lock,QB,7,with me,false,false,,,
+Drew Lock,QB,8,between stints,false,false,,,
+Drew Lock,QB,9,with me,true,true,14.6,19.79,-5.19
+Drew Lock,QB,10,with me,false,true,19.6,18.38,1.22
+Drew Lock,QB,11,with me,false,false,,,
+Drew Lock,QB,12,with me,false,false,,,
+Drew Lock,QB,13,with me,false,false,,,
+Daniel Jones,QB,1,with me,true,true,11.04,15.17,-4.13
+Daniel Jones,QB,2,with me,true,true,13.4,16.64,-3.24
+Daniel Jones,QB,3,with me,true,true,9.9,14.92,-5.02
+Daniel Jones,QB,4,with me,true,true,7.92,19.4,-11.48
+Daniel Jones,QB,5,with me,true,true,11.08,13.81,-2.73
+Daniel Jones,QB,6,with me,true,true,15.76,15.47,0.29
+Daniel Jones,QB,7,with me,false,true,3.62,11.41,-7.79
+Daniel Jones,QB,8,with me,true,true,8.46,12.02,-3.56
+Daniel Jones,QB,9,with me,false,true,12.3,17.0,-4.7
+Daniel Jones,QB,10,with me,true,true,7.22,14.56,-7.34
+Daniel Jones,QB,11,with me,false,true,4.06,,
+Daniel Jones,QB,12,with me,false,false,,,
+Daniel Jones,QB,13,with me,false,false,,,
+J.K. Dobbins,RB,1,with me,true,true,3.6,10.04,-6.44
+J.K. Dobbins,RB,2,with me,false,true,3.6,12.88,-9.28
+J.K. Dobbins,RB,3,with me,true,true,6.3,11.28,-4.98
+J.K. Dobbins,RB,4,with me,false,true,7.2,8.19,-0.99
+J.K. Dobbins,RB,5,with me,false,true,15.4,9.12,6.28
+J.K. Dobbins,RB,6,with me,true,true,13.6,7.55,6.05
+J.K. Dobbins,RB,7,with me,true,true,8.3,9.95,-1.65
+J.K. Dobbins,RB,8,with me,true,true,1.3,8.73,-7.43
+J.K. Dobbins,RB,9,with me,true,true,3.2,9.66,-6.46
+J.K. Dobbins,RB,10,with me,true,false,,,
+J.K. Dobbins,RB,11,with me,true,true,0.0,8.39,-8.39
+J.K. Dobbins,RB,12,with me,false,false,,,
+J.K. Dobbins,RB,13,with me,false,false,,,
+Rhamondre Stevenson,RB,1,with me,true,true,14.5,16.44,-1.94
+Rhamondre Stevenson,RB,2,with me,true,true,3.6,12.28,-8.68
+Rhamondre Stevenson,RB,3,with me,false,true,6.8,10.75,-3.95
+Rhamondre Stevenson,RB,4,with me,true,true,18.4,12.66,5.74
+Rhamondre Stevenson,RB,5,with me,true,true,17.5,13.11,4.39
+Rhamondre Stevenson,RB,6,with me,true,true,3.6,14.93,-11.33
+Rhamondre Stevenson,RB,7,after,false,true,22.5,11.1,11.4
+Rhamondre Stevenson,RB,8,after,false,true,12.0,15.43,-3.43
+Rhamondre Stevenson,RB,9,after,false,true,14.8,13.89,0.91
+Rhamondre Stevenson,RB,10,after,false,true,1.5,12.54,-11.04
+Rhamondre Stevenson,RB,11,after,false,false,,,
+Rhamondre Stevenson,RB,12,after,false,true,42.0,15.28,26.72
+Rhamondre Stevenson,RB,13,after,false,true,15.6,14.16,1.44
+Jahan Dotson,WR,1,before,false,true,2.9,4.26,-1.36
+Jahan Dotson,WR,2,before,false,true,3.1,4.11,-1.01
+Jahan Dotson,WR,3,before,false,true,2.1,4.04,-1.94
+Jahan Dotson,WR,4,before,false,true,13.4,4.56,8.84
+Jahan Dotson,WR,5,before,false,true,7.4,3.32,4.08
+Jahan Dotson,WR,6,before,false,true,17.7,3.6,14.1
+Jahan Dotson,WR,7,with me,false,true,1.6,6.04,-4.44
+Jahan Dotson,WR,8,with me,false,true,11.5,5.41,6.09
+Jahan Dotson,WR,9,with me,false,true,3.6,8.62,-5.02
+Jahan Dotson,WR,10,with me,false,true,9.3,6.85,2.45
+Jahan Dotson,WR,11,with me,false,false,,,
+Jahan Dotson,WR,12,with me,false,false,,,
+Jahan Dotson,WR,13,with me,false,false,,,
+Marvin Mims Jr.,WR,1,with me,false,true,0.0,4.86,-4.86
+Marvin Mims Jr.,WR,2,with me,false,false,,,
+Marvin Mims Jr.,WR,3,with me,false,false,,,
+Marvin Mims Jr.,WR,4,after,false,true,0.0,2.07,-2.07
+Marvin Mims Jr.,WR,5,after,false,true,2.9,3.65,-0.75
+Marvin Mims Jr.,WR,6,after,false,true,3.3,4.05,-0.75
+Marvin Mims Jr.,WR,7,after,false,true,7.6,4.8,2.8
+Marvin Mims Jr.,WR,8,after,false,true,4.9,4.96,-0.06
+Marvin Mims Jr.,WR,9,after,false,true,1.5,4.04,-2.54
+Marvin Mims Jr.,WR,10,after,false,false,,,
+Marvin Mims Jr.,WR,11,after,false,true,5.7,4.13,1.57
+Marvin Mims Jr.,WR,12,after,false,true,-0.2,3.55,-3.75
+Marvin Mims Jr.,WR,13,after,false,true,5.8,4.21,1.59
+Kayshon Boutte,WR,1,before,false,true,3.1,9.05,-5.95
+Kayshon Boutte,WR,2,before,false,true,6.7,9.56,-2.86
+Kayshon Boutte,WR,3,before,false,true,4.1,8.85,-4.75
+Kayshon Boutte,WR,4,before,false,true,6.6,6.63,-0.03
+Kayshon Boutte,WR,5,before,false,true,6.8,5.75,1.05
+Kayshon Boutte,WR,6,before,false,true,3.6,4.41,-0.81
+Kayshon Boutte,WR,7,before,false,true,3.5,2.73,0.77
+Kayshon Boutte,WR,8,before,false,false,,,
+Kayshon Boutte,WR,9,before,false,true,28.5,3.81,24.69
+Kayshon Boutte,WR,10,with me,false,true,0.0,6.27,-6.27
+Kayshon Boutte,WR,11,with me,false,true,12.0,6.77,5.23
+Kayshon Boutte,WR,12,with me,false,false,,,
+Kayshon Boutte,WR,13,with me,false,false,,,
+Tyjae Spears,RB,1,with me,false,true,4.4,9.61,-5.21
+Tyjae Spears,RB,2,with me,false,true,9.0,7.67,1.33
+Tyjae Spears,RB,3,with me,false,true,0.5,7.5,-7.0
+Tyjae Spears,RB,4,with me,false,true,1.6,7.99,-6.39
+Tyjae Spears,RB,5,with me,false,true,9.8,7.52,2.28
+Tyjae Spears,RB,6,with me,false,true,1.8,8.75,-6.95
+Tyjae Spears,RB,7,with me,false,false,,,
+Tyjae Spears,RB,8,with me,false,false,,,
+Tyjae Spears,RB,9,with me,false,false,,,
+Tyjae Spears,RB,10,with me,true,true,3.8,5.69,-1.89
+Tyjae Spears,RB,11,with me,false,false,,,
+Tyjae Spears,RB,12,with me,false,false,,,
+Tyjae Spears,RB,13,with me,false,false,,,
+Carolina Panthers,DEF,1,before,false,true,-5.75,8.27,-14.02
+Carolina Panthers,DEF,2,before,false,true,32.25,13.3,18.95
+Carolina Panthers,DEF,3,before,false,true,11.25,13.92,-2.67
+Carolina Panthers,DEF,4,before,false,true,0.75,5.19,-4.44
+Carolina Panthers,DEF,5,before,false,false,,,
+Carolina Panthers,DEF,6,before,false,true,16.25,15.87,0.38
+Carolina Panthers,DEF,7,before,false,true,1.5,12.85,-11.35
+Carolina Panthers,DEF,8,before,false,true,7.25,7.58,-0.33
+Carolina Panthers,DEF,9,before,false,true,9.0,10.55,-1.55
+Carolina Panthers,DEF,10,before,false,true,19.25,10.46,8.79
+Carolina Panthers,DEF,11,with me,true,true,6.75,10.71,-3.96
+Carolina Panthers,DEF,12,after,false,true,17.25,10.03,7.22
+Carolina Panthers,DEF,13,after,false,true,2.0,7.71,-5.71
+Cleveland Browns,DEF,1,with me,true,true,1.75,9.34,-7.59
+Cleveland Browns,DEF,2,with me,true,true,14.5,9.34,5.16
+Cleveland Browns,DEF,3,with me,true,true,12.5,10.78,1.72
+Cleveland Browns,DEF,4,with me,true,true,16.25,13.3,2.95
+Cleveland Browns,DEF,5,with me,true,true,21.25,13.32,7.93
+Cleveland Browns,DEF,6,with me,true,true,19.75,10.64,9.11
+Cleveland Browns,DEF,7,with me,true,true,12.25,15.94,-3.69
+Cleveland Browns,DEF,8,with me,true,true,7.75,10.43,-2.68
+Cleveland Browns,DEF,9,with me,true,true,13.25,11.0,2.25
+Cleveland Browns,DEF,10,with me,false,true,12.0,8.68,3.32
+Cleveland Browns,DEF,11,with me,false,false,,,
+Cleveland Browns,DEF,12,with me,true,true,19.75,15.52,4.23
+Cleveland Browns,DEF,13,with me,true,true,21.75,7.7,14.05

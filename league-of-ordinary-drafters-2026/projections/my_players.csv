@@ -1,0 +1,44 @@
+player,position,games,beat_projection,fell_short,avg_diff,avg_projected,avg_actual,flagged_games_excluded
+Cleveland Browns,DEF,12,9,3,3.06,11.33,14.4,0
+Josh Cuevas,TE,2,2,0,2.61,2.14,4.75,0
+Malachi Fields,WR,12,5,7,1.64,6.35,7.99,0
+Jack Bech,WR,7,2,5,1.53,4.87,6.4,1
+Josh Cameron,WR,11,6,5,1.1,4.42,5.52,0
+Chris Rodriguez Jr.,RB,8,5,3,1.08,5.72,6.8,0
+J.J. McCarthy,QB,7,4,3,0.71,14.12,14.82,0
+Isaac TeSlaa,WR,11,5,6,0.52,4.24,4.75,1
+Elic Ayomanor,WR,12,6,6,0.3,6.36,6.66,0
+Malik Washington,WR,10,5,5,0.21,9.61,9.83,1
+Ryan Flournoy,WR,13,5,8,0.15,8.49,8.64,0
+Denzel Boston,WR,11,5,6,-0.07,9.9,9.84,0
+Mike Gesicki,TE,12,5,7,-0.08,9.46,9.38,0
+Davis Allen,TE,1,0,1,-0.08,3.88,3.8,0
+Kenyon Sadiq,TE,11,3,8,-0.18,7.2,7.02,1
+Jahan Dotson,WR,4,2,2,-0.23,6.73,6.5,0
+Keon Coleman,WR,11,3,8,-0.27,7.28,7.02,0
+Kayshon Boutte,WR,2,1,1,-0.52,6.52,6.0,0
+Tory Horton,WR,8,3,5,-0.55,4.24,3.69,0
+Darius Cooper,WR,6,2,4,-0.7,6.44,5.73,0
+Kaytron Allen,RB,10,3,7,-0.84,2.17,1.33,0
+Will Reichard,K,12,5,7,-1.09,9.51,8.42,0
+Kyle Williams,WR,7,2,5,-1.27,4.11,2.84,0
+Rhamondre Stevenson,RB,5,2,3,-1.42,13.58,12.16,1
+Xavier Worthy,WR,12,6,6,-1.51,8.77,7.26,0
+Gavin Bartholomew,TE,2,0,2,-1.52,2.27,0.75,1
+Kimani Vidal,RB,1,0,1,-1.59,8.49,6.9,0
+Kyle McCord,QB,4,1,3,-1.74,11.82,10.09,0
+Konata Mumpfield,WR,1,0,1,-1.98,1.98,0.0,1
+Drew Lock,QB,2,1,1,-1.99,19.08,17.1,0
+Kaleb Johnson,RB,2,0,2,-2.22,6.42,4.2,1
+Kevin Coleman Jr.,WR,3,0,3,-2.48,3.55,1.07,0
+George Holani,RB,7,1,6,-2.53,5.43,2.9,0
+Gunnar Helm,TE,12,2,10,-2.64,8.08,5.43,0
+Tyjae Spears,RB,6,2,4,-2.81,7.66,4.85,1
+J.K. Dobbins,RB,9,2,7,-3.52,9.54,6.02,1
+TreVeyon Henderson,RB,6,1,5,-3.62,9.26,5.63,0
+Ray Davis,RB,3,0,3,-3.78,3.88,0.1,0
+Carolina Panthers,DEF,1,0,1,-3.96,10.71,6.75,0
+Marvin Mims Jr.,WR,1,0,1,-4.86,4.86,0.0,0
+Daniel Jones,QB,10,1,9,-4.97,15.04,10.07,0
+Jayden Reed,WR,1,0,1,-7.05,12.05,5.0,1
+Joe Fagnano,QB,1,0,1,-10.91,10.61,-0.3,0

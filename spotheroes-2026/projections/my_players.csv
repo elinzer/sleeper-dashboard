@@ -1,0 +1,31 @@
+player,position,games,beat_projection,fell_short,avg_diff,avg_projected,avg_actual,flagged_games_excluded
+Dallas Goedert,TE,1,1,0,13.77,9.93,23.7,1
+Jakobi Meyers,WR,1,1,0,6.66,10.64,17.3,0
+C.J. Stroud,QB,6,4,2,3.8,18.22,22.02,0
+Minnesota Vikings,DEF,12,8,4,3.38,7.62,11.0,0
+Isaiah Likely,TE,12,7,5,2.83,12.31,15.14,0
+Khalil Shakir,WR,7,5,2,2.39,9.57,11.96,0
+Michael Mayer,TE,2,1,1,2.33,6.37,8.7,0
+T.J. Hockenson,TE,5,4,1,2.32,10.42,12.74,0
+Ashton Jeanty,RB,12,6,6,1.64,14.31,15.95,0
+Ollie Gordon II,RB,8,5,3,1.04,12.32,13.36,1
+Tetairoa McMillan,WR,12,6,6,0.85,14.41,15.27,0
+Houston Texans,DEF,4,2,2,0.77,8.48,9.25,0
+Quinshon Judkins,RB,11,3,8,0.22,11.34,11.56,0
+Tre Tucker,WR,10,2,8,0.2,9.2,9.4,0
+Josh Allen,QB,12,5,7,0.07,22.3,22.37,0
+DJ Moore,WR,9,5,4,0.04,12.41,12.46,1
+Brandon Aubrey,K,6,3,3,-0.2,9.37,9.17,0
+Rashod Bateman,WR,4,1,3,-0.48,7.68,7.2,1
+Evan McPherson,K,3,1,2,-0.49,8.16,7.67,0
+Matt Gay,K,1,0,1,-1.05,9.05,8.0,0
+Sam Darnold,QB,5,2,3,-1.22,15.44,14.23,0
+RJ Harvey,RB,1,0,1,-1.43,9.53,8.1,0
+Bijan Robinson,RB,12,5,7,-2.36,21.87,19.52,0
+Jordan Addison,WR,4,1,3,-2.82,11.12,8.3,0
+New England Patriots,DEF,1,0,1,-2.84,8.84,6.0,0
+Eddy Pineiro,K,1,0,1,-4.45,8.45,4.0,0
+Justin Herbert,QB,3,0,3,-4.99,16.61,11.63,0
+MarShawn Lloyd,RB,3,0,3,-5.33,10.37,5.03,0
+Harrison Mevis,K,2,0,2,-5.8,7.8,2.0,0
+Quentin Johnston,WR,2,0,2,-7.32,10.38,3.05,0

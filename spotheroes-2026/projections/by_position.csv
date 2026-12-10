@@ -1,0 +1,7 @@
+position,games,avg_miss,avg_bias,games_excl_flagged,avg_miss_excl_flagged,avg_bias_excl_flagged
+DEF,138,4.39,-0.15,138,4.39,-0.15
+K,130,3.96,0.35,130,3.96,0.35
+QB,202,6.01,-0.2,199,5.82,0.08
+RB,459,6.12,-0.02,442,6.03,0.3
+TE,201,5.71,-0.58,194,5.58,-0.27
+WR,539,6.39,-0.3,526,6.32,-0.12

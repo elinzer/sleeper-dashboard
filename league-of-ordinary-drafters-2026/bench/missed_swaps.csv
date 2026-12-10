@@ -1,0 +1,85 @@
+week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,starter_points,starter_projected,points_missed,bench_flag,starter_flag,taxi_ir_status
+11,Jack Bech,WR,22.8,5.42,Ryan Flournoy,WR,2.1,9.99,20.7,,,uncertain
+4,Keon Coleman,WR,23.6,4.82,TreVeyon Henderson,FLEX,4.2,9.6,19.4,,,uncertain
+10,Ryan Flournoy,WR,19.1,8.95,Darius Cooper,WR,0.0,,19.1,,bye,uncertain
+8,Gunnar Helm,TE,17.1,8.08,Keon Coleman,SUPER_FLEX,1.4,8.27,15.7,,,uncertain
+10,Malik Washington,WR,15.36,9.42,Darius Cooper,WR,0.0,,15.36,,bye,uncertain
+2,TreVeyon Henderson,RB,13.6,9.54,Mike Gesicki,SUPER_FLEX,0.0,6.99,13.6,,,uncertain
+10,Elic Ayomanor,WR,12.9,9.01,Darius Cooper,WR,0.0,,12.9,,bye,uncertain
+10,Drew Lock,QB,19.6,18.38,Daniel Jones,QB,7.22,14.56,12.38,,,uncertain
+2,Keon Coleman,WR,12.3,3.1,Mike Gesicki,SUPER_FLEX,0.0,6.99,12.3,,,uncertain
+10,J.J. McCarthy,QB,19.12,18.19,Daniel Jones,QB,7.22,14.56,11.9,,,uncertain
+12,Kyle McCord,QB,11.82,14.84,Xavier Worthy,SUPER_FLEX,0.0,5.02,11.82,,,uncertain
+8,Chris Rodriguez Jr.,RB,12.8,6.21,J.K. Dobbins,RB,1.3,8.73,11.5,,,uncertain
+12,Elic Ayomanor,WR,10.8,6.65,Xavier Worthy,SUPER_FLEX,0.0,5.02,10.8,,,uncertain
+5,J.K. Dobbins,RB,15.4,9.12,TreVeyon Henderson,FLEX,4.8,10.93,10.6,,,uncertain
+8,Jahan Dotson,WR,11.5,5.41,Keon Coleman,SUPER_FLEX,1.4,8.27,10.1,,,uncertain
+8,Kyle Williams,WR,11.3,8.64,Keon Coleman,SUPER_FLEX,1.4,8.27,9.9,,,uncertain
+10,Isaac TeSlaa,WR,9.9,4.11,Darius Cooper,WR,0.0,,9.9,,bye,uncertain
+11,Kayshon Boutte,WR,12.0,6.77,Ryan Flournoy,WR,2.1,9.99,9.9,,,uncertain
+11,Xavier Worthy,WR,11.8,6.81,Ryan Flournoy,WR,2.1,9.99,9.7,,,uncertain
+4,Isaac TeSlaa,WR,13.5,4.45,TreVeyon Henderson,FLEX,4.2,9.6,9.3,,,uncertain
+10,Jahan Dotson,WR,9.3,6.85,Darius Cooper,WR,0.0,,9.3,,bye,uncertain
+1,Jack Bech,WR,11.3,5.58,Chris Rodriguez Jr.,FLEX,2.3,7.54,9.0,,,uncertain
+2,Tyjae Spears,RB,9.0,7.67,Mike Gesicki,SUPER_FLEX,0.0,6.99,9.0,,,uncertain
+2,Malik Washington,WR,8.7,9.26,Mike Gesicki,SUPER_FLEX,0.0,6.99,8.7,,,uncertain
+6,George Holani,RB,8.0,6.03,Josh Cameron,FLEX,0.0,3.52,8.0,,,uncertain
+9,Chris Rodriguez Jr.,RB,11.2,5.89,J.K. Dobbins,RB,3.2,9.66,8.0,,,uncertain
+11,Darius Cooper,WR,9.9,3.7,Ryan Flournoy,WR,2.1,9.99,7.8,,,uncertain
+2,Ryan Flournoy,WR,7.3,7.74,Mike Gesicki,SUPER_FLEX,0.0,6.99,7.3,,,uncertain
+13,Isaac TeSlaa,WR,10.8,3.52,Josh Cameron,FLEX,3.5,8.42,7.3,,,uncertain
+5,Ryan Flournoy,WR,12.0,8.33,TreVeyon Henderson,FLEX,4.8,10.93,7.2,,,uncertain
+12,Gunnar Helm,TE,7.0,6.86,Xavier Worthy,SUPER_FLEX,0.0,5.02,7.0,,,uncertain
+8,Tory Horton,WR,7.6,6.86,Keon Coleman,SUPER_FLEX,1.4,8.27,6.2,,,uncertain
+1,Elic Ayomanor,WR,8.1,2.89,Chris Rodriguez Jr.,FLEX,2.3,7.54,5.8,,,uncertain
+3,Chris Rodriguez Jr.,RB,9.7,4.76,TreVeyon Henderson,RB,3.9,12.63,5.8,,,uncertain
+3,Isaac TeSlaa,WR,9.6,4.48,Xavier Worthy,WR,4.0,10.41,5.6,,,uncertain
+10,Kyle McCord,QB,12.76,13.08,Daniel Jones,QB,7.22,14.56,5.54,,,uncertain
+6,Chris Rodriguez Jr.,RB,5.5,4.04,Josh Cameron,FLEX,0.0,3.52,5.5,,,uncertain
+4,Chris Rodriguez Jr.,RB,9.5,5.38,TreVeyon Henderson,FLEX,4.2,9.6,5.3,,,uncertain
+11,Josh Cameron,WR,7.4,3.71,Ryan Flournoy,WR,2.1,9.99,5.3,,,uncertain
+9,Daniel Jones,QB,12.3,17.0,J.J. McCarthy,QB,7.28,15.86,5.02,,,uncertain
+5,Tyjae Spears,RB,9.8,7.52,TreVeyon Henderson,FLEX,4.8,10.93,5.0,,,uncertain
+6,J.J. McCarthy,QB,18.32,0.87,J.K. Dobbins,SUPER_FLEX,13.6,7.55,4.72,,,uncertain
+7,Elic Ayomanor,WR,7.4,6.77,Darius Cooper,SUPER_FLEX,2.7,9.58,4.7,,,uncertain
+2,Isaac TeSlaa,WR,4.6,3.95,Mike Gesicki,SUPER_FLEX,0.0,6.99,4.6,,,uncertain
+3,Josh Cameron,WR,8.2,2.36,Xavier Worthy,WR,4.0,10.41,4.2,,,uncertain
+7,Gunnar Helm,TE,6.9,7.01,Darius Cooper,SUPER_FLEX,2.7,9.58,4.2,,,uncertain
+10,Kaleb Johnson,RB,4.2,6.55,J.K. Dobbins,FLEX,0.0,,4.2,,did not play,uncertain
+12,Kaleb Johnson,RB,4.2,6.29,Xavier Worthy,SUPER_FLEX,0.0,5.02,4.2,,,uncertain
+1,Malik Washington,WR,6.3,8.22,Chris Rodriguez Jr.,FLEX,2.3,7.54,4.0,,,uncertain
+3,Tory Horton,WR,7.8,3.58,Xavier Worthy,WR,4.0,10.41,3.8,,,uncertain
+7,Josh Cuevas,TE,6.5,2.18,Darius Cooper,SUPER_FLEX,2.7,9.58,3.8,,,uncertain
+13,Ryan Flournoy,WR,7.3,8.23,Josh Cameron,FLEX,3.5,8.42,3.8,,,uncertain
+2,J.K. Dobbins,RB,3.6,12.88,Mike Gesicki,SUPER_FLEX,0.0,6.99,3.6,,,uncertain
+4,Tory Horton,WR,7.6,4.08,TreVeyon Henderson,FLEX,4.2,9.6,3.4,,,uncertain
+4,J.K. Dobbins,RB,7.2,8.19,TreVeyon Henderson,FLEX,4.2,9.6,3.0,,,uncertain
+6,TreVeyon Henderson,RB,3.0,5.89,Josh Cameron,FLEX,0.0,3.52,3.0,,,uncertain
+10,Jack Bech,WR,3.0,3.84,Darius Cooper,WR,0.0,,3.0,,bye,uncertain
+3,Rhamondre Stevenson,RB,6.8,10.75,TreVeyon Henderson,RB,3.9,12.63,2.9,,,uncertain
+5,Josh Cameron,WR,7.3,3.37,TreVeyon Henderson,FLEX,4.8,10.93,2.5,,,uncertain
+8,Darius Cooper,WR,3.9,7.95,Keon Coleman,SUPER_FLEX,1.4,8.27,2.5,,,uncertain
+8,Davis Allen,TE,3.8,3.88,Keon Coleman,SUPER_FLEX,1.4,8.27,2.4,,,uncertain
+10,Mike Gesicki,TE,2.4,11.32,J.K. Dobbins,FLEX,0.0,,2.4,,did not play,uncertain
+12,Darius Cooper,WR,2.4,2.94,Xavier Worthy,SUPER_FLEX,0.0,5.02,2.4,,,uncertain
+6,Tory Horton,WR,2.3,3.29,Josh Cameron,FLEX,0.0,3.52,2.3,,,uncertain
+6,Kyle Williams,WR,2.2,2.22,Josh Cameron,FLEX,0.0,3.52,2.2,,,uncertain
+1,Tyjae Spears,RB,4.4,9.61,Chris Rodriguez Jr.,FLEX,2.3,7.54,2.1,,,uncertain
+10,Keon Coleman,WR,2.1,7.48,Darius Cooper,WR,0.0,,2.1,,bye,uncertain
+2,Kyle Williams,WR,2.0,3.16,Mike Gesicki,SUPER_FLEX,0.0,6.99,2.0,,,uncertain
+4,Josh Cameron,WR,6.2,3.73,TreVeyon Henderson,FLEX,4.2,9.6,2.0,,,uncertain
+1,Ryan Flournoy,WR,4.2,6.82,Chris Rodriguez Jr.,FLEX,2.3,7.54,1.9,,,uncertain
+6,Tyjae Spears,RB,1.8,8.75,Josh Cameron,FLEX,0.0,3.52,1.8,low snaps (possibly left hurt),,uncertain
+8,Josh Cuevas,TE,3.0,2.1,Keon Coleman,SUPER_FLEX,1.4,8.27,1.6,,,uncertain
+10,Kevin Coleman Jr.,WR,1.6,5.12,Darius Cooper,WR,0.0,,1.6,,bye,uncertain
+11,Gunnar Helm,TE,4.4,9.59,Kyle McCord,SUPER_FLEX,2.98,11.49,1.42,,,uncertain
+2,Chris Rodriguez Jr.,RB,1.3,6.58,Mike Gesicki,SUPER_FLEX,0.0,6.99,1.3,,,uncertain
+6,Elic Ayomanor,WR,1.3,6.09,Josh Cameron,FLEX,0.0,3.52,1.3,,,uncertain
+11,Daniel Jones,QB,4.06,,Kyle McCord,SUPER_FLEX,2.98,11.49,1.08,,,uncertain
+7,Daniel Jones,QB,3.62,11.41,Darius Cooper,SUPER_FLEX,2.7,9.58,0.92,,,uncertain
+7,George Holani,RB,3.3,7.12,Darius Cooper,SUPER_FLEX,2.7,9.58,0.6,,,uncertain
+9,Keon Coleman,WR,4.7,8.09,Malik Washington,WR,4.1,11.01,0.6,,,uncertain
+3,Kyle Williams,WR,4.4,3.16,Xavier Worthy,WR,4.0,10.41,0.4,,,uncertain
+5,George Holani,RB,5.1,7.08,TreVeyon Henderson,FLEX,4.8,10.93,0.3,,,uncertain
+3,Ryan Flournoy,WR,4.2,7.82,Xavier Worthy,WR,4.0,10.41,0.2,,,uncertain
+9,Tory Horton,WR,4.2,6.62,Malik Washington,WR,4.1,11.01,0.1,,,uncertain

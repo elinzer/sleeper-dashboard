@@ -1,0 +1,34 @@
+week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,starter_points,starter_projected,points_missed,bench_flag,starter_flag,taxi_ir_status
+6,Tre Tucker,WR,26.7,9.04,Rashod Bateman,WR,0.0,6.19,26.7,,low snaps (possibly left hurt),uncertain
+9,C.J. Stroud,QB,36.36,16.39,Josh Allen,QB,13.86,22.04,22.5,,,uncertain
+1,Dallas Goedert,TE,23.7,9.93,Quinshon Judkins,FLEX,7.0,10.69,16.7,,,uncertain
+8,DJ Moore,WR,15.6,13.95,Tre Tucker,WR,0.0,11.1,15.6,,,uncertain
+11,Houston Texans,DEF,15.0,8.83,Minnesota Vikings,DEF,0.0,5.97,15.0,,,uncertain
+13,Tetairoa McMillan,WR,22.4,13.35,DJ Moore,WR,7.5,13.08,14.9,,,uncertain
+12,T.J. Hockenson,TE,18.3,10.74,Isaiah Likely,TE,4.0,14.38,14.3,,,uncertain
+10,Minnesota Vikings,DEF,21.0,6.71,Houston Texans,DEF,7.0,8.19,14.0,,,uncertain
+8,Khalil Shakir,WR,11.4,9.19,Tre Tucker,WR,0.0,11.1,11.4,,,uncertain
+3,DJ Moore,WR,12.7,12.33,Tetairoa McMillan,WR,3.7,14.15,9.0,,,uncertain
+13,Isaiah Likely,TE,18.7,14.19,T.J. Hockenson,TE,10.8,10.49,7.9,,,uncertain
+11,C.J. Stroud,QB,21.46,20.07,Josh Allen,QB,14.16,24.25,7.3,,,uncertain
+7,Quinshon Judkins,RB,23.4,11.03,Bijan Robinson,RB,16.2,23.58,7.2,,,uncertain
+11,T.J. Hockenson,TE,11.5,8.9,Isaiah Likely,TE,4.5,14.53,7.0,,,uncertain
+4,Tre Tucker,WR,8.4,8.45,DJ Moore,WR,2.7,13.81,5.7,,,uncertain
+12,Ashton Jeanty,RB,13.8,13.04,Quinshon Judkins,FLEX,8.6,13.47,5.2,,,uncertain
+13,Quinshon Judkins,RB,10.4,10.73,Ollie Gordon II,RB,5.6,9.45,4.8,,low snaps (possibly left hurt),uncertain
+3,Tre Tucker,WR,8.3,8.84,Tetairoa McMillan,WR,3.7,14.15,4.6,,,uncertain
+9,Khalil Shakir,WR,9.8,9.01,Quinshon Judkins,FLEX,5.5,11.97,4.3,,,uncertain
+2,Jordan Addison,WR,4.1,10.91,DJ Moore,WR,-0.1,13.09,4.2,,low snaps (possibly left hurt),uncertain
+9,Tre Tucker,WR,9.5,10.95,Quinshon Judkins,FLEX,5.5,11.97,4.0,,,uncertain
+4,Rashod Bateman,WR,6.6,8.09,DJ Moore,WR,2.7,13.81,3.9,,,uncertain
+4,Quinshon Judkins,RB,21.6,10.65,Ashton Jeanty,RB,18.6,15.15,3.0,,,uncertain
+12,Khalil Shakir,WR,6.3,7.37,DJ Moore,WR,3.5,10.07,2.8,,,uncertain
+5,Ashton Jeanty,RB,10.7,12.64,Quinshon Judkins,RB,8.0,11.36,2.7,,,uncertain
+4,Michael Mayer,TE,16.2,5.49,Isaiah Likely,TE,13.6,11.34,2.6,,,uncertain
+2,Quentin Johnston,WR,2.4,9.76,DJ Moore,WR,-0.1,13.09,2.5,,low snaps (possibly left hurt),uncertain
+3,Rashod Bateman,WR,5.7,10.85,Tetairoa McMillan,WR,3.7,14.15,2.0,,,uncertain
+9,Ollie Gordon II,RB,7.4,14.73,Quinshon Judkins,FLEX,5.5,11.97,1.9,,,uncertain
+9,T.J. Hockenson,TE,7.3,11.08,Quinshon Judkins,FLEX,5.5,11.97,1.8,,,uncertain
+2,Quinshon Judkins,RB,9.8,12.3,Isaiah Likely,FLEX,8.3,11.76,1.5,,,uncertain
+1,RJ Harvey,RB,8.1,9.53,Quinshon Judkins,FLEX,7.0,10.69,1.1,,,uncertain
+10,Quinshon Judkins,RB,16.1,9.78,Ollie Gordon II,RB,15.5,12.98,0.6,,,uncertain

@@ -1,0 +1,48 @@
+player,position,acquired,left,weeks_with_me,weeks_started,points_as_starter,ppg_before,games_before,vs_proj_before,ppg_with_me,games_with_me,vs_proj_with_me,ppg_after,games_after,vs_proj_after,on_roster_now
+Cleveland Browns,DEF,on roster before this season,still on roster,13,11,160.75,,0,,14.4,12,3.06,,0,,true
+J.J. McCarthy,QB,on roster before this season,still on roster,13,5,66.32,,0,,12.99,8,0.71,,0,,true
+Denzel Boston,WR,"draft round 2, pick 13",still on roster,13,0,0.0,,0,,9.84,11,-0.07,,0,,true
+Daniel Jones,QB,"trade with Kalamazaddies, week 1",still on roster,13,8,84.78,,0,,9.52,11,-4.97,,0,,true
+Mike Gesicki,TE,"trade with Tush Push, week 1",still on roster,13,11,110.2,,0,,9.38,12,-0.08,,0,,true
+Malik Washington,WR,"draft round 4, pick 37",still on roster,13,8,71.2,,0,,9.23,11,-0.41,,0,,true
+Ryan Flournoy,WR,on roster before this season,still on roster,13,7,58.2,,0,,8.64,13,0.15,,0,,true
+Will Reichard,K,"waiver ($0), week 1",still on roster,13,13,101.0,,0,,8.42,12,-1.09,,0,,true
+Malachi Fields,WR,"draft round 2, pick 24",still on roster,13,0,0.0,,0,,7.99,12,1.64,,0,,true
+Xavier Worthy,WR,on roster before this season,still on roster,13,10,75.3,,0,,7.26,12,-1.51,,0,,true
+Keon Coleman,WR,on roster before this season,still on roster,13,5,33.4,,0,,7.02,11,-0.27,,0,,true
+Elic Ayomanor,WR,on roster before this season,still on roster,13,4,31.4,,0,,6.66,12,0.3,,0,,true
+Kenyon Sadiq,TE,"draft round 1, pick 7",still on roster,13,0,0.0,,0,,6.54,12,-0.93,,0,,true
+J.K. Dobbins,RB,on roster before this season,still on roster,13,8,36.3,,0,,6.25,10,-3.33,,0,,true
+Jack Bech,WR,"added by commissioner, week 1",still on roster,13,2,5.8,,0,,5.6,8,0.71,,0,,true
+Gunnar Helm,TE,on roster before this season,still on roster,13,7,29.8,,0,,5.43,12,-2.64,,0,,true
+Tyjae Spears,RB,on roster before this season,still on roster,13,1,3.8,,0,,4.41,7,-3.4,,0,,true
+Isaac TeSlaa,WR,"added by commissioner, week 1",still on roster,13,0,0.0,,0,,4.36,12,-0.05,,0,,true
+Jayden Reed,WR,"trade with Team Awesome 🌪️ - L, week 1",still on roster,13,2,6.4,,0,,3.2,2,-8.59,,0,,true
+Kaytron Allen,RB,"draft round 3, pick 30",still on roster,13,0,0.0,,0,,1.21,11,-0.84,,0,,true
+Garrett Nussmeier,QB,"draft round 3, pick 25",still on roster,13,0,0.0,,0,,,0,,,0,,true
+Josh Cameron,WR,"free agent, week 2",still on roster,12,4,30.0,10.0,1,9.56,5.52,11,1.1,,0,,true
+Drew Lock,QB,"waiver ($0), week 4",still on roster,9,1,14.6,21.09,2,12.97,17.1,2,-1.98,,0,,true
+Chris Rodriguez Jr.,RB,on roster before this season,"traded to Tush Push, week 9",9,1,2.3,,0,,6.8,8,1.08,7.65,4,-2.91,false
+Tory Horton,WR,on roster before this season,"dropped, week 10",9,0,0.0,,0,,3.69,8,-0.55,0.0,3,-2.71,false
+Jahan Dotson,WR,"waiver ($5), week 6","dropped, week 13",7,0,0.0,7.77,6,3.79,6.5,4,-0.23,,0,,false
+Darius Cooper,WR,"trade with HaNacua Matata, week 7",still on roster,7,4,18.2,7.65,6,4.14,5.73,6,-0.7,,0,,true
+TreVeyon Henderson,RB,on roster before this season,"traded to Team Awesome 🌪️ - L, week 8",7,4,17.2,,0,,5.63,6,-3.62,,0,,false
+George Holani,RB,"waiver ($10), week 3","dropped, week 11",7,0,0.0,5.4,3,-0.99,2.9,7,-2.53,,0,,false
+Kyle Williams,WR,"waiver ($0), week 6","dropped, week 9",7,0,0.0,,0,,2.84,7,-1.27,0.0,3,-4.02,false
+Rhamondre Stevenson,RB,"added by commissioner, week 1","traded to HaNacua Matata, week 7",6,5,57.6,,0,,10.73,6,-2.63,18.07,6,4.33,false
+Jayden Higgins,WR,"trade with Team Awesome 🌪️ - L, week 8",still on roster,6,0,0.0,,0,,,0,,,0,,true
+Kyle McCord,QB,"waiver ($0), week 10",still on roster,4,2,15.76,,0,,10.09,4,-1.74,,0,,true
+Kayshon Boutte,WR,"waiver ($8), week 9",still on roster,4,0,0.0,7.86,8,1.51,6.0,2,-0.52,,0,,true
+Kaleb Johnson,RB,"waiver ($13), week 9","dropped, week 13",4,1,1.2,3.31,7,-0.55,3.2,3,-1.75,,0,,false
+Gavin Bartholomew,TE,"waiver ($1), week 10",still on roster,3,0,0.0,3.33,9,1.91,1.17,3,-1.23,,0,,true
+Kevin Coleman Jr.,WR,"draft round 3, pick 36","dropped, week 10",3,0,0.0,,0,,1.07,3,-2.48,1.67,3,-0.83,false
+Ray Davis,RB,on roster before this season,"dropped, week 3",3,0,0.0,,0,,0.1,3,-3.78,1.6,9,0.47,false
+Marvin Mims Jr.,WR,"draft round 5, pick 49","dropped, week 3",3,0,0.0,,0,,0.0,1,-4.86,3.5,9,-0.44,false
+Will Shipley,RB,"waiver ($15), week 4","dropped, week 6",2,1,8.3,2.88,4,0.72,8.3,1,-2.15,2.87,3,-2.67,false
+Kimani Vidal,RB,"free agent, week 12",still on roster,2,1,6.9,5.46,10,0.84,6.9,1,-1.59,,0,,true
+Josh Cuevas,TE,"waiver ($7), week 6","dropped, week 9",2,0,0.0,4.15,6,2.75,4.75,2,2.61,2.62,4,-0.13,false
+Konata Mumpfield,WR,"waiver ($15), week 3","dropped, week 6",2,0,0.0,7.17,3,4.72,0.85,2,-1.27,5.47,7,-0.35,false
+Athan Kaliakmanis,QB,"waiver ($0), week 4","dropped, week 6",2,0,0.0,13.04,1,,,0,,,0,,false
+Carolina Panthers,DEF,"waiver ($0), week 11","dropped, week 11",1,1,6.75,10.19,9,-0.69,6.75,1,-3.96,9.62,2,0.76,false
+Davis Allen,TE,"waiver ($6), week 7","dropped, week 9",1,0,0.0,5.04,7,2.76,3.8,1,-0.08,4.6,3,1.15,false
+Joe Fagnano,QB,"waiver ($0), week 9","dropped, week 9",1,0,0.0,-0.06,1,,-0.3,1,-10.91,,0,,false
