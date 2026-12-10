@@ -2,9 +2,9 @@ league,season,week,team_name,player,position,lineup,projected,actual,diff,flag,p
 SpotHeroes,2026,1,Bijan Mustard,Minnesota Vikings,DEF,started,7.25,10.0,2.75,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Harrison Mevis,K,started,7.02,1.0,-6.02,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Josh Allen,QB,started,19.03,34.66,15.63,,retrieved later,true
-SpotHeroes,2026,1,Bijan Mustard,Quinshon Judkins,RB,started,10.69,7.0,-3.69,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Ashton Jeanty,RB,started,15.78,32.7,16.92,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Bijan Robinson,RB,started,19.05,29.3,10.25,,retrieved later,true
+SpotHeroes,2026,1,Bijan Mustard,Quinshon Judkins,RB,started,10.69,7.0,-3.69,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Isaiah Likely,TE,started,10.47,26.8,16.33,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,DJ Moore,WR,started,10.88,21.0,10.12,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Tetairoa McMillan,WR,started,14.85,9.5,-5.35,,retrieved later,true
@@ -12,77 +12,77 @@ SpotHeroes,2026,1,Bijan Mustard,Justin Herbert,QB,benched,16.99,14.26,-2.73,,ret
 SpotHeroes,2026,1,Bijan Mustard,MarShawn Lloyd,RB,benched,9.4,3.7,-5.7,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,RJ Harvey,RB,benched,9.53,8.1,-1.43,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Dallas Goedert,TE,benched,9.93,23.7,13.77,,retrieved later,true
-SpotHeroes,2026,1,Bijan Mustard,Quentin Johnston,WR,benched,10.99,3.7,-7.29,,retrieved later,true
 SpotHeroes,2026,1,Bijan Mustard,Jordan Addison,WR,benched,11.64,0.0,-11.64,,retrieved later,true
+SpotHeroes,2026,1,Bijan Mustard,Quentin Johnston,WR,benched,10.99,3.7,-7.29,,retrieved later,true
 SpotHeroes,2026,1,Chase Your Achane,Seattle Seahawks,DEF,started,8.79,13.0,4.21,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Jason Myers,K,started,6.91,7.0,0.09,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Dak Prescott,QB,started,17.38,15.4,-1.98,,retrieved later,false
-SpotHeroes,2026,1,Chase Your Achane,Breece Hall,RB,started,15.46,19.8,4.34,,retrieved later,false
-SpotHeroes,2026,1,Chase Your Achane,De'Von Achane,RB,started,16.39,10.6,-5.79,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Jeremiyah Love,RB,started,11.74,13.0,1.26,,retrieved later,false
+SpotHeroes,2026,1,Chase Your Achane,De'Von Achane,RB,started,16.39,10.6,-5.79,,retrieved later,false
+SpotHeroes,2026,1,Chase Your Achane,Breece Hall,RB,started,15.46,19.8,4.34,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Kyle Pitts Sr.,TE,started,9.65,0.0,-9.65,,retrieved later,false
-SpotHeroes,2026,1,Chase Your Achane,Drake London,WR,started,14.13,5.5,-8.63,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Ja'Marr Chase,WR,started,20.29,3.2,-17.09,,retrieved later,false
+SpotHeroes,2026,1,Chase Your Achane,Drake London,WR,started,14.13,5.5,-8.63,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Baker Mayfield,QB,benched,18.5,8.64,-9.86,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Jadarian Price,RB,benched,9.6,7.8,-1.8,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Mike Washington Jr.,RB,benched,6.91,4.1,-2.81,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Jake Ferguson,TE,benched,9.04,2.6,-6.44,,retrieved later,false
-SpotHeroes,2026,1,Chase Your Achane,Jameson Williams,WR,benched,14.08,8.5,-5.58,,retrieved later,false
 SpotHeroes,2026,1,Chase Your Achane,Makai Lemon,WR,benched,6.45,2.5,-3.95,,retrieved later,false
+SpotHeroes,2026,1,Chase Your Achane,Jameson Williams,WR,benched,14.08,8.5,-5.58,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Los Angeles Rams,DEF,started,7.1,2.0,-5.1,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Ka'imi Fairbairn,K,started,6.8,9.0,2.2,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Patrick Mahomes,QB,started,14.62,22.66,8.04,,retrieved later,false
+SpotHeroes,2026,1,Glorious Purpose,Bhayshul Tuten,RB,started,10.47,9.8,-0.67,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Bucky Irving,RB,started,14.46,19.3,4.84,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Christian McCaffrey,RB,started,19.37,13.8,-5.57,,retrieved later,false
-SpotHeroes,2026,1,Glorious Purpose,Bhayshul Tuten,RB,started,10.47,9.8,-0.67,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Juwan Johnson,TE,started,10.38,14.4,4.02,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Justin Jefferson,WR,started,17.36,31.2,13.84,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,DeVonta Smith,WR,started,15.64,8.3,-7.34,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Kyler Murray,QB,benched,17.6,0.62,-16.98,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,9.69,11.6,1.91,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Brock Bowers,TE,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,1,Glorious Purpose,Brian Thomas Jr.,WR,benched,10.43,6.0,-4.43,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Courtland Sutton,WR,benched,10.23,3.1,-7.13,,retrieved later,false
+SpotHeroes,2026,1,Glorious Purpose,Brian Thomas Jr.,WR,benched,10.43,6.0,-4.43,,retrieved later,false
 SpotHeroes,2026,1,Glorious Purpose,Alec Pierce,WR,benched,9.29,10.1,0.81,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Jacksonville Jaguars,DEF,started,9.16,15.0,5.84,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Cam Little,K,started,6.53,12.0,5.47,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Jalen Hurts,QB,started,20.47,24.72,4.25,,retrieved later,false
-SpotHeroes,2026,1,GoJags,Kyren Williams,RB,started,14.48,15.5,1.02,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Chase Brown,RB,started,16.92,18.8,1.88,,retrieved later,false
+SpotHeroes,2026,1,GoJags,Kyren Williams,RB,started,14.48,15.5,1.02,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Harold Fannin Jr.,TE,started,10.49,4.1,-6.39,,retrieved later,false
-SpotHeroes,2026,1,GoJags,Rashee Rice,WR,started,12.77,9.9,-2.87,,retrieved later,false
 SpotHeroes,2026,1,GoJags,CeeDee Lamb,WR,started,15.98,15.4,-0.58,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Jaylen Waddle,WR,started,14.19,1.2,-12.99,,retrieved later,false
+SpotHeroes,2026,1,GoJags,Rashee Rice,WR,started,12.77,9.9,-2.87,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Trevor Lawrence,QB,benched,18.19,26.1,7.91,,retrieved later,false
-SpotHeroes,2026,1,GoJags,Jordan Mason,RB,benched,8.67,11.9,3.23,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Blake Corum,RB,benched,8.58,5.4,-3.18,,retrieved later,false
-SpotHeroes,2026,1,GoJags,Rome Odunze,WR,benched,11.08,7.2,-3.88,,retrieved later,false
-SpotHeroes,2026,1,GoJags,Josh Downs,WR,benched,12.08,5.7,-6.38,,retrieved later,false
+SpotHeroes,2026,1,GoJags,Jordan Mason,RB,benched,8.67,11.9,3.23,,retrieved later,false
 SpotHeroes,2026,1,GoJags,Jakobi Meyers,WR,benched,10.33,12.2,1.87,,retrieved later,false
+SpotHeroes,2026,1,GoJags,Josh Downs,WR,benched,12.08,5.7,-6.38,,retrieved later,false
+SpotHeroes,2026,1,GoJags,Rome Odunze,WR,benched,11.08,7.2,-3.88,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Houston Texans,DEF,started,7.11,-1.0,-8.11,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Chris Boswell,K,started,6.07,8.0,1.93,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Jayden Daniels,QB,started,16.77,17.66,0.89,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,David Montgomery,RB,started,15.02,28.9,13.88,,retrieved later,false
-SpotHeroes,2026,1,Kinex35,Javonte Williams,RB,started,16.9,24.2,7.3,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Kenneth Walker III,RB,started,13.46,34.1,20.64,,retrieved later,false
+SpotHeroes,2026,1,Kinex35,Javonte Williams,RB,started,16.9,24.2,7.3,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Trey McBride,TE,started,14.19,24.5,10.31,,retrieved later,false
-SpotHeroes,2026,1,Kinex35,Luther Burden III,WR,started,13.07,8.5,-4.57,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Jaxon Smith-Njigba,WR,started,19.6,26.2,6.6,,retrieved later,false
-SpotHeroes,2026,1,Kinex35,J.K. Dobbins,RB,benched,9.93,3.6,-6.33,,retrieved later,false
-SpotHeroes,2026,1,Kinex35,Chuba Hubbard,RB,benched,10.7,23.7,13.0,,retrieved later,false
+SpotHeroes,2026,1,Kinex35,Luther Burden III,WR,started,13.07,8.5,-4.57,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Tony Pollard,RB,benched,11.26,4.4,-6.86,,retrieved later,false
+SpotHeroes,2026,1,Kinex35,Chuba Hubbard,RB,benched,10.7,23.7,13.0,,retrieved later,false
+SpotHeroes,2026,1,Kinex35,J.K. Dobbins,RB,benched,9.93,3.6,-6.33,,retrieved later,false
+SpotHeroes,2026,1,Kinex35,Michael Pittman Jr.,WR,benched,10.19,8.8,-1.39,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Wan'Dale Robinson,WR,benched,11.16,8.8,-2.36,,retrieved later,false
 SpotHeroes,2026,1,Kinex35,Carnell Tate,WR,benched,10.56,7.8,-2.76,,retrieved later,false
-SpotHeroes,2026,1,Kinex35,Michael Pittman Jr.,WR,benched,10.19,8.8,-1.39,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Baltimore Ravens,DEF,started,7.35,7.0,-0.35,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Cameron Dicker,K,started,7.13,2.0,-5.13,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Lamar Jackson,QB,started,19.19,23.96,4.77,,retrieved later,false
-SpotHeroes,2026,1,LamarsJackedS0n,Cam Skattebo,RB,started,15.07,13.1,-1.97,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Derrick Henry,RB,started,15.09,35.3,20.21,,retrieved later,false
+SpotHeroes,2026,1,LamarsJackedS0n,Cam Skattebo,RB,started,15.07,13.1,-1.97,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Mark Andrews,TE,started,10.2,8.9,-1.3,,retrieved later,false
-SpotHeroes,2026,1,LamarsJackedS0n,Tee Higgins,WR,started,16.07,8.9,-7.17,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Puka Nacua,WR,started,20.9,12.4,-8.5,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Terry McLaurin,WR,started,11.98,3.4,-8.58,,retrieved later,false
+SpotHeroes,2026,1,LamarsJackedS0n,Tee Higgins,WR,started,16.07,8.9,-7.17,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Matthew Stafford,QB,benched,17.8,5.1,-12.7,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,8.89,10.0,1.11,,retrieved later,false
 SpotHeroes,2026,1,LamarsJackedS0n,TreVeyon Henderson,RB,benched,,0.0,,ruled out,projection unavailable,false
@@ -96,44 +96,44 @@ SpotHeroes,2026,1,Lisan al Gibbs ,Omarion Hampton,RB,started,15.76,7.3,-8.46,,re
 SpotHeroes,2026,1,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,21.86,32.6,10.74,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,Travis Etienne Jr.,RB,started,15.69,14.8,-0.89,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,Colston Loveland,TE,started,13.71,0.0,-13.71,,retrieved later,false
-SpotHeroes,2026,1,Lisan al Gibbs ,Christian Watson,WR,started,12.51,32.7,20.19,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,A.J. Brown,WR,started,16.81,5.6,-11.21,,retrieved later,false
+SpotHeroes,2026,1,Lisan al Gibbs ,Christian Watson,WR,started,12.51,32.7,20.19,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,Jared Goff,QB,benched,18.48,15.44,-3.04,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,Brock Purdy,QB,benched,18.05,22.1,4.05,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,Rhamondre Stevenson,RB,benched,16.27,14.5,-1.77,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,George Kittle,TE,benched,10.03,3.2,-6.83,,retrieved later,false
-SpotHeroes,2026,1,Lisan al Gibbs ,Emeka Egbuka,WR,benched,12.81,11.3,-1.51,,retrieved later,false
 SpotHeroes,2026,1,Lisan al Gibbs ,Marvin Harrison Jr.,WR,benched,9.63,4.3,-5.33,,retrieved later,false
+SpotHeroes,2026,1,Lisan al Gibbs ,Emeka Egbuka,WR,benched,12.81,11.3,-1.51,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Detroit Lions,DEF,started,7.35,11.0,3.65,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Harrison Butker,K,started,6.31,7.0,0.69,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Drake Maye,QB,started,19.26,12.82,-6.44,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Jonathan Taylor,RB,started,18.79,24.1,5.31,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,D'Andre Swift,RB,started,13.3,32.4,19.1,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Tyler Warren,TE,started,13.74,10.3,-3.44,,retrieved later,false
-SpotHeroes,2026,1,Nicolodeon!,Nico Collins,WR,started,16.4,21.2,4.8,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Zay Flowers,WR,started,15.55,26.0,10.45,,retrieved later,false
+SpotHeroes,2026,1,Nicolodeon!,Nico Collins,WR,started,16.4,21.2,4.8,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Mike Evans,WR,started,12.73,16.9,4.17,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Rico Dowdle,RB,benched,12.38,4.1,-8.28,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Hunter Henry,TE,benched,9.37,5.6,-3.77,,retrieved later,false
-SpotHeroes,2026,1,Nicolodeon!,Chris Godwin Jr.,WR,benched,11.75,8.3,-3.45,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Matthew Golden,WR,benched,8.99,15.5,6.51,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Khalil Shakir,WR,benched,10.23,9.0,-1.23,,retrieved later,false
+SpotHeroes,2026,1,Nicolodeon!,Chris Godwin Jr.,WR,benched,11.75,8.3,-3.45,,retrieved later,false
 SpotHeroes,2026,1,Nicolodeon!,Parker Washington,WR,benched,12.09,19.3,7.21,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Pittsburgh Steelers,DEF,started,9.22,20.0,10.78,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Jake Bates,K,started,7.22,7.0,-0.22,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Caleb Williams,QB,started,17.85,37.26,19.41,,retrieved later,false
-SpotHeroes,2026,1,Ward of the Rings,Kenny Gainwell,RB,started,12.15,2.8,-9.35,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,James Cook III,RB,started,16.29,8.9,-7.39,,retrieved later,false
+SpotHeroes,2026,1,Ward of the Rings,Kenny Gainwell,RB,started,12.15,2.8,-9.35,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Tucker Kraft,TE,started,10.52,9.5,-1.02,,retrieved later,false
-SpotHeroes,2026,1,Ward of the Rings,Amon-Ra St. Brown,WR,started,20.15,28.7,8.55,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Malik Nabers,WR,started,12.9,12.9,0.0,,retrieved later,false
+SpotHeroes,2026,1,Ward of the Rings,Amon-Ra St. Brown,WR,started,20.15,28.7,8.55,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Garrett Wilson,WR,started,14.79,13.9,-0.89,,retrieved later,false
-SpotHeroes,2026,1,Ward of the Rings,Jonathon Brooks,RB,benched,9.84,7.2,-2.64,,retrieved later,false
-SpotHeroes,2026,1,Ward of the Rings,Kyle Monangai,RB,benched,7.14,20.4,13.26,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,1,Ward of the Rings,Kyle Monangai,RB,benched,7.14,20.4,13.26,,retrieved later,false
+SpotHeroes,2026,1,Ward of the Rings,Jonathon Brooks,RB,benched,9.84,7.2,-2.64,,retrieved later,false
+SpotHeroes,2026,1,Ward of the Rings,Ladd McConkey,WR,benched,13.15,19.2,6.05,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,DK Metcalf,WR,benched,11.29,8.0,-3.29,,retrieved later,false
 SpotHeroes,2026,1,Ward of the Rings,Michael Wilson,WR,benched,10.32,10.6,0.28,,retrieved later,false
-SpotHeroes,2026,1,Ward of the Rings,Ladd McConkey,WR,benched,13.15,19.2,6.05,,retrieved later,false
 SpotHeroes,2026,1,caseyyydillaaa,Philadelphia Eagles,DEF,started,8.72,4.0,-4.72,,retrieved later,false
 SpotHeroes,2026,1,caseyyydillaaa,Brandon Aubrey,K,started,6.83,1.0,-5.83,,retrieved later,false
 SpotHeroes,2026,1,caseyyydillaaa,Joe Burrow,QB,started,20.4,15.16,-5.24,,retrieved later,false
@@ -147,104 +147,104 @@ SpotHeroes,2026,1,caseyyydillaaa,Tyler Loop,K,benched,7.05,14.0,6.95,,retrieved 
 SpotHeroes,2026,1,caseyyydillaaa,Bo Nix,QB,benched,16.53,3.44,-13.09,,retrieved later,false
 SpotHeroes,2026,1,caseyyydillaaa,Chris Rodriguez Jr.,RB,benched,7.46,2.3,-5.16,,retrieved later,false
 SpotHeroes,2026,1,caseyyydillaaa,Dalton Kincaid,TE,benched,8.53,18.0,9.47,,retrieved later,false
-SpotHeroes,2026,1,caseyyydillaaa,Jayden Reed,WR,benched,12.0,5.0,-7.0,,retrieved later,false
 SpotHeroes,2026,1,caseyyydillaaa,KC Concepcion Jr.,WR,benched,8.57,6.8,-1.77,,retrieved later,false
+SpotHeroes,2026,1,caseyyydillaaa,Jayden Reed,WR,benched,12.0,5.0,-7.0,,retrieved later,false
 SpotHeroes,2026,2,Bijan Mustard,Minnesota Vikings,DEF,started,6.34,18.0,11.66,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,Harrison Mevis,K,started,8.57,3.0,-5.57,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,Josh Allen,QB,started,21.56,39.82,18.26,,retrieved later,true
-SpotHeroes,2026,2,Bijan Mustard,Bijan Robinson,RB,started,22.27,11.1,-11.17,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,Ashton Jeanty,RB,started,15.69,10.3,-5.39,,retrieved later,true
-SpotHeroes,2026,2,Bijan Mustard,Isaiah Likely,TE,started,11.76,8.3,-3.46,,retrieved later,true
+SpotHeroes,2026,2,Bijan Mustard,Bijan Robinson,RB,started,22.27,11.1,-11.17,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,Dallas Goedert,TE,started,10.14,1.4,-8.74,low snaps (possibly left hurt),retrieved later,true
-SpotHeroes,2026,2,Bijan Mustard,Tetairoa McMillan,WR,started,14.55,15.1,0.55,,retrieved later,true
+SpotHeroes,2026,2,Bijan Mustard,Isaiah Likely,TE,started,11.76,8.3,-3.46,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,DJ Moore,WR,started,13.09,-0.1,-13.19,low snaps (possibly left hurt),retrieved later,true
+SpotHeroes,2026,2,Bijan Mustard,Tetairoa McMillan,WR,started,14.55,15.1,0.55,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,Justin Herbert,QB,benched,16.43,6.88,-9.55,,retrieved later,true
+SpotHeroes,2026,2,Bijan Mustard,Quinshon Judkins,RB,benched,12.3,9.8,-2.5,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,RJ Harvey,RB,benched,,0.0,,did not play,projection unavailable,true
 SpotHeroes,2026,2,Bijan Mustard,MarShawn Lloyd,RB,benched,11.64,7.6,-4.04,,retrieved later,true
-SpotHeroes,2026,2,Bijan Mustard,Quinshon Judkins,RB,benched,12.3,9.8,-2.5,,retrieved later,true
-SpotHeroes,2026,2,Bijan Mustard,Jordan Addison,WR,benched,10.91,4.1,-6.81,,retrieved later,true
 SpotHeroes,2026,2,Bijan Mustard,Quentin Johnston,WR,benched,9.76,2.4,-7.36,,retrieved later,true
+SpotHeroes,2026,2,Bijan Mustard,Jordan Addison,WR,benched,10.91,4.1,-6.81,,retrieved later,true
 SpotHeroes,2026,2,Chase Your Achane,Seattle Seahawks,DEF,started,8.87,8.0,-0.87,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Jason Myers,K,started,8.29,7.0,-1.29,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Dak Prescott,QB,started,18.99,29.76,10.77,,retrieved later,false
-SpotHeroes,2026,2,Chase Your Achane,Jeremiyah Love,RB,started,12.38,7.5,-4.88,,retrieved later,false
-SpotHeroes,2026,2,Chase Your Achane,De'Von Achane,RB,started,16.75,12.3,-4.45,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Breece Hall,RB,started,14.23,14.2,-0.03,,retrieved later,false
+SpotHeroes,2026,2,Chase Your Achane,De'Von Achane,RB,started,16.75,12.3,-4.45,,retrieved later,false
+SpotHeroes,2026,2,Chase Your Achane,Jeremiyah Love,RB,started,12.38,7.5,-4.88,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Jake Ferguson,TE,started,9.59,20.3,10.71,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Drake London,WR,started,11.7,8.9,-2.8,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Ja'Marr Chase,WR,started,17.18,26.5,9.32,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Tyler Shough,QB,benched,15.07,21.38,6.31,,retrieved later,false
-SpotHeroes,2026,2,Chase Your Achane,Mike Washington Jr.,RB,benched,3.71,0.7,-3.01,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Jadarian Price,RB,benched,11.64,4.0,-7.64,,retrieved later,false
+SpotHeroes,2026,2,Chase Your Achane,Mike Washington Jr.,RB,benched,3.71,0.7,-3.01,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Kyle Pitts Sr.,TE,benched,8.76,2.5,-6.26,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Jameson Williams,WR,benched,12.58,5.3,-7.28,,retrieved later,false
 SpotHeroes,2026,2,Chase Your Achane,Makai Lemon,WR,benched,6.3,1.9,-4.4,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Los Angeles Rams,DEF,started,8.68,12.0,3.32,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Ka'imi Fairbairn,K,started,9.17,6.0,-3.17,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Patrick Mahomes,QB,started,17.19,28.98,11.79,,retrieved later,false
-SpotHeroes,2026,2,Glorious Purpose,Bucky Irving,RB,started,13.65,13.0,-0.65,,retrieved later,false
-SpotHeroes,2026,2,Glorious Purpose,Christian McCaffrey,RB,started,19.56,22.6,3.04,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Bhayshul Tuten,RB,started,9.01,14.2,5.19,,retrieved later,false
+SpotHeroes,2026,2,Glorious Purpose,Christian McCaffrey,RB,started,19.56,22.6,3.04,,retrieved later,false
+SpotHeroes,2026,2,Glorious Purpose,Bucky Irving,RB,started,13.65,13.0,-0.65,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Juwan Johnson,TE,started,9.87,10.6,0.73,,retrieved later,false
-SpotHeroes,2026,2,Glorious Purpose,Justin Jefferson,WR,started,17.75,8.5,-9.25,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,DeVonta Smith,WR,started,14.68,27.7,13.02,,retrieved later,false
+SpotHeroes,2026,2,Glorious Purpose,Justin Jefferson,WR,started,17.75,8.5,-9.25,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Kyler Murray,QB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,2,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,12.3,5.8,-6.5,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Brock Bowers,TE,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,2,Glorious Purpose,Brian Thomas Jr.,WR,benched,8.31,7.0,-1.31,,retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Alec Pierce,WR,benched,11.53,2.1,-9.43,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,2,Glorious Purpose,Courtland Sutton,WR,benched,10.64,5.5,-5.14,,retrieved later,false
-SpotHeroes,2026,2,Glorious Purpose,Brian Thomas Jr.,WR,benched,8.31,7.0,-1.31,,retrieved later,false
 SpotHeroes,2026,2,GoJags,New England Patriots,DEF,started,8.58,23.0,14.42,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Cam Little,K,started,8.15,7.0,-1.15,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Jalen Hurts,QB,started,20.42,18.16,-2.26,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Kyren Williams,RB,started,16.33,14.7,-1.63,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Chase Brown,RB,started,15.53,11.2,-4.33,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Harold Fannin Jr.,TE,started,9.72,10.4,0.68,,retrieved later,false
+SpotHeroes,2026,2,GoJags,Rashee Rice,WR,started,13.88,12.3,-1.58,,retrieved later,false
 SpotHeroes,2026,2,GoJags,CeeDee Lamb,WR,started,17.73,35.3,17.57,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Jaylen Waddle,WR,started,12.66,21.8,9.14,,retrieved later,false
-SpotHeroes,2026,2,GoJags,Rashee Rice,WR,started,13.88,12.3,-1.58,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Trevor Lawrence,QB,benched,16.78,7.16,-9.62,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Blake Corum,RB,benched,10.08,9.2,-0.88,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Marvin Harrison Jr.,WR,benched,9.25,0.0,-9.25,,retrieved later,false
-SpotHeroes,2026,2,GoJags,Josh Downs,WR,benched,10.39,14.2,3.81,,retrieved later,false
-SpotHeroes,2026,2,GoJags,Rome Odunze,WR,benched,9.69,7.3,-2.39,,retrieved later,false
 SpotHeroes,2026,2,GoJags,Jakobi Meyers,WR,benched,7.38,3.8,-3.58,,retrieved later,false
+SpotHeroes,2026,2,GoJags,Rome Odunze,WR,benched,9.69,7.3,-2.39,,retrieved later,false
+SpotHeroes,2026,2,GoJags,Josh Downs,WR,benched,10.39,14.2,3.81,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Houston Texans,DEF,started,6.86,6.0,-0.86,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Chris Boswell,K,started,7.26,4.0,-3.26,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Jayden Daniels,QB,started,19.84,13.74,-6.1,,retrieved later,false
-SpotHeroes,2026,2,Kinex35,Javonte Williams,RB,started,17.24,8.0,-9.24,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,David Montgomery,RB,started,16.9,4.4,-12.5,,retrieved later,false
+SpotHeroes,2026,2,Kinex35,Javonte Williams,RB,started,17.24,8.0,-9.24,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Kenneth Walker III,RB,started,16.81,23.8,6.99,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Trey McBride,TE,started,14.77,18.1,3.33,,retrieved later,false
-SpotHeroes,2026,2,Kinex35,Luther Burden III,WR,started,11.43,6.2,-5.23,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Jaxon Smith-Njigba,WR,started,19.44,42.5,23.06,,retrieved later,false
+SpotHeroes,2026,2,Kinex35,Luther Burden III,WR,started,11.43,6.2,-5.23,,retrieved later,false
+SpotHeroes,2026,2,Kinex35,Tony Pollard,RB,benched,8.78,7.5,-1.28,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,J.K. Dobbins,RB,benched,12.73,3.6,-9.13,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Chuba Hubbard,RB,benched,12.28,14.4,2.12,,retrieved later,false
-SpotHeroes,2026,2,Kinex35,Tony Pollard,RB,benched,8.78,7.5,-1.28,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Carnell Tate,WR,benched,8.44,5.7,-2.74,,retrieved later,false
 SpotHeroes,2026,2,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,2,Kinex35,Wan'Dale Robinson,WR,benched,7.67,1.9,-5.77,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Baltimore Ravens,DEF,started,9.03,3.0,-6.03,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Cameron Dicker,K,started,9.0,1.0,-8.0,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Lamar Jackson,QB,started,19.93,15.8,-4.13,,retrieved later,false
-SpotHeroes,2026,2,LamarsJackedS0n,Derrick Henry,RB,started,15.0,17.7,2.7,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Cam Skattebo,RB,started,14.43,8.5,-5.93,,retrieved later,false
+SpotHeroes,2026,2,LamarsJackedS0n,Derrick Henry,RB,started,15.0,17.7,2.7,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Mark Andrews,TE,started,10.43,10.9,0.47,,retrieved later,false
-SpotHeroes,2026,2,LamarsJackedS0n,Puka Nacua,WR,started,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,2,LamarsJackedS0n,Tee Higgins,WR,started,13.8,14.5,0.7,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Terry McLaurin,WR,started,13.89,7.0,-6.89,,retrieved later,false
-SpotHeroes,2026,2,LamarsJackedS0n,TreVeyon Henderson,RB,benched,9.45,13.6,4.15,,retrieved later,false
+SpotHeroes,2026,2,LamarsJackedS0n,Puka Nacua,WR,started,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,2,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,13.89,10.5,-3.39,,retrieved later,false
+SpotHeroes,2026,2,LamarsJackedS0n,TreVeyon Henderson,RB,benched,9.45,13.6,4.15,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Travis Kelce,TE,benched,10.55,25.1,14.55,,retrieved later,false
-SpotHeroes,2026,2,LamarsJackedS0n,Xavier Worthy,WR,benched,9.77,13.5,3.73,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Stefon Diggs,WR,benched,12.63,21.7,9.07,,retrieved later,false
+SpotHeroes,2026,2,LamarsJackedS0n,Xavier Worthy,WR,benched,9.77,13.5,3.73,,retrieved later,false
 SpotHeroes,2026,2,LamarsJackedS0n,Dontayvion Wicks,WR,benched,8.01,12.4,4.39,,retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Tampa Bay Buccaneers,DEF,started,9.79,2.0,-7.79,,retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Will Reichard,K,started,7.91,10.0,2.09,,retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Brock Purdy,QB,started,19.54,28.48,8.94,,retrieved later,false
-SpotHeroes,2026,2,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,12.15,2.6,-9.55,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Omarion Hampton,RB,started,13.86,16.5,2.64,,retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,25.91,23.3,-2.61,,retrieved later,false
+SpotHeroes,2026,2,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,12.15,2.6,-9.55,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Colston Loveland,TE,started,11.84,1.3,-10.54,,retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Emeka Egbuka,WR,started,10.75,10.3,-0.45,,retrieved later,false
 SpotHeroes,2026,2,Lisan al Gibbs ,Christian Watson,WR,started,14.82,14.1,-0.72,,retrieved later,false
@@ -261,143 +261,143 @@ SpotHeroes,2026,2,Nicolodeon!,Jonathan Taylor,RB,started,18.62,29.2,10.58,,retri
 SpotHeroes,2026,2,Nicolodeon!,D'Andre Swift,RB,started,12.45,11.9,-0.55,,retrieved later,false
 SpotHeroes,2026,2,Nicolodeon!,Tyler Warren,TE,started,11.28,14.4,3.12,,retrieved later,false
 SpotHeroes,2026,2,Nicolodeon!,Matthew Golden,WR,started,11.81,9.8,-2.01,,retrieved later,false
-SpotHeroes,2026,2,Nicolodeon!,Parker Washington,WR,started,12.98,15.8,2.82,,retrieved later,false
 SpotHeroes,2026,2,Nicolodeon!,Mike Evans,WR,started,12.88,8.4,-4.48,,retrieved later,false
+SpotHeroes,2026,2,Nicolodeon!,Parker Washington,WR,started,12.98,15.8,2.82,,retrieved later,false
 SpotHeroes,2026,2,Nicolodeon!,Rico Dowdle,RB,benched,10.95,6.4,-4.55,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,2,Nicolodeon!,Hunter Henry,TE,benched,10.2,7.0,-3.2,,retrieved later,false
-SpotHeroes,2026,2,Nicolodeon!,Chris Godwin Jr.,WR,benched,10.35,8.8,-1.55,,retrieved later,false
-SpotHeroes,2026,2,Nicolodeon!,Zay Flowers,WR,benched,,0.0,,did not play,projection unavailable,false
-SpotHeroes,2026,2,Nicolodeon!,Khalil Shakir,WR,benched,10.86,6.8,-4.06,,retrieved later,false
 SpotHeroes,2026,2,Nicolodeon!,Nico Collins,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,2,Nicolodeon!,Khalil Shakir,WR,benched,10.86,6.8,-4.06,,retrieved later,false
+SpotHeroes,2026,2,Nicolodeon!,Zay Flowers,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,2,Nicolodeon!,Chris Godwin Jr.,WR,benched,10.35,8.8,-1.55,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Pittsburgh Steelers,DEF,started,6.37,10.0,3.63,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Jake Bates,K,started,7.6,7.0,-0.6,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Caleb Williams,QB,started,18.08,7.72,-10.36,,retrieved later,false
-SpotHeroes,2026,2,Ward of the Rings,Kyle Monangai,RB,started,6.96,7.8,0.84,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,James Cook III,RB,started,19.26,20.9,1.64,,retrieved later,false
+SpotHeroes,2026,2,Ward of the Rings,Kyle Monangai,RB,started,6.96,7.8,0.84,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Tucker Kraft,TE,started,11.82,2.5,-9.32,,retrieved later,false
-SpotHeroes,2026,2,Ward of the Rings,Amon-Ra St. Brown,WR,started,17.36,35.2,17.84,,retrieved later,false
-SpotHeroes,2026,2,Ward of the Rings,Garrett Wilson,WR,started,15.05,16.7,1.65,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Ladd McConkey,WR,started,13.03,6.5,-6.53,,retrieved later,false
-SpotHeroes,2026,2,Ward of the Rings,Kenny Gainwell,RB,benched,7.89,4.5,-3.39,,retrieved later,false
+SpotHeroes,2026,2,Ward of the Rings,Garrett Wilson,WR,started,15.05,16.7,1.65,,retrieved later,false
+SpotHeroes,2026,2,Ward of the Rings,Amon-Ra St. Brown,WR,started,17.36,35.2,17.84,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,2,Ward of the Rings,Jonathon Brooks,RB,benched,6.72,2.1,-4.62,,retrieved later,false
+SpotHeroes,2026,2,Ward of the Rings,Kenny Gainwell,RB,benched,7.89,4.5,-3.39,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Malik Nabers,WR,benched,13.56,1.1,-12.46,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,Michael Wilson,WR,benched,9.9,3.8,-6.1,,retrieved later,false
 SpotHeroes,2026,2,Ward of the Rings,DK Metcalf,WR,benched,13.85,6.7,-7.15,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Philadelphia Eagles,DEF,started,9.58,4.0,-5.58,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Brandon Aubrey,K,started,9.47,16.0,6.53,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Joe Burrow,QB,started,17.36,16.18,-1.18,,retrieved later,false
-SpotHeroes,2026,2,caseyyydillaaa,Jaylen Warren,RB,started,11.44,9.7,-1.74,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Saquon Barkley,RB,started,16.45,3.0,-13.45,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,2,caseyyydillaaa,Jaylen Warren,RB,started,11.44,9.7,-1.74,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Dalton Kincaid,TE,started,12.09,22.5,10.41,,retrieved later,false
+SpotHeroes,2026,2,caseyyydillaaa,George Pickens,WR,started,15.61,10.0,-5.61,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Chris Olave,WR,started,15.56,22.6,7.04,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Jayden Reed,WR,started,11.48,1.4,-10.08,low snaps (possibly left hurt),retrieved later,false
-SpotHeroes,2026,2,caseyyydillaaa,George Pickens,WR,started,15.61,10.0,-5.61,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Bo Nix,QB,benched,15.29,15.12,-0.17,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Kaelon Black,RB,benched,6.98,2.5,-4.48,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Sam LaPorta,TE,benched,11.14,17.2,6.06,,retrieved later,false
+SpotHeroes,2026,2,caseyyydillaaa,KC Concepcion Jr.,WR,benched,9.85,8.2,-1.65,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,10.4,6.5,-3.9,,retrieved later,false
 SpotHeroes,2026,2,caseyyydillaaa,Davante Adams,WR,benched,13.61,39.5,25.89,,retrieved later,false
-SpotHeroes,2026,2,caseyyydillaaa,KC Concepcion Jr.,WR,benched,9.85,8.2,-1.65,,retrieved later,false
 SpotHeroes,2026,3,Bijan Mustard,Minnesota Vikings,DEF,started,8.58,17.0,8.42,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Evan McPherson,K,started,7.5,11.0,3.5,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Josh Allen,QB,started,23.25,18.46,-4.79,,retrieved later,true
+SpotHeroes,2026,3,Bijan Mustard,Ashton Jeanty,RB,started,15.73,12.3,-3.43,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Bijan Robinson,RB,started,19.93,35.3,15.37,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Quinshon Judkins,RB,started,12.18,9.9,-2.28,,retrieved later,true
-SpotHeroes,2026,3,Bijan Mustard,Ashton Jeanty,RB,started,15.73,12.3,-3.43,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Isaiah Likely,TE,started,9.8,3.3,-6.5,,retrieved later,true
-SpotHeroes,2026,3,Bijan Mustard,Jordan Addison,WR,started,9.16,20.0,10.84,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Tetairoa McMillan,WR,started,14.15,3.7,-10.45,,retrieved later,true
+SpotHeroes,2026,3,Bijan Mustard,Jordan Addison,WR,started,9.16,20.0,10.84,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Justin Herbert,QB,benched,16.42,13.74,-2.68,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,MarShawn Lloyd,RB,benched,10.06,3.8,-6.26,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Dallas Goedert,TE,benched,,0.0,,ruled out,projection unavailable,true
-SpotHeroes,2026,3,Bijan Mustard,Rashod Bateman,WR,benched,10.85,5.7,-5.15,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,DJ Moore,WR,benched,12.33,12.7,0.37,,retrieved later,true
+SpotHeroes,2026,3,Bijan Mustard,Rashod Bateman,WR,benched,10.85,5.7,-5.15,,retrieved later,true
 SpotHeroes,2026,3,Bijan Mustard,Tre Tucker,WR,benched,8.84,8.3,-0.54,,retrieved later,true
 SpotHeroes,2026,3,Chase Your Achane,Seattle Seahawks,DEF,started,9.36,2.0,-7.36,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Jason Myers,K,started,7.84,9.0,1.16,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Dak Prescott,QB,started,18.51,18.94,0.43,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Breece Hall,RB,started,15.76,8.5,-7.26,,retrieved later,false
-SpotHeroes,2026,3,Chase Your Achane,De'Von Achane,RB,started,16.23,1.7,-14.53,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Jeremiyah Love,RB,started,14.54,21.9,7.36,,retrieved later,false
+SpotHeroes,2026,3,Chase Your Achane,De'Von Achane,RB,started,16.23,1.7,-14.53,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Jake Ferguson,TE,started,9.2,8.3,-0.9,,retrieved later,false
-SpotHeroes,2026,3,Chase Your Achane,Ja'Marr Chase,WR,started,16.71,24.8,8.09,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Drake London,WR,started,13.43,28.4,14.97,,retrieved later,false
+SpotHeroes,2026,3,Chase Your Achane,Ja'Marr Chase,WR,started,16.71,24.8,8.09,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Tyler Shough,QB,benched,17.95,22.8,4.85,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Jadarian Price,RB,benched,9.89,0.2,-9.69,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Mike Washington Jr.,RB,benched,3.17,11.4,8.23,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Kyle Pitts Sr.,TE,benched,9.48,1.5,-7.98,,retrieved later,false
-SpotHeroes,2026,3,Chase Your Achane,Devaughn Vele,WR,benched,9.97,6.9,-3.07,,retrieved later,false
 SpotHeroes,2026,3,Chase Your Achane,Jameson Williams,WR,benched,12.69,8.9,-3.79,,retrieved later,false
+SpotHeroes,2026,3,Chase Your Achane,Devaughn Vele,WR,benched,9.97,6.9,-3.07,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Los Angeles Rams,DEF,started,6.46,4.0,-2.46,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Ka'imi Fairbairn,K,started,8.76,5.0,-3.76,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Patrick Mahomes,QB,started,20.2,16.94,-3.26,,retrieved later,false
-SpotHeroes,2026,3,Glorious Purpose,Bucky Irving,RB,started,14.54,7.8,-6.74,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Bhayshul Tuten,RB,started,11.22,17.0,5.78,,retrieved later,false
+SpotHeroes,2026,3,Glorious Purpose,Bucky Irving,RB,started,14.54,7.8,-6.74,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Christian McCaffrey,RB,started,20.43,21.6,1.17,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Juwan Johnson,TE,started,10.24,22.3,12.06,,retrieved later,false
-SpotHeroes,2026,3,Glorious Purpose,DeVonta Smith,WR,started,15.2,12.5,-2.7,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Justin Jefferson,WR,started,16.63,5.2,-11.43,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,3,Glorious Purpose,DeVonta Smith,WR,started,15.2,12.5,-2.7,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Kyler Murray,QB,benched,17.05,11.42,-5.63,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,9.29,5.3,-3.99,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Brock Bowers,TE,benched,13.0,27.6,14.6,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Courtland Sutton,WR,benched,10.22,7.6,-2.62,,retrieved later,false
-SpotHeroes,2026,3,Glorious Purpose,Romeo Doubs,WR,benched,9.35,7.9,-1.45,,retrieved later,false
 SpotHeroes,2026,3,Glorious Purpose,Brian Thomas Jr.,WR,benched,9.03,1.8,-7.23,,retrieved later,false
+SpotHeroes,2026,3,Glorious Purpose,Romeo Doubs,WR,benched,9.35,7.9,-1.45,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Carolina Panthers,DEF,started,8.56,4.0,-4.56,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Cam Little,K,started,8.36,4.0,-4.36,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Jalen Hurts,QB,started,18.12,13.62,-4.5,,retrieved later,false
-SpotHeroes,2026,3,GoJags,Kyren Williams,RB,started,13.4,21.8,8.4,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Chase Brown,RB,started,15.92,8.9,-7.02,,retrieved later,false
+SpotHeroes,2026,3,GoJags,Kyren Williams,RB,started,13.4,21.8,8.4,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Harold Fannin Jr.,TE,started,9.43,24.1,14.67,,retrieved later,false
-SpotHeroes,2026,3,GoJags,Jaylen Waddle,WR,started,13.29,6.4,-6.89,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Rashee Rice,WR,started,12.17,15.8,3.63,,retrieved later,false
 SpotHeroes,2026,3,GoJags,CeeDee Lamb,WR,started,17.34,20.2,2.86,,retrieved later,false
+SpotHeroes,2026,3,GoJags,Jaylen Waddle,WR,started,13.29,6.4,-6.89,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Trevor Lawrence,QB,benched,18.79,20.78,1.99,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Blake Corum,RB,benched,8.11,3.5,-4.61,,retrieved later,false
+SpotHeroes,2026,3,GoJags,Marvin Harrison Jr.,WR,benched,7.58,7.0,-0.58,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Josh Downs,WR,benched,11.11,12.7,1.59,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Jakobi Meyers,WR,benched,8.4,19.4,11.0,,retrieved later,false
-SpotHeroes,2026,3,GoJags,Marvin Harrison Jr.,WR,benched,7.58,7.0,-0.58,,retrieved later,false
 SpotHeroes,2026,3,GoJags,Rome Odunze,WR,benched,8.86,7.4,-1.46,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Houston Texans,DEF,started,7.93,13.0,5.07,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Chris Boswell,K,started,7.86,13.0,5.14,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Jordan Love,QB,started,16.07,18.48,2.41,,retrieved later,false
+SpotHeroes,2026,3,Kinex35,Javonte Williams,RB,started,15.27,17.3,2.03,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,David Montgomery,RB,started,14.25,6.8,-7.45,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Kenneth Walker III,RB,started,19.99,21.3,1.31,,retrieved later,false
-SpotHeroes,2026,3,Kinex35,Javonte Williams,RB,started,15.27,17.3,2.03,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Trey McBride,TE,started,16.84,16.5,-0.34,,retrieved later,false
-SpotHeroes,2026,3,Kinex35,Jaxon Smith-Njigba,WR,started,21.85,35.36,13.51,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Luther Burden III,WR,started,10.25,19.8,9.55,,retrieved later,false
-SpotHeroes,2026,3,Kinex35,Chuba Hubbard,RB,benched,14.58,15.0,0.42,,retrieved later,false
-SpotHeroes,2026,3,Kinex35,J.K. Dobbins,RB,benched,11.15,5.3,-5.85,,retrieved later,false
+SpotHeroes,2026,3,Kinex35,Jaxon Smith-Njigba,WR,started,21.85,35.36,13.51,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Tony Pollard,RB,benched,12.25,13.6,1.35,,retrieved later,false
+SpotHeroes,2026,3,Kinex35,J.K. Dobbins,RB,benched,11.15,5.3,-5.85,,retrieved later,false
+SpotHeroes,2026,3,Kinex35,Chuba Hubbard,RB,benched,14.58,15.0,0.42,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Michael Pittman Jr.,WR,benched,9.37,3.6,-5.77,,retrieved later,false
-SpotHeroes,2026,3,Kinex35,Wan'Dale Robinson,WR,benched,8.8,18.7,9.9,,retrieved later,false
 SpotHeroes,2026,3,Kinex35,Carnell Tate,WR,benched,8.98,11.8,2.82,,retrieved later,false
+SpotHeroes,2026,3,Kinex35,Wan'Dale Robinson,WR,benched,8.8,18.7,9.9,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Baltimore Ravens,DEF,started,6.62,6.0,-0.62,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Cameron Dicker,K,started,7.72,9.0,1.28,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Lamar Jackson,QB,started,24.02,20.44,-3.58,,retrieved later,false
-SpotHeroes,2026,3,LamarsJackedS0n,Cam Skattebo,RB,started,14.97,12.0,-2.97,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Derrick Henry,RB,started,18.76,21.9,3.14,,retrieved later,false
+SpotHeroes,2026,3,LamarsJackedS0n,Cam Skattebo,RB,started,14.97,12.0,-2.97,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,TreVeyon Henderson,RB,started,12.51,3.9,-8.61,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Travis Kelce,TE,started,11.63,13.9,2.27,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Tee Higgins,WR,started,13.49,21.0,7.51,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Stefon Diggs,WR,started,9.19,7.3,-1.89,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,12.72,14.2,1.48,,retrieved later,false
 SpotHeroes,2026,3,LamarsJackedS0n,Mark Andrews,TE,benched,11.74,5.4,-6.34,,retrieved later,false
-SpotHeroes,2026,3,LamarsJackedS0n,Xavier Worthy,WR,benched,10.37,4.0,-6.37,,retrieved later,false
-SpotHeroes,2026,3,LamarsJackedS0n,Terry McLaurin,WR,benched,9.77,19.7,9.93,,retrieved later,false
-SpotHeroes,2026,3,LamarsJackedS0n,Puka Nacua,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,3,LamarsJackedS0n,Dontayvion Wicks,WR,benched,9.31,5.2,-4.11,,retrieved later,false
+SpotHeroes,2026,3,LamarsJackedS0n,Puka Nacua,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,3,LamarsJackedS0n,Terry McLaurin,WR,benched,9.77,19.7,9.93,,retrieved later,false
+SpotHeroes,2026,3,LamarsJackedS0n,Xavier Worthy,WR,benched,10.37,4.0,-6.37,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Kansas City Chiefs,DEF,started,9.18,9.0,-0.18,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Will Reichard,K,started,7.94,16.0,8.06,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Brock Purdy,QB,started,21.11,31.28,10.17,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Omarion Hampton,RB,started,14.0,5.6,-8.4,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,23.32,41.4,18.08,,retrieved later,false
-SpotHeroes,2026,3,Lisan al Gibbs ,George Kittle,TE,started,12.17,26.2,14.03,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Dalton Schultz,TE,started,11.73,6.0,-5.73,,retrieved later,false
-SpotHeroes,2026,3,Lisan al Gibbs ,Jalen Coker,WR,started,14.64,3.8,-10.84,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,3,Lisan al Gibbs ,George Kittle,TE,started,12.17,26.2,14.03,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Christian Watson,WR,started,15.57,22.6,7.03,,retrieved later,false
+SpotHeroes,2026,3,Lisan al Gibbs ,Jalen Coker,WR,started,14.64,3.8,-10.84,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Jared Goff,QB,benched,18.97,19.36,0.39,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Travis Etienne Jr.,RB,benched,11.08,9.0,-2.08,,retrieved later,false
 SpotHeroes,2026,3,Lisan al Gibbs ,Rhamondre Stevenson,RB,benched,10.66,6.8,-3.86,,retrieved later,false
@@ -407,32 +407,32 @@ SpotHeroes,2026,3,Lisan al Gibbs ,Emeka Egbuka,WR,benched,9.73,11.2,1.47,,retrie
 SpotHeroes,2026,3,Nicolodeon!,San Francisco 49ers,DEF,started,8.24,1.0,-7.24,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Harrison Butker,K,started,8.38,5.0,-3.38,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Matthew Stafford,QB,started,15.49,22.9,7.41,,retrieved later,false
-SpotHeroes,2026,3,Nicolodeon!,Jonathan Taylor,RB,started,19.71,9.2,-10.51,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,D'Andre Swift,RB,started,13.98,10.8,-3.18,,retrieved later,false
+SpotHeroes,2026,3,Nicolodeon!,Jonathan Taylor,RB,started,19.71,9.2,-10.51,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Tyler Warren,TE,started,10.25,14.7,4.45,,retrieved later,false
+SpotHeroes,2026,3,Nicolodeon!,Parker Washington,WR,started,15.18,13.0,-2.18,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Matthew Golden,WR,started,11.13,21.0,9.87,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Mike Evans,WR,started,12.54,12.4,-0.14,,retrieved later,false
-SpotHeroes,2026,3,Nicolodeon!,Parker Washington,WR,started,15.18,13.0,-2.18,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Rico Dowdle,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,3,Nicolodeon!,Jonah Coleman,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,3,Nicolodeon!,Hunter Henry,TE,benched,10.61,1.5,-9.11,,retrieved later,false
-SpotHeroes,2026,3,Nicolodeon!,Zay Flowers,WR,benched,14.0,15.4,1.4,,retrieved later,false
-SpotHeroes,2026,3,Nicolodeon!,Chris Godwin Jr.,WR,benched,9.41,5.5,-3.91,,retrieved later,false
 SpotHeroes,2026,3,Nicolodeon!,Nico Collins,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,3,Nicolodeon!,Chris Godwin Jr.,WR,benched,9.41,5.5,-3.91,,retrieved later,false
+SpotHeroes,2026,3,Nicolodeon!,Zay Flowers,WR,benched,14.0,15.4,1.4,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,Pittsburgh Steelers,DEF,started,6.35,6.0,-0.35,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,Jake Bates,K,started,8.83,7.0,-1.83,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,Bryce Young,QB,started,15.79,14.64,-1.15,,retrieved later,false
-SpotHeroes,2026,3,Ward of the Rings,Kenny Gainwell,RB,started,7.61,3.0,-4.61,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,James Cook III,RB,started,16.4,18.4,2.0,,retrieved later,false
+SpotHeroes,2026,3,Ward of the Rings,Kenny Gainwell,RB,started,7.61,3.0,-4.61,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,Tucker Kraft,TE,started,11.41,6.6,-4.81,,retrieved later,false
-SpotHeroes,2026,3,Ward of the Rings,Garrett Wilson,WR,started,15.89,26.7,10.81,,retrieved later,false
-SpotHeroes,2026,3,Ward of the Rings,Amon-Ra St. Brown,WR,started,19.65,11.9,-7.75,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,Malik Nabers,WR,started,13.73,7.6,-6.13,,retrieved later,false
+SpotHeroes,2026,3,Ward of the Rings,Amon-Ra St. Brown,WR,started,19.65,11.9,-7.75,,retrieved later,false
+SpotHeroes,2026,3,Ward of the Rings,Garrett Wilson,WR,started,15.89,26.7,10.81,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,Caleb Williams,QB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,3,Ward of the Rings,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,3,Ward of the Rings,Kyle Monangai,RB,benched,7.68,3.1,-4.58,,retrieved later,false
-SpotHeroes,2026,3,Ward of the Rings,Ladd McConkey,WR,benched,14.09,10.6,-3.49,,retrieved later,false
+SpotHeroes,2026,3,Ward of the Rings,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,3,Ward of the Rings,Michael Wilson,WR,benched,11.91,25.9,13.99,,retrieved later,false
+SpotHeroes,2026,3,Ward of the Rings,Ladd McConkey,WR,benched,14.09,10.6,-3.49,,retrieved later,false
 SpotHeroes,2026,3,Ward of the Rings,DK Metcalf,WR,benched,11.16,12.1,0.94,,retrieved later,false
 SpotHeroes,2026,3,caseyyydillaaa,Philadelphia Eagles,DEF,started,8.73,1.0,-7.73,,retrieved later,false
 SpotHeroes,2026,3,caseyyydillaaa,Brandon Aubrey,K,started,8.7,10.0,1.3,,retrieved later,false
@@ -446,24 +446,24 @@ SpotHeroes,2026,3,caseyyydillaaa,Davante Adams,WR,started,14.2,20.7,6.5,,retriev
 SpotHeroes,2026,3,caseyyydillaaa,Bo Nix,QB,benched,16.88,25.14,8.26,,retrieved later,false
 SpotHeroes,2026,3,caseyyydillaaa,Tank Bigsby,RB,benched,4.63,-1.5,-6.13,,retrieved later,false
 SpotHeroes,2026,3,caseyyydillaaa,A.J. Dillon,RB,benched,3.62,2.4,-1.22,,retrieved later,false
-SpotHeroes,2026,3,caseyyydillaaa,Zach Ertz,TE,benched,2.88,1.9,-0.98,,retrieved later,false
 SpotHeroes,2026,3,caseyyydillaaa,Sam LaPorta,TE,benched,12.27,7.4,-4.87,,retrieved later,false
+SpotHeroes,2026,3,caseyyydillaaa,Zach Ertz,TE,benched,2.88,1.9,-0.98,,retrieved later,false
 SpotHeroes,2026,3,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,11.29,15.4,4.11,,retrieved later,false
 SpotHeroes,2026,4,Bijan Mustard,Minnesota Vikings,DEF,started,9.5,9.0,-0.5,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Evan McPherson,K,started,8.39,5.0,-3.39,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Josh Allen,QB,started,22.91,18.52,-4.39,,retrieved later,true
-SpotHeroes,2026,4,Bijan Mustard,Bijan Robinson,RB,started,22.99,27.7,4.71,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Ashton Jeanty,RB,started,15.15,18.6,3.45,,retrieved later,true
+SpotHeroes,2026,4,Bijan Mustard,Bijan Robinson,RB,started,22.99,27.7,4.71,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Isaiah Likely,TE,started,11.34,13.6,2.26,,retrieved later,true
-SpotHeroes,2026,4,Bijan Mustard,Jordan Addison,WR,started,12.77,9.1,-3.67,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Tetairoa McMillan,WR,started,15.82,44.2,28.38,,retrieved later,true
+SpotHeroes,2026,4,Bijan Mustard,Jordan Addison,WR,started,12.77,9.1,-3.67,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,DJ Moore,WR,started,13.81,2.7,-11.11,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Sam Darnold,QB,benched,16.69,14.32,-2.37,,retrieved later,true
-SpotHeroes,2026,4,Bijan Mustard,Ollie Gordon II,RB,benched,8.28,18.0,9.72,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Quinshon Judkins,RB,benched,10.65,21.6,10.95,,retrieved later,true
+SpotHeroes,2026,4,Bijan Mustard,Ollie Gordon II,RB,benched,8.28,18.0,9.72,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Michael Mayer,TE,benched,5.49,16.2,10.71,,retrieved later,true
-SpotHeroes,2026,4,Bijan Mustard,Rashod Bateman,WR,benched,8.09,6.6,-1.49,,retrieved later,true
 SpotHeroes,2026,4,Bijan Mustard,Tre Tucker,WR,benched,8.45,8.4,-0.05,,retrieved later,true
+SpotHeroes,2026,4,Bijan Mustard,Rashod Bateman,WR,benched,8.09,6.6,-1.49,,retrieved later,true
 SpotHeroes,2026,4,Chase Your Achane,Seattle Seahawks,DEF,started,8.77,13.0,4.23,,retrieved later,false
 SpotHeroes,2026,4,Chase Your Achane,Jason Myers,K,started,8.45,5.0,-3.45,,retrieved later,false
 SpotHeroes,2026,4,Chase Your Achane,Tyler Shough,QB,started,17.46,15.94,-1.52,,retrieved later,false
@@ -474,61 +474,61 @@ SpotHeroes,2026,4,Chase Your Achane,Drake London,WR,started,16.92,14.6,-2.32,,re
 SpotHeroes,2026,4,Chase Your Achane,Ja'Marr Chase,WR,started,,5.7,,low snaps (possibly left hurt),projection unavailable,false
 SpotHeroes,2026,4,Chase Your Achane,Devaughn Vele,WR,started,10.84,17.4,6.56,,retrieved later,false
 SpotHeroes,2026,4,Chase Your Achane,Dak Prescott,QB,benched,17.87,18.1,0.23,,retrieved later,false
-SpotHeroes,2026,4,Chase Your Achane,Breece Hall,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,4,Chase Your Achane,Mike Washington Jr.,RB,benched,4.42,2.7,-1.72,,retrieved later,false
 SpotHeroes,2026,4,Chase Your Achane,Jadarian Price,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,4,Chase Your Achane,Mike Washington Jr.,RB,benched,4.42,2.7,-1.72,,retrieved later,false
+SpotHeroes,2026,4,Chase Your Achane,Breece Hall,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,4,Chase Your Achane,Kyle Pitts Sr.,TE,benched,7.89,7.7,-0.19,,retrieved later,false
 SpotHeroes,2026,4,Chase Your Achane,Jameson Williams,WR,benched,11.73,16.2,4.47,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Los Angeles Rams,DEF,started,8.3,6.0,-2.3,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Ka'imi Fairbairn,K,started,8.97,16.0,7.03,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Patrick Mahomes,QB,started,20.83,17.0,-3.83,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Bhayshul Tuten,RB,started,12.58,11.1,-1.48,,retrieved later,false
-SpotHeroes,2026,4,Glorious Purpose,Christian McCaffrey,RB,started,19.13,16.0,-3.13,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Bucky Irving,RB,started,14.36,6.1,-8.26,,retrieved later,false
+SpotHeroes,2026,4,Glorious Purpose,Christian McCaffrey,RB,started,19.13,16.0,-3.13,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Brock Bowers,TE,started,15.13,20.6,5.47,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Courtland Sutton,WR,started,10.04,1.4,-8.64,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Romeo Doubs,WR,started,8.97,23.8,14.83,,retrieved later,false
-SpotHeroes,2026,4,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,13.18,7.0,-6.18,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Zach Charbonnet,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,4,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,13.18,7.0,-6.18,,retrieved later,false
 SpotHeroes,2026,4,Glorious Purpose,Juwan Johnson,TE,benched,12.65,11.9,-0.75,,retrieved later,false
-SpotHeroes,2026,4,Glorious Purpose,DeVonta Smith,WR,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,4,Glorious Purpose,Justin Jefferson,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,4,Glorious Purpose,Makai Lemon,WR,benched,10.01,5.7,-4.31,,retrieved later,false
+SpotHeroes,2026,4,Glorious Purpose,Justin Jefferson,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,4,Glorious Purpose,DeVonta Smith,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,4,GoJags,Buffalo Bills,DEF,started,7.23,5.0,-2.23,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Cam Little,K,started,8.13,14.0,5.87,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Trevor Lawrence,QB,started,20.02,13.08,-6.94,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Chase Brown,RB,started,17.22,19.1,1.88,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Kyren Williams,RB,started,13.59,36.7,23.11,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Harold Fannin Jr.,TE,started,11.64,11.7,0.06,,retrieved later,false
-SpotHeroes,2026,4,GoJags,CeeDee Lamb,WR,started,17.36,41.3,23.94,,retrieved later,false
-SpotHeroes,2026,4,GoJags,Jaylen Waddle,WR,started,12.58,14.5,1.92,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Rashee Rice,WR,started,13.93,0.0,-13.93,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,4,GoJags,Jaylen Waddle,WR,started,12.58,14.5,1.92,,retrieved later,false
+SpotHeroes,2026,4,GoJags,CeeDee Lamb,WR,started,17.36,41.3,23.94,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Jalen Hurts,QB,benched,16.23,12.52,-3.71,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Blake Corum,RB,benched,7.05,3.1,-3.95,,retrieved later,false
-SpotHeroes,2026,4,GoJags,Dontayvion Wicks,WR,benched,11.35,4.8,-6.55,,retrieved later,false
-SpotHeroes,2026,4,GoJags,Josh Downs,WR,benched,13.79,4.6,-9.19,,retrieved later,false
-SpotHeroes,2026,4,GoJags,Rome Odunze,WR,benched,8.56,15.4,6.84,,retrieved later,false
 SpotHeroes,2026,4,GoJags,Jakobi Meyers,WR,benched,9.87,6.3,-3.57,,retrieved later,false
+SpotHeroes,2026,4,GoJags,Rome Odunze,WR,benched,8.56,15.4,6.84,,retrieved later,false
+SpotHeroes,2026,4,GoJags,Josh Downs,WR,benched,13.79,4.6,-9.19,,retrieved later,false
+SpotHeroes,2026,4,GoJags,Dontayvion Wicks,WR,benched,11.35,4.8,-6.55,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Houston Texans,DEF,started,6.69,4.0,-2.69,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Chris Boswell,K,started,7.59,3.0,-4.59,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Jordan Love,QB,started,16.69,14.08,-2.61,,retrieved later,false
-SpotHeroes,2026,4,Kinex35,Javonte Williams,RB,started,14.8,31.3,16.5,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,David Montgomery,RB,started,14.89,4.3,-10.59,,retrieved later,false
+SpotHeroes,2026,4,Kinex35,Javonte Williams,RB,started,14.8,31.3,16.5,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Kenneth Walker III,RB,started,19.72,30.9,11.18,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Trey McBride,TE,started,17.44,10.1,-7.34,,retrieved later,false
-SpotHeroes,2026,4,Kinex35,Luther Burden III,WR,started,12.61,11.4,-1.21,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Jaxon Smith-Njigba,WR,started,22.47,12.6,-9.87,,retrieved later,false
+SpotHeroes,2026,4,Kinex35,Luther Burden III,WR,started,12.61,11.4,-1.21,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,J.K. Dobbins,RB,benched,8.08,7.2,-0.88,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Chuba Hubbard,RB,benched,16.15,25.9,9.75,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Tony Pollard,RB,benched,9.26,13.0,3.74,,retrieved later,false
-SpotHeroes,2026,4,Kinex35,Carnell Tate,WR,benched,9.95,19.5,9.55,,retrieved later,false
-SpotHeroes,2026,4,Kinex35,Michael Pittman Jr.,WR,benched,9.28,3.5,-5.78,,retrieved later,false
 SpotHeroes,2026,4,Kinex35,Wan'Dale Robinson,WR,benched,9.84,11.0,1.16,,retrieved later,false
+SpotHeroes,2026,4,Kinex35,Michael Pittman Jr.,WR,benched,9.28,3.5,-5.78,,retrieved later,false
+SpotHeroes,2026,4,Kinex35,Carnell Tate,WR,benched,9.95,19.5,9.55,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Baltimore Ravens,DEF,started,9.38,7.0,-2.38,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Cameron Dicker,K,started,7.1,12.0,4.9,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Lamar Jackson,QB,started,21.35,18.88,-2.47,,retrieved later,false
-SpotHeroes,2026,4,LamarsJackedS0n,Derrick Henry,RB,started,19.17,15.9,-3.27,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Aaron Jones Sr.,RB,started,14.84,15.8,0.96,,retrieved later,false
+SpotHeroes,2026,4,LamarsJackedS0n,Derrick Henry,RB,started,19.17,15.9,-3.27,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Cam Skattebo,RB,started,15.23,7.6,-7.63,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Travis Kelce,TE,started,11.68,3.5,-8.18,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Puka Nacua,WR,started,19.2,27.7,8.5,,retrieved later,false
@@ -536,8 +536,8 @@ SpotHeroes,2026,4,LamarsJackedS0n,Tee Higgins,WR,started,16.49,26.7,10.21,,retri
 SpotHeroes,2026,4,LamarsJackedS0n,Marcus Mariota,QB,benched,,5.34,,low snaps (possibly left hurt),projection unavailable,false
 SpotHeroes,2026,4,LamarsJackedS0n,TreVeyon Henderson,RB,benched,9.51,4.2,-5.31,,retrieved later,false
 SpotHeroes,2026,4,LamarsJackedS0n,Mark Andrews,TE,benched,9.8,13.7,3.9,,retrieved later,false
-SpotHeroes,2026,4,LamarsJackedS0n,Terry McLaurin,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,4,LamarsJackedS0n,Stefon Diggs,WR,benched,12.65,8.5,-4.15,,retrieved later,false
+SpotHeroes,2026,4,LamarsJackedS0n,Terry McLaurin,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,4,LamarsJackedS0n,Xavier Worthy,WR,benched,9.65,11.0,1.35,,retrieved later,false
 SpotHeroes,2026,4,Lisan al Gibbs ,Green Bay Packers,DEF,started,8.67,8.0,-0.67,,retrieved later,false
 SpotHeroes,2026,4,Lisan al Gibbs ,Will Reichard,K,started,9.22,19.0,9.78,,retrieved later,false
@@ -552,13 +552,13 @@ SpotHeroes,2026,4,Lisan al Gibbs ,Jared Goff,QB,benched,18.1,20.48,2.38,,retriev
 SpotHeroes,2026,4,Lisan al Gibbs ,Omarion Hampton,RB,benched,10.57,13.3,2.73,,retrieved later,false
 SpotHeroes,2026,4,Lisan al Gibbs ,Colston Loveland,TE,benched,10.33,11.7,1.37,,retrieved later,false
 SpotHeroes,2026,4,Lisan al Gibbs ,Jalen Coker,WR,benched,,0.0,,did not play,projection unavailable,false
-SpotHeroes,2026,4,Lisan al Gibbs ,Kalif Raymond,WR,benched,10.07,2.6,-7.47,,retrieved later,false
 SpotHeroes,2026,4,Lisan al Gibbs ,A.J. Brown,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,4,Lisan al Gibbs ,Kalif Raymond,WR,benched,10.07,2.6,-7.47,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,San Francisco 49ers,DEF,started,6.91,4.0,-2.91,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Harrison Butker,K,started,8.19,6.0,-2.19,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Matthew Stafford,QB,started,16.09,11.68,-4.41,,retrieved later,false
-SpotHeroes,2026,4,Nicolodeon!,D'Andre Swift,RB,started,16.14,6.4,-9.74,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Jonathan Taylor,RB,started,21.53,22.7,1.17,,retrieved later,false
+SpotHeroes,2026,4,Nicolodeon!,D'Andre Swift,RB,started,16.14,6.4,-9.74,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Tyler Warren,TE,started,12.6,9.1,-3.5,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Parker Washington,WR,started,17.1,2.0,-15.1,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Nico Collins,WR,started,18.55,30.8,12.25,,retrieved later,false
@@ -566,21 +566,21 @@ SpotHeroes,2026,4,Nicolodeon!,Zay Flowers,WR,started,16.04,25.8,9.76,,retrieved 
 SpotHeroes,2026,4,Nicolodeon!,Jonah Coleman,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,4,Nicolodeon!,Rico Dowdle,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,4,Nicolodeon!,Hunter Henry,TE,benched,9.54,11.2,1.66,,retrieved later,false
+SpotHeroes,2026,4,Nicolodeon!,Chris Godwin Jr.,WR,benched,9.18,9.1,-0.08,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Matthew Golden,WR,benched,12.04,11.7,-0.34,,retrieved later,false
 SpotHeroes,2026,4,Nicolodeon!,Mike Evans,WR,benched,14.05,12.6,-1.45,,retrieved later,false
-SpotHeroes,2026,4,Nicolodeon!,Chris Godwin Jr.,WR,benched,9.18,9.1,-0.08,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Pittsburgh Steelers,DEF,started,8.64,8.0,-0.64,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Jake Bates,K,started,7.92,18.0,10.08,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Bryce Young,QB,started,18.91,21.46,2.55,,retrieved later,false
-SpotHeroes,2026,4,Ward of the Rings,Kyle Monangai,RB,started,8.18,28.0,19.82,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,James Cook III,RB,started,17.19,16.3,-0.89,,retrieved later,false
+SpotHeroes,2026,4,Ward of the Rings,Kyle Monangai,RB,started,8.18,28.0,19.82,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Tucker Kraft,TE,started,10.51,16.5,5.99,,retrieved later,false
-SpotHeroes,2026,4,Ward of the Rings,Garrett Wilson,WR,started,18.73,5.7,-13.03,,retrieved later,false
-SpotHeroes,2026,4,Ward of the Rings,Malik Nabers,WR,started,13.88,23.2,9.32,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Amon-Ra St. Brown,WR,started,19.32,15.5,-3.82,,retrieved later,false
+SpotHeroes,2026,4,Ward of the Rings,Malik Nabers,WR,started,13.88,23.2,9.32,,retrieved later,false
+SpotHeroes,2026,4,Ward of the Rings,Garrett Wilson,WR,started,18.73,5.7,-13.03,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Caleb Williams,QB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,4,Ward of the Rings,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,4,Ward of the Rings,Kenny Gainwell,RB,benched,7.64,10.7,3.06,,retrieved later,false
+SpotHeroes,2026,4,Ward of the Rings,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,4,Ward of the Rings,Michael Wilson,WR,benched,14.48,16.5,2.02,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,DK Metcalf,WR,benched,9.64,16.5,6.86,,retrieved later,false
 SpotHeroes,2026,4,Ward of the Rings,Ladd McConkey,WR,benched,,0.0,,low snaps (possibly left hurt),projection unavailable,false
@@ -590,9 +590,9 @@ SpotHeroes,2026,4,caseyyydillaaa,Joe Burrow,QB,started,19.05,24.72,5.67,,retriev
 SpotHeroes,2026,4,caseyyydillaaa,Jaylen Warren,RB,started,18.4,15.6,-2.8,,retrieved later,false
 SpotHeroes,2026,4,caseyyydillaaa,Saquon Barkley,RB,started,,1.0,,low snaps (possibly left hurt),projection unavailable,false
 SpotHeroes,2026,4,caseyyydillaaa,Dalton Kincaid,TE,started,12.16,1.7,-10.46,,retrieved later,false
+SpotHeroes,2026,4,caseyyydillaaa,George Pickens,WR,started,14.62,9.5,-5.12,,retrieved later,false
 SpotHeroes,2026,4,caseyyydillaaa,Davante Adams,WR,started,15.23,7.2,-8.03,,retrieved later,false
 SpotHeroes,2026,4,caseyyydillaaa,Chris Olave,WR,started,18.93,19.6,0.67,,retrieved later,false
-SpotHeroes,2026,4,caseyyydillaaa,George Pickens,WR,started,14.62,9.5,-5.12,,retrieved later,false
 SpotHeroes,2026,4,caseyyydillaaa,Bo Nix,QB,benched,17.85,13.56,-4.29,,retrieved later,false
 SpotHeroes,2026,4,caseyyydillaaa,A.J. Dillon,RB,benched,4.36,1.7,-2.66,,retrieved later,false
 SpotHeroes,2026,4,caseyyydillaaa,Tank Bigsby,RB,benched,3.35,5.5,2.15,,retrieved later,false
@@ -602,73 +602,73 @@ SpotHeroes,2026,4,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,9.34,17.0,7.66,,ret
 SpotHeroes,2026,5,Bijan Mustard,Minnesota Vikings,DEF,started,7.93,11.0,3.07,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Evan McPherson,K,started,8.58,7.0,-1.58,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Josh Allen,QB,started,21.4,31.5,10.1,,retrieved later,true
+SpotHeroes,2026,5,Bijan Mustard,Quinshon Judkins,RB,started,11.36,8.0,-3.36,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Bijan Robinson,RB,started,24.17,15.8,-8.37,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Ollie Gordon II,RB,started,12.59,14.8,2.21,,retrieved later,true
-SpotHeroes,2026,5,Bijan Mustard,Quinshon Judkins,RB,started,11.36,8.0,-3.36,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Isaiah Likely,TE,started,11.37,32.4,21.03,,retrieved later,true
-SpotHeroes,2026,5,Bijan Mustard,Tre Tucker,WR,started,8.9,7.5,-1.4,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Rashod Bateman,WR,started,6.36,11.2,4.84,,retrieved later,true
+SpotHeroes,2026,5,Bijan Mustard,Tre Tucker,WR,started,8.9,7.5,-1.4,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Sam Darnold,QB,benched,16.14,10.3,-5.84,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Ashton Jeanty,RB,benched,12.64,10.7,-1.94,,retrieved later,true
 SpotHeroes,2026,5,Bijan Mustard,Michael Mayer,TE,benched,7.25,1.2,-6.05,,retrieved later,true
-SpotHeroes,2026,5,Bijan Mustard,DJ Moore,WR,benched,,0.0,,did not play,projection unavailable,true
 SpotHeroes,2026,5,Bijan Mustard,Jordan Addison,WR,benched,,0.0,,did not play,projection unavailable,true
+SpotHeroes,2026,5,Bijan Mustard,DJ Moore,WR,benched,,0.0,,did not play,projection unavailable,true
 SpotHeroes,2026,5,Chase Your Achane,Seattle Seahawks,DEF,started,6.37,10.0,3.63,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Jason Myers,K,started,8.67,23.0,14.33,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Tyler Shough,QB,started,14.8,1.84,-12.96,,retrieved later,false
-SpotHeroes,2026,5,Chase Your Achane,Jeremiyah Love,RB,started,12.56,2.2,-10.36,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,RJ Harvey,RB,started,11.56,0.7,-10.86,,retrieved later,false
+SpotHeroes,2026,5,Chase Your Achane,Jeremiyah Love,RB,started,12.56,2.2,-10.36,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Jake Ferguson,TE,started,9.28,4.9,-4.38,,retrieved later,false
-SpotHeroes,2026,5,Chase Your Achane,Ja'Marr Chase,WR,started,20.12,19.7,-0.42,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Drake London,WR,started,17.22,18.8,1.58,,retrieved later,false
+SpotHeroes,2026,5,Chase Your Achane,Ja'Marr Chase,WR,started,20.12,19.7,-0.42,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Jameson Williams,WR,started,11.83,18.7,6.87,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Dak Prescott,QB,benched,20.42,14.64,-5.78,,retrieved later,false
+SpotHeroes,2026,5,Chase Your Achane,Breece Hall,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,5,Chase Your Achane,Jadarian Price,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,Chase Your Achane,Mike Washington Jr.,RB,benched,8.68,2.0,-6.68,,retrieved later,false
-SpotHeroes,2026,5,Chase Your Achane,Breece Hall,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,5,Chase Your Achane,Kyle Pitts Sr.,TE,benched,7.76,15.2,7.44,,retrieved later,false
 SpotHeroes,2026,5,Chase Your Achane,Devaughn Vele,WR,benched,9.62,6.6,-3.02,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Los Angeles Rams,DEF,started,6.0,3.0,-3.0,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Ka'imi Fairbairn,K,started,8.67,17.0,8.33,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Kirk Cousins,QB,started,14.39,12.72,-1.67,,retrieved later,false
-SpotHeroes,2026,5,Glorious Purpose,Bhayshul Tuten,RB,started,12.5,11.6,-0.9,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Christian McCaffrey,RB,started,18.67,17.3,-1.37,,retrieved later,false
+SpotHeroes,2026,5,Glorious Purpose,Bhayshul Tuten,RB,started,12.5,11.6,-0.9,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Bucky Irving,RB,started,15.07,31.5,16.43,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Brock Bowers,TE,started,15.81,22.0,6.19,,retrieved later,false
-SpotHeroes,2026,5,Glorious Purpose,Romeo Doubs,WR,started,12.87,2.6,-10.27,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Justin Jefferson,WR,started,16.21,17.8,1.59,,retrieved later,false
-SpotHeroes,2026,5,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,9.02,14.2,5.18,,retrieved later,false
+SpotHeroes,2026,5,Glorious Purpose,Romeo Doubs,WR,started,12.87,2.6,-10.27,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Zach Charbonnet,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,5,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,9.02,14.2,5.18,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,Courtland Sutton,WR,benched,8.8,9.8,1.0,,retrieved later,false
-SpotHeroes,2026,5,Glorious Purpose,Denzel Boston,WR,benched,9.93,13.6,3.67,,retrieved later,false
 SpotHeroes,2026,5,Glorious Purpose,DeVonta Smith,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,5,Glorious Purpose,Denzel Boston,WR,benched,9.93,13.6,3.67,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Dallas Cowboys,DEF,started,8.74,1.0,-7.74,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Cam Little,K,started,8.59,8.0,-0.59,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Trevor Lawrence,QB,started,17.53,20.74,3.21,,retrieved later,false
-SpotHeroes,2026,5,GoJags,Chase Brown,RB,started,17.62,6.0,-11.62,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Kyren Williams,RB,started,19.32,19.6,0.28,,retrieved later,false
+SpotHeroes,2026,5,GoJags,Chase Brown,RB,started,17.62,6.0,-11.62,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Harold Fannin Jr.,TE,started,10.85,1.4,-9.45,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Jaylen Waddle,WR,started,12.03,4.8,-7.23,,retrieved later,false
-SpotHeroes,2026,5,GoJags,Josh Downs,WR,started,10.33,7.7,-2.63,,retrieved later,false
 SpotHeroes,2026,5,GoJags,CeeDee Lamb,WR,started,20.6,2.9,-17.7,,retrieved later,false
+SpotHeroes,2026,5,GoJags,Josh Downs,WR,started,10.33,7.7,-2.63,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Jalen Hurts,QB,benched,14.6,11.0,-3.6,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Blake Corum,RB,benched,6.97,16.2,9.23,,retrieved later,false
-SpotHeroes,2026,5,GoJags,Rome Odunze,WR,benched,9.64,4.0,-5.64,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Dontayvion Wicks,WR,benched,9.04,11.3,2.26,,retrieved later,false
 SpotHeroes,2026,5,GoJags,Jakobi Meyers,WR,benched,8.71,5.7,-3.01,,retrieved later,false
+SpotHeroes,2026,5,GoJags,Rome Odunze,WR,benched,9.64,4.0,-5.64,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,Houston Texans,DEF,started,9.38,16.0,6.62,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,Chris Boswell,K,started,7.38,13.0,5.62,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,Jordan Love,QB,started,16.8,24.28,7.48,,retrieved later,false
-SpotHeroes,2026,5,Kinex35,Javonte Williams,RB,started,19.09,14.2,-4.89,,retrieved later,false
-SpotHeroes,2026,5,Kinex35,Tony Pollard,RB,started,9.48,5.2,-4.28,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,David Montgomery,RB,started,12.72,1.1,-11.62,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,5,Kinex35,Tony Pollard,RB,started,9.48,5.2,-4.28,,retrieved later,false
+SpotHeroes,2026,5,Kinex35,Javonte Williams,RB,started,19.09,14.2,-4.89,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,Trey McBride,TE,started,18.07,21.6,3.53,,retrieved later,false
-SpotHeroes,2026,5,Kinex35,Luther Burden III,WR,started,11.59,8.9,-2.69,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,Jaxon Smith-Njigba,WR,started,23.09,22.8,-0.29,,retrieved later,false
+SpotHeroes,2026,5,Kinex35,Luther Burden III,WR,started,11.59,8.9,-2.69,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,J.K. Dobbins,RB,benched,9.0,15.4,6.4,,retrieved later,false
-SpotHeroes,2026,5,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,5,Kinex35,Wan'Dale Robinson,WR,benched,9.55,11.3,1.75,,retrieved later,false
 SpotHeroes,2026,5,Kinex35,Carnell Tate,WR,benched,12.14,1.6,-10.54,,retrieved later,false
+SpotHeroes,2026,5,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,5,LamarsJackedS0n,Baltimore Ravens,DEF,started,6.28,7.0,0.72,,retrieved later,false
 SpotHeroes,2026,5,LamarsJackedS0n,Cameron Dicker,K,started,7.04,6.0,-1.04,,retrieved later,false
 SpotHeroes,2026,5,LamarsJackedS0n,Jayden Daniels,QB,started,16.51,32.26,15.75,,retrieved later,false
@@ -680,8 +680,8 @@ SpotHeroes,2026,5,LamarsJackedS0n,Puka Nacua,WR,started,20.56,37.7,17.14,,retrie
 SpotHeroes,2026,5,LamarsJackedS0n,Tee Higgins,WR,started,14.76,4.2,-10.56,,retrieved later,false
 SpotHeroes,2026,5,LamarsJackedS0n,Lamar Jackson,QB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,5,LamarsJackedS0n,Dameon Pierce,RB,benched,3.57,3.2,-0.37,,retrieved later,false
-SpotHeroes,2026,5,LamarsJackedS0n,Terry McLaurin,WR,benched,11.49,12.2,0.71,,retrieved later,false
 SpotHeroes,2026,5,LamarsJackedS0n,Stefon Diggs,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,5,LamarsJackedS0n,Terry McLaurin,WR,benched,11.49,12.2,0.71,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Jacksonville Jaguars,DEF,started,8.68,2.0,-6.68,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Will Reichard,K,started,8.85,16.0,7.15,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Jared Goff,QB,started,21.25,27.94,6.69,,retrieved later,false
@@ -692,8 +692,8 @@ SpotHeroes,2026,5,Lisan al Gibbs ,George Kittle,TE,started,12.63,7.4,-5.23,,retr
 SpotHeroes,2026,5,Lisan al Gibbs ,Christian Watson,WR,started,15.53,32.3,16.77,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Emeka Egbuka,WR,started,10.81,17.2,6.39,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Brock Purdy,QB,benched,17.16,17.16,0.0,,retrieved later,false
-SpotHeroes,2026,5,Lisan al Gibbs ,Omarion Hampton,RB,benched,9.96,4.9,-5.06,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Rhamondre Stevenson,RB,benched,12.99,17.5,4.51,,retrieved later,false
+SpotHeroes,2026,5,Lisan al Gibbs ,Omarion Hampton,RB,benched,9.96,4.9,-5.06,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,Colston Loveland,TE,benched,9.86,3.9,-5.96,,retrieved later,false
 SpotHeroes,2026,5,Lisan al Gibbs ,A.J. Brown,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,Nicolodeon!,Cincinnati Bengals,DEF,started,8.92,10.0,1.08,,retrieved later,false
@@ -703,10 +703,10 @@ SpotHeroes,2026,5,Nicolodeon!,Jonathan Taylor,RB,started,18.98,11.2,-7.78,,retri
 SpotHeroes,2026,5,Nicolodeon!,D'Andre Swift,RB,started,17.74,17.3,-0.44,,retrieved later,false
 SpotHeroes,2026,5,Nicolodeon!,Tyler Warren,TE,started,10.52,21.4,10.88,,retrieved later,false
 SpotHeroes,2026,5,Nicolodeon!,Nico Collins,WR,started,17.76,10.6,-7.16,,retrieved later,false
-SpotHeroes,2026,5,Nicolodeon!,Parker Washington,WR,started,13.9,30.4,16.5,,retrieved later,false
 SpotHeroes,2026,5,Nicolodeon!,Zay Flowers,WR,started,15.67,14.6,-1.07,,retrieved later,false
-SpotHeroes,2026,5,Nicolodeon!,Jonah Coleman,RB,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,5,Nicolodeon!,Parker Washington,WR,started,13.9,30.4,16.5,,retrieved later,false
 SpotHeroes,2026,5,Nicolodeon!,Rico Dowdle,RB,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,5,Nicolodeon!,Jonah Coleman,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,Nicolodeon!,Hunter Henry,TE,benched,9.41,13.4,3.99,,retrieved later,false
 SpotHeroes,2026,5,Nicolodeon!,Matthew Golden,WR,benched,12.84,20.3,7.46,,retrieved later,false
 SpotHeroes,2026,5,Nicolodeon!,Mike Evans,WR,benched,13.44,26.3,12.86,,retrieved later,false
@@ -714,81 +714,81 @@ SpotHeroes,2026,5,Nicolodeon!,Chris Godwin Jr.,WR,benched,10.25,7.0,-3.25,,retri
 SpotHeroes,2026,5,Ward of the Rings,Pittsburgh Steelers,DEF,started,7.72,1.0,-6.72,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Jake Bates,K,started,8.39,10.0,1.61,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Aaron Rodgers,QB,started,16.23,22.0,5.77,,retrieved later,false
-SpotHeroes,2026,5,Ward of the Rings,Alvin Kamara,RB,started,10.82,2.6,-8.22,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,James Cook III,RB,started,15.29,20.8,5.51,,retrieved later,false
+SpotHeroes,2026,5,Ward of the Rings,Alvin Kamara,RB,started,10.82,2.6,-8.22,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Tucker Kraft,TE,started,10.89,11.6,0.71,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Garrett Wilson,WR,started,15.56,23.4,7.84,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Amon-Ra St. Brown,WR,started,21.03,10.9,-10.13,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Michael Wilson,WR,started,16.18,7.28,-8.9,,retrieved later,false
 SpotHeroes,2026,5,Ward of the Rings,Caleb Williams,QB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,Ward of the Rings,Kyle Monangai,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,5,Ward of the Rings,Malik Nabers,WR,benched,14.01,29.1,15.09,,retrieved later,false
-SpotHeroes,2026,5,Ward of the Rings,Ladd McConkey,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,Ward of the Rings,DK Metcalf,WR,benched,12.58,4.3,-8.28,,retrieved later,false
+SpotHeroes,2026,5,Ward of the Rings,Ladd McConkey,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,5,Ward of the Rings,Malik Nabers,WR,benched,14.01,29.1,15.09,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Denver Broncos,DEF,started,8.35,15.0,6.65,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Brandon Aubrey,K,started,9.42,5.0,-4.42,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Joe Burrow,QB,started,19.43,24.6,5.17,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Will Shipley,RB,started,10.32,8.3,-2.02,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Jaylen Warren,RB,started,19.64,36.8,17.16,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Sam LaPorta,TE,started,13.0,19.8,6.8,,retrieved later,false
+SpotHeroes,2026,5,caseyyydillaaa,Davante Adams,WR,started,16.06,22.1,6.04,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,George Pickens,WR,started,13.8,28.0,14.2,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Chris Olave,WR,started,16.08,8.6,-7.48,,retrieved later,false
-SpotHeroes,2026,5,caseyyydillaaa,Davante Adams,WR,started,16.06,22.1,6.04,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Bo Nix,QB,benched,17.17,5.92,-11.25,,retrieved later,false
-SpotHeroes,2026,5,caseyyydillaaa,A.J. Dillon,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,caseyyydillaaa,Saquon Barkley,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,5,caseyyydillaaa,A.J. Dillon,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,5,caseyyydillaaa,Dalton Kincaid,TE,benched,10.76,3.7,-7.06,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Zach Ertz,TE,benched,1.46,0.0,-1.46,,retrieved later,false
 SpotHeroes,2026,5,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,9.99,1.5,-8.49,,retrieved later,false
 SpotHeroes,2026,6,Bijan Mustard,New England Patriots,DEF,started,8.84,6.0,-2.84,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Eddy Pineiro,K,started,8.45,4.0,-4.45,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Josh Allen,QB,started,24.8,18.3,-6.5,,retrieved later,true
-SpotHeroes,2026,6,Bijan Mustard,Ashton Jeanty,RB,started,15.45,15.8,0.35,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Bijan Robinson,RB,started,24.94,7.3,-17.64,,retrieved later,true
+SpotHeroes,2026,6,Bijan Mustard,Ashton Jeanty,RB,started,15.45,15.8,0.35,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Isaiah Likely,TE,started,13.67,23.9,10.23,,retrieved later,true
+SpotHeroes,2026,6,Bijan Mustard,Tetairoa McMillan,WR,started,13.19,14.6,1.41,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Rashod Bateman,WR,started,6.19,0.0,-6.19,low snaps (possibly left hurt),retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Khalil Shakir,WR,started,10.65,13.4,2.75,,retrieved later,true
-SpotHeroes,2026,6,Bijan Mustard,Tetairoa McMillan,WR,started,13.19,14.6,1.41,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Sam Darnold,QB,benched,13.74,13.02,-0.72,,retrieved later,true
 SpotHeroes,2026,6,Bijan Mustard,Quinshon Judkins,RB,benched,,0.0,,did not play,projection unavailable,true
-SpotHeroes,2026,6,Bijan Mustard,DJ Moore,WR,benched,,0.0,,did not play,projection unavailable,true
 SpotHeroes,2026,6,Bijan Mustard,Tre Tucker,WR,benched,9.04,26.7,17.66,,retrieved later,true
+SpotHeroes,2026,6,Bijan Mustard,DJ Moore,WR,benched,,0.0,,did not play,projection unavailable,true
 SpotHeroes,2026,6,Chase Your Achane,Seattle Seahawks,DEF,started,8.37,3.0,-5.37,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Jason Myers,K,started,7.82,7.0,-0.82,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Dak Prescott,QB,started,18.78,13.02,-5.76,,retrieved later,false
-SpotHeroes,2026,6,Chase Your Achane,Kendre Miller,RB,started,9.27,9.0,-0.27,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,RJ Harvey,RB,started,9.99,14.6,4.61,,retrieved later,false
+SpotHeroes,2026,6,Chase Your Achane,Kendre Miller,RB,started,9.27,9.0,-0.27,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Dallas Goedert,TE,started,10.48,12.1,1.62,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Drake London,WR,started,18.11,12.2,-5.91,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Devaughn Vele,WR,started,10.59,7.2,-3.39,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Germie Bernard,WR,started,9.93,25.7,15.77,,retrieved later,false
 SpotHeroes,2026,6,Chase Your Achane,Tyler Shough,QB,benched,16.61,26.96,10.35,,retrieved later,false
-SpotHeroes,2026,6,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,Chase Your Achane,Breece Hall,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,6,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,Chase Your Achane,Jake Ferguson,TE,benched,9.12,3.3,-5.82,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Los Angeles Rams,DEF,started,8.27,4.0,-4.27,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Ka'imi Fairbairn,K,started,8.14,11.0,2.86,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Patrick Mahomes,QB,started,18.16,11.48,-6.68,,retrieved later,false
-SpotHeroes,2026,6,Glorious Purpose,Bhayshul Tuten,RB,started,13.03,24.7,11.67,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Christian McCaffrey,RB,started,20.37,29.7,9.33,,retrieved later,false
+SpotHeroes,2026,6,Glorious Purpose,Bhayshul Tuten,RB,started,13.03,24.7,11.67,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Bucky Irving,RB,started,14.36,6.9,-7.46,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Brock Bowers,TE,started,16.78,11.0,-5.78,,retrieved later,false
-SpotHeroes,2026,6,Glorious Purpose,Denzel Boston,WR,started,10.92,2.5,-8.42,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,DeVonta Smith,WR,started,11.86,20.5,8.64,,retrieved later,false
-SpotHeroes,2026,6,Glorious Purpose,Zach Charbonnet,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,6,Glorious Purpose,Denzel Boston,WR,started,10.92,2.5,-8.42,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,Glorious Purpose,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,6,Glorious Purpose,Zach Charbonnet,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,Glorious Purpose,Courtland Sutton,WR,benched,7.71,3.9,-3.81,,retrieved later,false
 SpotHeroes,2026,6,Glorious Purpose,Romeo Doubs,WR,benched,9.38,11.2,1.82,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,6,GoJags,Carolina Panthers,DEF,started,8.51,4.0,-4.51,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Cam Little,K,started,7.94,9.0,1.06,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Trevor Lawrence,QB,started,17.99,28.34,10.35,,retrieved later,false
-SpotHeroes,2026,6,GoJags,Woody Marks,RB,started,13.24,10.1,-3.14,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Kyren Williams,RB,started,20.66,9.7,-10.96,,retrieved later,false
+SpotHeroes,2026,6,GoJags,Woody Marks,RB,started,13.24,10.1,-3.14,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Harold Fannin Jr.,TE,started,11.14,1.9,-9.24,,retrieved later,false
+SpotHeroes,2026,6,GoJags,Josh Downs,WR,started,11.72,8.7,-3.02,,retrieved later,false
 SpotHeroes,2026,6,GoJags,CeeDee Lamb,WR,started,20.43,16.0,-4.43,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Rome Odunze,WR,started,9.69,6.9,-2.79,,retrieved later,false
-SpotHeroes,2026,6,GoJags,Josh Downs,WR,started,11.72,8.7,-3.02,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Kirk Cousins,QB,benched,17.23,19.52,2.29,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Tyler Allgeier,RB,benched,13.26,5.8,-7.46,,retrieved later,false
 SpotHeroes,2026,6,GoJags,Rashee Rice,WR,benched,,0.0,,ruled out,projection unavailable,false
@@ -801,32 +801,32 @@ SpotHeroes,2026,6,Kinex35,Chuba Hubbard,RB,started,15.85,19.1,3.25,,retrieved la
 SpotHeroes,2026,6,Kinex35,Javonte Williams,RB,started,17.5,13.0,-4.5,,retrieved later,false
 SpotHeroes,2026,6,Kinex35,Kenneth Walker III,RB,started,22.55,27.9,5.35,,retrieved later,false
 SpotHeroes,2026,6,Kinex35,Trey McBride,TE,started,16.31,12.3,-4.01,,retrieved later,false
-SpotHeroes,2026,6,Kinex35,Luther Burden III,WR,started,11.47,17.5,6.03,,retrieved later,false
 SpotHeroes,2026,6,Kinex35,Jaxon Smith-Njigba,WR,started,22.43,25.4,2.97,,retrieved later,false
+SpotHeroes,2026,6,Kinex35,Luther Burden III,WR,started,11.47,17.5,6.03,,retrieved later,false
+SpotHeroes,2026,6,Kinex35,Tony Pollard,RB,benched,11.17,7.6,-3.57,,retrieved later,false
 SpotHeroes,2026,6,Kinex35,J.K. Dobbins,RB,benched,7.44,13.6,6.16,,retrieved later,false
 SpotHeroes,2026,6,Kinex35,David Montgomery,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,6,Kinex35,Tony Pollard,RB,benched,11.17,7.6,-3.57,,retrieved later,false
-SpotHeroes,2026,6,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,6,Kinex35,Carnell Tate,WR,benched,12.81,19.0,6.19,,retrieved later,false
 SpotHeroes,2026,6,Kinex35,Wan'Dale Robinson,WR,benched,10.98,5.2,-5.78,,retrieved later,false
+SpotHeroes,2026,6,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,6,LamarsJackedS0n,Baltimore Ravens,DEF,started,8.63,9.0,0.37,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Cameron Dicker,K,started,7.03,6.0,-1.03,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Jayden Daniels,QB,started,17.24,21.0,3.76,,retrieved later,false
-SpotHeroes,2026,6,LamarsJackedS0n,Derrick Henry,RB,started,17.7,4.0,-13.7,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Dameon Pierce,RB,started,10.69,15.0,4.31,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Cam Skattebo,RB,started,10.03,0.0,-10.03,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,6,LamarsJackedS0n,Derrick Henry,RB,started,17.7,4.0,-13.7,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Travis Kelce,TE,started,13.77,9.3,-4.47,,retrieved later,false
-SpotHeroes,2026,6,LamarsJackedS0n,Puka Nacua,WR,started,22.55,14.0,-8.55,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Terry McLaurin,WR,started,11.56,3.7,-7.86,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,6,LamarsJackedS0n,Puka Nacua,WR,started,22.55,14.0,-8.55,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Lamar Jackson,QB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,LamarsJackedS0n,Mark Andrews,TE,benched,9.52,1.4,-8.12,,retrieved later,false
-SpotHeroes,2026,6,LamarsJackedS0n,Stefon Diggs,WR,benched,9.28,16.4,7.12,,retrieved later,false
 SpotHeroes,2026,6,LamarsJackedS0n,Xavier Worthy,WR,benched,10.57,14.3,3.73,,retrieved later,false
+SpotHeroes,2026,6,LamarsJackedS0n,Stefon Diggs,WR,benched,9.28,16.4,7.12,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,Kansas City Chiefs,DEF,started,8.98,16.0,7.02,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,Brock Purdy,QB,started,21.54,17.36,-4.18,,retrieved later,false
-SpotHeroes,2026,6,Lisan al Gibbs ,Braelon Allen,RB,started,13.25,12.4,-0.85,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,14.77,3.6,-11.17,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,Emanuel Wilson,RB,started,12.62,5.2,-7.42,,retrieved later,false
+SpotHeroes,2026,6,Lisan al Gibbs ,Braelon Allen,RB,started,13.25,12.4,-0.85,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,George Kittle,TE,started,14.73,17.9,3.17,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,Jalen Coker,WR,started,12.84,14.7,1.86,,retrieved later,false
 SpotHeroes,2026,6,Lisan al Gibbs ,Christian Watson,WR,started,18.4,9.4,-9.0,,retrieved later,false
@@ -842,10 +842,10 @@ SpotHeroes,2026,6,Nicolodeon!,Jonathan Taylor,RB,started,22.48,20.1,-2.38,,retri
 SpotHeroes,2026,6,Nicolodeon!,D'Andre Swift,RB,started,14.98,23.0,8.02,,retrieved later,false
 SpotHeroes,2026,6,Nicolodeon!,Hunter Henry,TE,started,8.79,14.8,6.01,,retrieved later,false
 SpotHeroes,2026,6,Nicolodeon!,Nico Collins,WR,started,18.33,10.9,-7.43,,retrieved later,false
-SpotHeroes,2026,6,Nicolodeon!,Zay Flowers,WR,started,17.3,12.7,-4.6,,retrieved later,false
 SpotHeroes,2026,6,Nicolodeon!,Parker Washington,WR,started,15.02,10.4,-4.62,,retrieved later,false
-SpotHeroes,2026,6,Nicolodeon!,Jonah Coleman,RB,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,6,Nicolodeon!,Zay Flowers,WR,started,17.3,12.7,-4.6,,retrieved later,false
 SpotHeroes,2026,6,Nicolodeon!,Rico Dowdle,RB,benched,6.47,7.9,1.43,,retrieved later,false
+SpotHeroes,2026,6,Nicolodeon!,Jonah Coleman,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,6,Nicolodeon!,Tyler Warren,TE,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,6,Nicolodeon!,Chris Godwin Jr.,WR,benched,9.2,7.7,-1.5,,retrieved later,false
 SpotHeroes,2026,6,Nicolodeon!,Mike Evans,WR,benched,16.52,12.4,-4.12,,retrieved later,false
@@ -853,35 +853,35 @@ SpotHeroes,2026,6,Nicolodeon!,Matthew Golden,WR,benched,15.6,22.4,6.8,,retrieved
 SpotHeroes,2026,6,Ward of the Rings,Pittsburgh Steelers,DEF,started,8.1,10.0,1.9,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Nick Folk,K,started,8.43,1.0,-7.43,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Bryce Young,QB,started,16.6,19.84,3.24,,retrieved later,false
-SpotHeroes,2026,6,Ward of the Rings,James Cook III,RB,started,17.01,24.3,7.29,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Alvin Kamara,RB,started,9.66,14.9,5.24,,retrieved later,false
+SpotHeroes,2026,6,Ward of the Rings,James Cook III,RB,started,17.01,24.3,7.29,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Tucker Kraft,TE,started,13.08,8.7,-4.38,,retrieved later,false
-SpotHeroes,2026,6,Ward of the Rings,Malik Nabers,WR,started,14.88,28.5,13.62,,retrieved later,false
-SpotHeroes,2026,6,Ward of the Rings,Michael Wilson,WR,started,13.55,7.2,-6.35,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Garrett Wilson,WR,started,15.55,8.4,-7.15,,retrieved later,false
+SpotHeroes,2026,6,Ward of the Rings,Michael Wilson,WR,started,13.55,7.2,-6.35,,retrieved later,false
+SpotHeroes,2026,6,Ward of the Rings,Malik Nabers,WR,started,14.88,28.5,13.62,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Caleb Williams,QB,benched,15.54,15.5,-0.04,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Aaron Rodgers,QB,benched,15.98,17.02,1.04,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,Kyle Monangai,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,6,Ward of the Rings,Ladd McConkey,WR,benched,11.21,2.7,-8.51,,retrieved later,false
 SpotHeroes,2026,6,Ward of the Rings,DK Metcalf,WR,benched,12.78,20.3,7.52,,retrieved later,false
+SpotHeroes,2026,6,Ward of the Rings,Ladd McConkey,WR,benched,11.21,2.7,-8.51,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Denver Broncos,DEF,started,6.53,13.0,6.47,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Brandon Aubrey,K,started,8.99,1.0,-7.99,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Bo Nix,QB,started,13.85,4.48,-9.37,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,MarShawn Lloyd,RB,started,11.83,1.0,-10.83,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Jaylen Warren,RB,started,15.16,9.8,-5.36,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Dalton Kincaid,TE,started,11.04,10.8,-0.24,,retrieved later,false
+SpotHeroes,2026,6,caseyyydillaaa,George Pickens,WR,started,13.66,13.3,-0.36,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Chris Olave,WR,started,17.48,14.3,-3.18,,retrieved later,false
 SpotHeroes,2026,6,caseyyydillaaa,Davante Adams,WR,started,,6.9,,,projection unavailable,false
-SpotHeroes,2026,6,caseyyydillaaa,George Pickens,WR,started,13.66,13.3,-0.36,,retrieved later,false
-SpotHeroes,2026,6,caseyyydillaaa,A.J. Dillon,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,caseyyydillaaa,Saquon Barkley,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,6,caseyyydillaaa,Darius Cooper,WR,benched,4.58,1.9,-2.68,,retrieved later,false
+SpotHeroes,2026,6,caseyyydillaaa,A.J. Dillon,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,6,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,6,caseyyydillaaa,Darius Cooper,WR,benched,4.58,1.9,-2.68,,retrieved later,false
 SpotHeroes,2026,7,Bijan Mustard,Minnesota Vikings,DEF,started,8.84,10.0,1.16,,retrieved later,true
 SpotHeroes,2026,7,Bijan Mustard,Matt Gay,K,started,9.05,8.0,-1.05,,retrieved later,true
 SpotHeroes,2026,7,Bijan Mustard,C.J. Stroud,QB,started,17.77,16.52,-1.25,,retrieved later,true
-SpotHeroes,2026,7,Bijan Mustard,Bijan Robinson,RB,started,23.58,16.2,-7.38,,retrieved later,true
 SpotHeroes,2026,7,Bijan Mustard,Ollie Gordon II,RB,started,13.14,17.3,4.16,,retrieved later,true
+SpotHeroes,2026,7,Bijan Mustard,Bijan Robinson,RB,started,23.58,16.2,-7.38,,retrieved later,true
 SpotHeroes,2026,7,Bijan Mustard,Ashton Jeanty,RB,started,15.98,21.6,5.62,,retrieved later,true
 SpotHeroes,2026,7,Bijan Mustard,Isaiah Likely,TE,started,12.82,3.2,-9.62,,retrieved later,true
 SpotHeroes,2026,7,Bijan Mustard,Tre Tucker,WR,started,9.03,21.3,12.27,,retrieved later,true
@@ -895,42 +895,42 @@ SpotHeroes,2026,7,Chase Your Achane,Dak Prescott,QB,started,15.43,23.28,7.85,,re
 SpotHeroes,2026,7,Chase Your Achane,RJ Harvey,RB,started,10.97,14.0,3.03,,retrieved later,false
 SpotHeroes,2026,7,Chase Your Achane,Breece Hall,RB,started,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,7,Chase Your Achane,Dallas Goedert,TE,started,11.49,9.8,-1.69,,retrieved later,false
-SpotHeroes,2026,7,Chase Your Achane,Ja'Marr Chase,WR,started,18.74,17.2,-1.54,,retrieved later,false
 SpotHeroes,2026,7,Chase Your Achane,Germie Bernard,WR,started,11.41,5.7,-5.71,,retrieved later,false
 SpotHeroes,2026,7,Chase Your Achane,Drake London,WR,started,16.6,19.6,3.0,,retrieved later,false
+SpotHeroes,2026,7,Chase Your Achane,Ja'Marr Chase,WR,started,18.74,17.2,-1.54,,retrieved later,false
 SpotHeroes,2026,7,Chase Your Achane,Tyler Shough,QB,benched,15.43,13.82,-1.61,,retrieved later,false
-SpotHeroes,2026,7,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,Chase Your Achane,Kendre Miller,RB,benched,8.72,5.8,-2.92,,retrieved later,false
+SpotHeroes,2026,7,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,Chase Your Achane,Jake Ferguson,TE,benched,7.81,0.0,-7.81,,retrieved later,false
-SpotHeroes,2026,7,Chase Your Achane,Jameson Williams,WR,benched,12.48,26.1,13.62,,retrieved later,false
 SpotHeroes,2026,7,Chase Your Achane,Devaughn Vele,WR,benched,10.11,16.4,6.29,,retrieved later,false
+SpotHeroes,2026,7,Chase Your Achane,Jameson Williams,WR,benched,12.48,26.1,13.62,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Los Angeles Rams,DEF,started,6.2,2.0,-4.2,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Ka'imi Fairbairn,K,started,9.69,11.0,1.31,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Patrick Mahomes,QB,started,16.03,6.0,-10.03,,retrieved later,false
+SpotHeroes,2026,7,Glorious Purpose,Christian McCaffrey,RB,started,20.74,22.0,1.26,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Josh Jacobs,RB,started,11.82,20.1,8.28,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Bucky Irving,RB,started,16.26,23.0,6.74,,retrieved later,false
-SpotHeroes,2026,7,Glorious Purpose,Christian McCaffrey,RB,started,20.74,22.0,1.26,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Brock Bowers,TE,started,17.15,13.3,-3.85,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Justin Jefferson,WR,started,16.85,8.4,-8.45,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Omar Cooper Jr.,WR,started,9.39,22.5,13.11,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,Zach Charbonnet,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,Glorious Purpose,Courtland Sutton,WR,benched,8.99,7.5,-1.49,,retrieved later,false
-SpotHeroes,2026,7,Glorious Purpose,Denzel Boston,WR,benched,10.86,5.7,-5.16,,retrieved later,false
 SpotHeroes,2026,7,Glorious Purpose,DeVonta Smith,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,7,Glorious Purpose,Denzel Boston,WR,benched,10.86,5.7,-5.16,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Carolina Panthers,DEF,started,7.54,-3.0,-10.54,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Trey Smack,K,started,8.88,4.0,-4.88,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Jared Goff,QB,started,19.67,16.02,-3.65,,retrieved later,false
+SpotHeroes,2026,7,GoJags,Kyren Williams,RB,started,19.67,17.1,-2.57,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Chase Brown,RB,started,14.96,9.8,-5.16,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Woody Marks,RB,started,14.56,9.1,-5.46,,retrieved later,false
-SpotHeroes,2026,7,GoJags,Kyren Williams,RB,started,19.67,17.1,-2.57,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Harold Fannin Jr.,TE,started,10.97,12.1,1.13,,retrieved later,false
-SpotHeroes,2026,7,GoJags,Jaylen Waddle,WR,started,12.7,8.8,-3.9,,retrieved later,false
 SpotHeroes,2026,7,GoJags,CeeDee Lamb,WR,started,17.13,24.4,7.27,,retrieved later,false
-SpotHeroes,2026,7,GoJags,Tyler Allgeier,RB,benched,11.31,7.9,-3.41,,retrieved later,false
+SpotHeroes,2026,7,GoJags,Jaylen Waddle,WR,started,12.7,8.8,-3.9,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Braelon Allen,RB,benched,15.61,19.4,3.79,,retrieved later,false
+SpotHeroes,2026,7,GoJags,Tyler Allgeier,RB,benched,11.31,7.9,-3.41,,retrieved later,false
 SpotHeroes,2026,7,GoJags,Josh Downs,WR,benched,9.18,3.8,-5.38,,retrieved later,false
-SpotHeroes,2026,7,GoJags,Rashee Rice,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,GoJags,Rome Odunze,WR,benched,10.83,10.9,0.07,,retrieved later,false
+SpotHeroes,2026,7,GoJags,Rashee Rice,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,Kinex35,Houston Texans,DEF,started,9.24,3.0,-6.24,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,Chris Boswell,K,started,8.11,11.0,2.89,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,Jordan Love,QB,started,19.25,17.96,-1.29,,retrieved later,false
@@ -938,20 +938,20 @@ SpotHeroes,2026,7,Kinex35,Kenneth Walker III,RB,started,19.2,9.7,-9.5,,retrieved
 SpotHeroes,2026,7,Kinex35,Chuba Hubbard,RB,started,16.35,10.0,-6.35,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,Javonte Williams,RB,started,17.48,21.5,4.02,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,Trey McBride,TE,started,15.37,27.1,11.73,,retrieved later,false
-SpotHeroes,2026,7,Kinex35,Luther Burden III,WR,started,12.48,23.7,11.22,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,Jaxon Smith-Njigba,WR,started,24.22,31.3,7.08,,retrieved later,false
-SpotHeroes,2026,7,Kinex35,Tony Pollard,RB,benched,14.6,36.5,21.9,,retrieved later,false
-SpotHeroes,2026,7,Kinex35,David Montgomery,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,7,Kinex35,Luther Burden III,WR,started,12.48,23.7,11.22,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,J.K. Dobbins,RB,benched,9.82,8.3,-1.52,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,7,Kinex35,David Montgomery,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,7,Kinex35,Tony Pollard,RB,benched,14.6,36.5,21.9,,retrieved later,false
 SpotHeroes,2026,7,Kinex35,Wan'Dale Robinson,WR,benched,10.22,4.7,-5.52,,retrieved later,false
-SpotHeroes,2026,7,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,7,Kinex35,Carnell Tate,WR,benched,12.36,8.9,-3.46,,retrieved later,false
+SpotHeroes,2026,7,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,7,LamarsJackedS0n,Cleveland Browns,DEF,started,8.53,6.0,-2.53,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Jake Bates,K,started,8.56,9.0,0.44,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Kyler Murray,QB,started,16.02,13.9,-2.12,,retrieved later,false
+SpotHeroes,2026,7,LamarsJackedS0n,Aaron Jones Sr.,RB,started,12.67,2.6,-10.07,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Derrick Henry,RB,started,16.58,5.9,-10.68,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Dameon Pierce,RB,started,5.89,11.8,5.91,,retrieved later,false
-SpotHeroes,2026,7,LamarsJackedS0n,Aaron Jones Sr.,RB,started,12.67,2.6,-10.07,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Travis Kelce,TE,started,12.08,8.4,-3.68,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Tee Higgins,WR,started,14.99,26.8,11.81,,retrieved later,false
 SpotHeroes,2026,7,LamarsJackedS0n,Puka Nacua,WR,started,22.26,21.8,-0.46,,retrieved later,false
@@ -961,8 +961,8 @@ SpotHeroes,2026,7,LamarsJackedS0n,Mark Andrews,TE,benched,9.15,5.3,-3.85,,retrie
 SpotHeroes,2026,7,Lisan al Gibbs ,Kansas City Chiefs,DEF,started,6.59,3.0,-3.59,,retrieved later,false
 SpotHeroes,2026,7,Lisan al Gibbs ,Will Reichard,K,started,9.77,12.0,2.23,,retrieved later,false
 SpotHeroes,2026,7,Lisan al Gibbs ,Brock Purdy,QB,started,19.87,14.02,-5.85,,retrieved later,false
-SpotHeroes,2026,7,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,11.0,22.5,11.5,,retrieved later,false
 SpotHeroes,2026,7,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,26.4,16.3,-10.1,,retrieved later,false
+SpotHeroes,2026,7,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,11.0,22.5,11.5,,retrieved later,false
 SpotHeroes,2026,7,Lisan al Gibbs ,George Kittle,TE,started,16.96,13.8,-3.16,,retrieved later,false
 SpotHeroes,2026,7,Lisan al Gibbs ,Jalen Coker,WR,started,15.6,1.9,-13.7,,retrieved later,false
 SpotHeroes,2026,7,Lisan al Gibbs ,A.J. Brown,WR,started,14.87,7.8,-7.07,,retrieved later,false
@@ -975,14 +975,14 @@ SpotHeroes,2026,7,Lisan al Gibbs ,Emeka Egbuka,WR,benched,,0.0,,ruled out,projec
 SpotHeroes,2026,7,Nicolodeon!,New York Jets,DEF,started,8.59,1.0,-7.59,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Spencer Shrader,K,started,9.54,3.0,-6.54,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Matthew Stafford,QB,started,16.98,18.5,1.52,,retrieved later,false
-SpotHeroes,2026,7,Nicolodeon!,Jonathan Taylor,RB,started,17.29,19.0,1.71,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,D'Andre Swift,RB,started,15.62,19.0,3.38,,retrieved later,false
+SpotHeroes,2026,7,Nicolodeon!,Jonathan Taylor,RB,started,17.29,19.0,1.71,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Hunter Henry,TE,started,9.47,14.1,4.63,,retrieved later,false
+SpotHeroes,2026,7,Nicolodeon!,Matthew Golden,WR,started,15.47,9.9,-5.57,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Nico Collins,WR,started,17.05,2.6,-14.45,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Zay Flowers,WR,started,18.69,27.7,9.01,,retrieved later,false
-SpotHeroes,2026,7,Nicolodeon!,Matthew Golden,WR,started,15.47,9.9,-5.57,,retrieved later,false
-SpotHeroes,2026,7,Nicolodeon!,Jonah Coleman,RB,benched,4.69,8.9,4.21,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Rico Dowdle,RB,benched,8.51,14.6,6.09,,retrieved later,false
+SpotHeroes,2026,7,Nicolodeon!,Jonah Coleman,RB,benched,4.69,8.9,4.21,,retrieved later,false
 SpotHeroes,2026,7,Nicolodeon!,Tyler Warren,TE,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,Nicolodeon!,Mike Evans,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,7,Nicolodeon!,Chris Godwin Jr.,WR,benched,11.37,6.7,-4.67,,retrieved later,false
@@ -992,13 +992,13 @@ SpotHeroes,2026,7,Ward of the Rings,Bryce Young,QB,started,18.16,6.42,-11.74,,re
 SpotHeroes,2026,7,Ward of the Rings,Emanuel Wilson,RB,started,9.97,18.5,8.53,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,Alvin Kamara,RB,started,7.53,13.2,5.67,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,Tucker Kraft,TE,started,11.73,14.8,3.07,,retrieved later,false
-SpotHeroes,2026,7,Ward of the Rings,Amon-Ra St. Brown,WR,started,20.35,24.2,3.85,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,Malik Nabers,WR,started,14.19,18.1,3.91,,retrieved later,false
+SpotHeroes,2026,7,Ward of the Rings,Amon-Ra St. Brown,WR,started,20.35,24.2,3.85,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,Garrett Wilson,WR,started,16.71,4.6,-12.11,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,Caleb Williams,QB,benched,18.2,22.12,3.92,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,Kyle Monangai,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,7,Ward of the Rings,Michael Wilson,WR,benched,12.54,10.6,-1.94,,retrieved later,false
 SpotHeroes,2026,7,Ward of the Rings,DK Metcalf,WR,benched,12.1,7.6,-4.5,,retrieved later,false
+SpotHeroes,2026,7,Ward of the Rings,Michael Wilson,WR,benched,12.54,10.6,-1.94,,retrieved later,false
 SpotHeroes,2026,7,caseyyydillaaa,Denver Broncos,DEF,started,8.21,4.0,-4.21,,retrieved later,false
 SpotHeroes,2026,7,caseyyydillaaa,Chase McLaughlin,K,started,8.32,12.0,3.68,,retrieved later,false
 SpotHeroes,2026,7,caseyyydillaaa,Joe Burrow,QB,started,19.28,28.88,9.6,,retrieved later,false
@@ -1016,24 +1016,24 @@ SpotHeroes,2026,7,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,pro
 SpotHeroes,2026,8,Bijan Mustard,Minnesota Vikings,DEF,started,6.37,7.0,0.63,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Brandon Aubrey,K,started,10.01,12.0,1.99,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Josh Allen,QB,started,23.95,27.56,3.61,,retrieved later,true
-SpotHeroes,2026,8,Bijan Mustard,Ollie Gordon II,RB,started,12.84,6.9,-5.94,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Bijan Robinson,RB,started,21.7,7.6,-14.1,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Ashton Jeanty,RB,started,15.72,10.3,-5.42,,retrieved later,true
+SpotHeroes,2026,8,Bijan Mustard,Ollie Gordon II,RB,started,12.84,6.9,-5.94,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,T.J. Hockenson,TE,started,10.87,15.8,4.93,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Tetairoa McMillan,WR,started,14.75,11.8,-2.95,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Tre Tucker,WR,started,11.1,0.0,-11.1,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Sam Darnold,QB,benched,15.85,18.52,2.67,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Quinshon Judkins,RB,benched,10.6,6.9,-3.7,,retrieved later,true
-SpotHeroes,2026,8,Bijan Mustard,DJ Moore,WR,benched,13.95,15.6,1.65,,retrieved later,true
 SpotHeroes,2026,8,Bijan Mustard,Khalil Shakir,WR,benched,9.19,11.4,2.21,,retrieved later,true
+SpotHeroes,2026,8,Bijan Mustard,DJ Moore,WR,benched,13.95,15.6,1.65,,retrieved later,true
 SpotHeroes,2026,8,Chase Your Achane,Seattle Seahawks,DEF,started,7.3,3.0,-4.3,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,Jason Myers,K,started,8.66,1.0,-7.66,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,Dak Prescott,QB,started,22.26,19.8,-2.46,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,Breece Hall,RB,started,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,8,Chase Your Achane,Rachaad White,RB,started,10.72,14.0,3.28,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,Dallas Goedert,TE,started,10.24,7.2,-3.04,,retrieved later,false
-SpotHeroes,2026,8,Chase Your Achane,Germie Bernard,WR,started,9.85,8.0,-1.85,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,Ja'Marr Chase,WR,started,19.71,31.1,11.39,,retrieved later,false
+SpotHeroes,2026,8,Chase Your Achane,Germie Bernard,WR,started,9.85,8.0,-1.85,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,Drake London,WR,started,16.41,1.8,-14.61,,retrieved later,false
 SpotHeroes,2026,8,Chase Your Achane,RJ Harvey,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,8,Chase Your Achane,Jeremiyah Love,RB,benched,,2.3,,,projection unavailable,false
@@ -1042,55 +1042,55 @@ SpotHeroes,2026,8,Chase Your Achane,Jameson Williams,WR,benched,9.72,17.0,7.28,,
 SpotHeroes,2026,8,Glorious Purpose,Los Angeles Rams,DEF,started,8.61,11.0,2.39,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Evan McPherson,K,started,9.46,5.0,-4.46,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Patrick Mahomes,QB,started,17.55,25.44,7.89,,retrieved later,false
-SpotHeroes,2026,8,Glorious Purpose,Josh Jacobs,RB,started,15.86,23.2,7.34,,retrieved later,false
-SpotHeroes,2026,8,Glorious Purpose,Bhayshul Tuten,RB,started,15.1,29.9,14.8,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Bucky Irving,RB,started,16.5,20.0,3.5,,retrieved later,false
+SpotHeroes,2026,8,Glorious Purpose,Bhayshul Tuten,RB,started,15.1,29.9,14.8,,retrieved later,false
+SpotHeroes,2026,8,Glorious Purpose,Josh Jacobs,RB,started,15.86,23.2,7.34,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Brock Bowers,TE,started,17.13,28.2,11.07,,retrieved later,false
-SpotHeroes,2026,8,Glorious Purpose,Omar Cooper Jr.,WR,started,10.62,0.0,-10.62,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Justin Jefferson,WR,started,17.67,14.3,-3.37,,retrieved later,false
-SpotHeroes,2026,8,Glorious Purpose,Zach Charbonnet,RB,benched,8.02,5.9,-2.12,,retrieved later,false
+SpotHeroes,2026,8,Glorious Purpose,Omar Cooper Jr.,WR,started,10.62,0.0,-10.62,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,8,Glorious Purpose,Zach Charbonnet,RB,benched,8.02,5.9,-2.12,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,Denzel Boston,WR,benched,10.48,9.7,-0.78,,retrieved later,false
 SpotHeroes,2026,8,Glorious Purpose,DeVonta Smith,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,8,GoJags,Carolina Panthers,DEF,started,5.33,7.0,1.67,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Trey Smack,K,started,8.72,2.0,-6.72,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Trevor Lawrence,QB,started,19.35,18.4,-0.95,,retrieved later,false
-SpotHeroes,2026,8,GoJags,Braelon Allen,RB,started,16.13,23.3,7.17,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Kyren Williams,RB,started,19.86,12.9,-6.96,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Chase Brown,RB,started,17.8,15.1,-2.7,,retrieved later,false
+SpotHeroes,2026,8,GoJags,Braelon Allen,RB,started,16.13,23.3,7.17,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Harold Fannin Jr.,TE,started,10.6,22.4,11.8,,retrieved later,false
 SpotHeroes,2026,8,GoJags,CeeDee Lamb,WR,started,22.08,12.8,-9.28,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Rashee Rice,WR,started,13.16,18.3,5.14,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Jared Goff,QB,benched,15.26,10.04,-5.22,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Tyler Allgeier,RB,benched,8.26,36.1,27.84,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Rome Odunze,WR,benched,10.0,12.7,2.7,,retrieved later,false
-SpotHeroes,2026,8,GoJags,Josh Downs,WR,benched,9.79,12.3,2.51,,retrieved later,false
 SpotHeroes,2026,8,GoJags,Jaylen Waddle,WR,benched,11.54,14.9,3.36,,retrieved later,false
+SpotHeroes,2026,8,GoJags,Josh Downs,WR,benched,9.79,12.3,2.51,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Cincinnati Bengals,DEF,started,9.47,7.0,-2.47,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Chris Boswell,K,started,8.05,8.0,-0.05,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Jordan Love,QB,started,16.66,22.52,5.86,,retrieved later,false
-SpotHeroes,2026,8,Kinex35,Javonte Williams,RB,started,19.61,5.7,-13.91,,retrieved later,false
-SpotHeroes,2026,8,Kinex35,Chuba Hubbard,RB,started,16.49,24.9,8.41,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Kenneth Walker III,RB,started,21.16,12.4,-8.76,,retrieved later,false
+SpotHeroes,2026,8,Kinex35,Chuba Hubbard,RB,started,16.49,24.9,8.41,,retrieved later,false
+SpotHeroes,2026,8,Kinex35,Javonte Williams,RB,started,19.61,5.7,-13.91,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Trey McBride,TE,started,18.47,20.2,1.73,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Luther Burden III,WR,started,12.37,18.6,6.23,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Jaxon Smith-Njigba,WR,started,25.18,23.8,-1.38,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,Tony Pollard,RB,benched,14.12,27.7,13.58,,retrieved later,false
 SpotHeroes,2026,8,Kinex35,J.K. Dobbins,RB,benched,8.62,1.3,-7.32,,retrieved later,false
+SpotHeroes,2026,8,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,8,Kinex35,Carnell Tate,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,8,Kinex35,Wan'Dale Robinson,WR,benched,10.78,14.7,3.92,,retrieved later,false
-SpotHeroes,2026,8,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,8,LamarsJackedS0n,New England Patriots,DEF,started,8.82,8.0,-0.82,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Jake Bates,K,started,8.37,6.0,-2.37,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Lamar Jackson,QB,started,20.1,0.0,-20.1,,retrieved later,false
-SpotHeroes,2026,8,LamarsJackedS0n,Derrick Henry,RB,started,15.99,14.0,-1.99,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Elijah Mitchell,RB,started,3.31,7.7,4.39,,retrieved later,false
+SpotHeroes,2026,8,LamarsJackedS0n,Derrick Henry,RB,started,15.99,14.0,-1.99,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Travis Kelce,TE,started,11.95,11.7,-0.25,,retrieved later,false
-SpotHeroes,2026,8,LamarsJackedS0n,Puka Nacua,WR,started,21.93,25.0,3.07,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Stefon Diggs,WR,started,12.51,12.8,0.29,,retrieved later,false
+SpotHeroes,2026,8,LamarsJackedS0n,Puka Nacua,WR,started,21.93,25.0,3.07,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Tee Higgins,WR,started,15.91,37.5,21.59,,retrieved later,false
-SpotHeroes,2026,8,LamarsJackedS0n,Jayden Daniels,QB,benched,18.01,14.98,-3.03,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Kyler Murray,QB,benched,16.74,20.9,4.16,,retrieved later,false
+SpotHeroes,2026,8,LamarsJackedS0n,Jayden Daniels,QB,benched,18.01,14.98,-3.03,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,9.78,6.0,-3.78,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Mark Andrews,TE,benched,8.74,4.4,-4.34,,retrieved later,false
 SpotHeroes,2026,8,LamarsJackedS0n,Terry McLaurin,WR,benched,,0.0,,did not play,projection unavailable,false
@@ -1105,17 +1105,17 @@ SpotHeroes,2026,8,Lisan al Gibbs ,Jalen Coker,WR,started,15.88,8.6,-7.28,,retrie
 SpotHeroes,2026,8,Lisan al Gibbs ,Christian Watson,WR,started,15.95,16.3,0.35,,retrieved later,false
 SpotHeroes,2026,8,Lisan al Gibbs ,Seth McGowan,RB,benched,4.88,2.9,-1.98,,retrieved later,false
 SpotHeroes,2026,8,Lisan al Gibbs ,Omarion Hampton,RB,benched,10.16,4.7,-5.46,,retrieved later,false
-SpotHeroes,2026,8,Lisan al Gibbs ,Emeka Egbuka,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,8,Lisan al Gibbs ,A.J. Brown,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,8,Lisan al Gibbs ,Emeka Egbuka,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,8,Nicolodeon!,Washington Commanders,DEF,started,8.43,14.0,5.57,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Spencer Shrader,K,started,9.03,1.0,-8.03,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Matthew Stafford,QB,started,15.96,9.28,-6.68,,retrieved later,false
-SpotHeroes,2026,8,Nicolodeon!,D'Andre Swift,RB,started,14.54,27.9,13.36,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Jonathan Taylor,RB,started,16.29,5.7,-10.59,,retrieved later,false
+SpotHeroes,2026,8,Nicolodeon!,D'Andre Swift,RB,started,14.54,27.9,13.36,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Brenton Strange,TE,started,9.98,7.5,-2.48,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Matthew Golden,WR,started,13.67,20.9,7.23,,retrieved later,false
-SpotHeroes,2026,8,Nicolodeon!,Zay Flowers,WR,started,18.42,0.0,-18.42,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Parker Washington,WR,started,14.88,3.6,-11.28,,retrieved later,false
+SpotHeroes,2026,8,Nicolodeon!,Zay Flowers,WR,started,18.42,0.0,-18.42,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Jonah Coleman,RB,benched,11.69,20.4,8.71,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Tyler Warren,TE,benched,10.65,5.8,-4.85,,retrieved later,false
 SpotHeroes,2026,8,Nicolodeon!,Hunter Henry,TE,benched,11.08,6.0,-5.08,low snaps (possibly left hurt),retrieved later,false
@@ -1123,35 +1123,35 @@ SpotHeroes,2026,8,Nicolodeon!,Chris Godwin Jr.,WR,benched,11.46,0.0,-11.46,,retr
 SpotHeroes,2026,8,Ward of the Rings,Pittsburgh Steelers,DEF,started,8.89,21.0,12.11,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Nick Folk,K,started,7.44,-1.0,-8.44,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Bryce Young,QB,started,17.51,11.36,-6.15,,retrieved later,false
-SpotHeroes,2026,8,Ward of the Rings,Emanuel Wilson,RB,started,6.59,0.0,-6.59,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,James Cook III,RB,started,17.51,18.1,0.59,,retrieved later,false
+SpotHeroes,2026,8,Ward of the Rings,Emanuel Wilson,RB,started,6.59,0.0,-6.59,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Tucker Kraft,TE,started,10.84,17.3,6.46,,retrieved later,false
-SpotHeroes,2026,8,Ward of the Rings,Michael Wilson,WR,started,15.36,26.8,11.44,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Garrett Wilson,WR,started,16.83,14.3,-2.53,,retrieved later,false
+SpotHeroes,2026,8,Ward of the Rings,Michael Wilson,WR,started,15.36,26.8,11.44,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Amon-Ra St. Brown,WR,started,16.65,12.6,-4.05,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Caleb Williams,QB,benched,15.25,13.98,-1.27,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,Kyle Monangai,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,8,Ward of the Rings,Ladd McConkey,WR,benched,11.16,12.6,1.44,,retrieved later,false
 SpotHeroes,2026,8,Ward of the Rings,DK Metcalf,WR,benched,11.09,1.4,-9.69,,retrieved later,false
+SpotHeroes,2026,8,Ward of the Rings,Ladd McConkey,WR,benched,11.16,12.6,1.44,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Denver Broncos,DEF,started,7.13,2.0,-5.13,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Chase McLaughlin,K,started,8.54,12.0,3.46,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Joe Burrow,QB,started,21.59,42.48,20.89,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Saquon Barkley,RB,started,13.0,12.4,-0.6,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Jaylen Warren,RB,started,14.33,20.3,5.97,,retrieved later,false
-SpotHeroes,2026,8,caseyyydillaaa,Dalton Kincaid,TE,started,10.42,18.6,8.18,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Sam LaPorta,TE,started,10.67,6.5,-4.17,,retrieved later,false
-SpotHeroes,2026,8,caseyyydillaaa,George Pickens,WR,started,14.64,6.8,-7.84,,retrieved later,false
+SpotHeroes,2026,8,caseyyydillaaa,Dalton Kincaid,TE,started,10.42,18.6,8.18,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,KC Concepcion Jr.,WR,started,10.17,6.7,-3.47,,retrieved later,false
+SpotHeroes,2026,8,caseyyydillaaa,George Pickens,WR,started,14.64,6.8,-7.84,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Bo Nix,QB,benched,14.11,18.28,4.17,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Blake Corum,RB,benched,7.55,13.3,5.75,,retrieved later,false
-SpotHeroes,2026,8,caseyyydillaaa,Caleb Douglas,WR,benched,6.75,8.3,1.55,,retrieved later,false
 SpotHeroes,2026,8,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,8,caseyyydillaaa,Caleb Douglas,WR,benched,6.75,8.3,1.55,,retrieved later,false
 SpotHeroes,2026,9,Bijan Mustard,Houston Texans,DEF,started,8.56,13.0,4.44,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Brandon Aubrey,K,started,9.91,9.0,-0.91,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Josh Allen,QB,started,22.04,13.86,-8.18,,retrieved later,true
-SpotHeroes,2026,9,Bijan Mustard,Quinshon Judkins,RB,started,11.97,5.5,-6.47,,retrieved later,true
-SpotHeroes,2026,9,Bijan Mustard,Bijan Robinson,RB,started,23.38,25.7,2.32,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Ashton Jeanty,RB,started,12.17,7.0,-5.17,,retrieved later,true
+SpotHeroes,2026,9,Bijan Mustard,Bijan Robinson,RB,started,23.38,25.7,2.32,,retrieved later,true
+SpotHeroes,2026,9,Bijan Mustard,Quinshon Judkins,RB,started,11.97,5.5,-6.47,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Isaiah Likely,TE,started,11.08,16.3,5.22,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,DJ Moore,WR,started,12.72,6.6,-6.12,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Tetairoa McMillan,WR,started,13.73,15.6,1.87,,retrieved later,true
@@ -1159,16 +1159,16 @@ SpotHeroes,2026,9,Bijan Mustard,Minnesota Vikings,DEF,benched,6.34,6.0,-0.34,,re
 SpotHeroes,2026,9,Bijan Mustard,C.J. Stroud,QB,benched,16.39,36.36,19.97,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Ollie Gordon II,RB,benched,14.73,7.4,-7.33,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,T.J. Hockenson,TE,benched,11.08,7.3,-3.78,,retrieved later,true
-SpotHeroes,2026,9,Bijan Mustard,Tre Tucker,WR,benched,10.95,9.5,-1.45,,retrieved later,true
 SpotHeroes,2026,9,Bijan Mustard,Khalil Shakir,WR,benched,9.01,9.8,0.79,,retrieved later,true
+SpotHeroes,2026,9,Bijan Mustard,Tre Tucker,WR,benched,10.95,9.5,-1.45,,retrieved later,true
 SpotHeroes,2026,9,Chase Your Achane,Seattle Seahawks,DEF,started,8.57,12.0,3.43,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Jason Myers,K,started,8.73,6.0,-2.73,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Dak Prescott,QB,started,19.14,18.5,-0.64,,retrieved later,false
-SpotHeroes,2026,9,Chase Your Achane,Breece Hall,RB,started,10.57,11.7,1.13,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Rachaad White,RB,started,11.09,4.9,-6.19,,retrieved later,false
+SpotHeroes,2026,9,Chase Your Achane,Breece Hall,RB,started,10.57,11.7,1.13,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Mike Gesicki,TE,started,10.05,3.1,-6.95,,retrieved later,false
-SpotHeroes,2026,9,Chase Your Achane,Ja'Marr Chase,WR,started,19.36,31.5,12.14,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Jameson Williams,WR,started,13.3,5.0,-8.3,,retrieved later,false
+SpotHeroes,2026,9,Chase Your Achane,Ja'Marr Chase,WR,started,19.36,31.5,12.14,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Drake London,WR,started,18.36,11.8,-6.56,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Tyler Shough,QB,benched,15.53,17.7,2.17,,retrieved later,false
 SpotHeroes,2026,9,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,did not play,projection unavailable,false
@@ -1178,18 +1178,18 @@ SpotHeroes,2026,9,Chase Your Achane,Devaughn Vele,WR,benched,8.56,3.7,-4.86,,ret
 SpotHeroes,2026,9,Glorious Purpose,Los Angeles Rams,DEF,started,6.65,16.0,9.35,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Ka'imi Fairbairn,K,started,8.96,17.0,8.04,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Patrick Mahomes,QB,started,20.54,14.48,-6.06,,retrieved later,false
-SpotHeroes,2026,9,Glorious Purpose,Bucky Irving,RB,started,17.33,27.5,10.17,,retrieved later,false
-SpotHeroes,2026,9,Glorious Purpose,Josh Jacobs,RB,started,14.86,-0.5,-15.36,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Christian McCaffrey,RB,started,22.22,22.7,0.48,,retrieved later,false
+SpotHeroes,2026,9,Glorious Purpose,Josh Jacobs,RB,started,14.86,-0.5,-15.36,low snaps (possibly left hurt),retrieved later,false
+SpotHeroes,2026,9,Glorious Purpose,Bucky Irving,RB,started,17.33,27.5,10.17,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Brock Bowers,TE,started,18.59,21.3,2.71,,retrieved later,false
-SpotHeroes,2026,9,Glorious Purpose,Justin Jefferson,WR,started,18.2,8.8,-9.4,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Omar Cooper Jr.,WR,started,13.35,13.8,0.45,,retrieved later,false
-SpotHeroes,2026,9,Glorious Purpose,Zach Charbonnet,RB,benched,9.88,9.6,-0.28,,retrieved later,false
+SpotHeroes,2026,9,Glorious Purpose,Justin Jefferson,WR,started,18.2,8.8,-9.4,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Mike Washington Jr.,RB,benched,8.2,-0.3,-8.5,,retrieved later,false
+SpotHeroes,2026,9,Glorious Purpose,Zach Charbonnet,RB,benched,9.88,9.6,-0.28,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,Bhayshul Tuten,RB,benched,13.36,8.9,-4.46,,retrieved later,false
+SpotHeroes,2026,9,Glorious Purpose,Jordyn Tyson,WR,benched,4.8,4.0,-0.8,,retrieved later,false
 SpotHeroes,2026,9,Glorious Purpose,DeVonta Smith,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,9,Glorious Purpose,Denzel Boston,WR,benched,10.72,15.8,5.08,,retrieved later,false
-SpotHeroes,2026,9,Glorious Purpose,Jordyn Tyson,WR,benched,4.8,4.0,-0.8,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Kansas City Chiefs,DEF,started,8.48,12.0,3.52,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Evan McPherson,K,started,9.26,13.0,3.74,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Trevor Lawrence,QB,started,19.04,13.58,-5.46,,retrieved later,false
@@ -1197,52 +1197,52 @@ SpotHeroes,2026,9,GoJags,Woody Marks,RB,started,13.64,8.4,-5.24,,retrieved later
 SpotHeroes,2026,9,GoJags,Chase Brown,RB,started,15.82,10.5,-5.32,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Kyren Williams,RB,started,18.57,9.1,-9.47,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Harold Fannin Jr.,TE,started,11.35,12.2,0.85,,retrieved later,false
-SpotHeroes,2026,9,GoJags,CeeDee Lamb,WR,started,21.36,32.5,11.14,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Rashee Rice,WR,started,15.52,9.9,-5.62,,retrieved later,false
+SpotHeroes,2026,9,GoJags,CeeDee Lamb,WR,started,21.36,32.5,11.14,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Jared Goff,QB,benched,19.44,6.3,-13.14,,retrieved later,false
-SpotHeroes,2026,9,GoJags,Tyler Allgeier,RB,benched,13.45,6.6,-6.85,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Braelon Allen,RB,benched,10.18,4.4,-5.78,,retrieved later,false
+SpotHeroes,2026,9,GoJags,Tyler Allgeier,RB,benched,13.45,6.6,-6.85,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Jaylen Waddle,WR,benched,11.02,3.2,-7.82,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,9,GoJags,Rome Odunze,WR,benched,11.59,16.0,4.41,,retrieved later,false
 SpotHeroes,2026,9,GoJags,Josh Downs,WR,benched,10.91,5.4,-5.51,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Cincinnati Bengals,DEF,started,6.5,4.0,-2.5,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Cairo Santos,K,started,8.1,9.0,0.9,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Jordan Love,QB,started,16.64,36.18,19.54,,retrieved later,false
-SpotHeroes,2026,9,Kinex35,Kenneth Walker III,RB,started,21.53,36.3,14.77,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Chuba Hubbard,RB,started,16.8,12.6,-4.2,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Javonte Williams,RB,started,18.03,22.4,4.37,,retrieved later,false
+SpotHeroes,2026,9,Kinex35,Kenneth Walker III,RB,started,21.53,36.3,14.77,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Trey McBride,TE,started,15.33,11.4,-3.93,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Jaxon Smith-Njigba,WR,started,23.95,12.1,-11.85,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,Luther Burden III,WR,started,14.47,19.7,5.23,,retrieved later,false
-SpotHeroes,2026,9,Kinex35,J.K. Dobbins,RB,benched,9.56,3.2,-6.36,,retrieved later,false
 SpotHeroes,2026,9,Kinex35,David Montgomery,RB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,9,Kinex35,J.K. Dobbins,RB,benched,9.56,3.2,-6.36,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,New England Patriots,DEF,started,7.59,0.0,-7.59,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Jake Bates,K,started,8.29,15.0,6.71,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Jayden Daniels,QB,started,18.23,13.56,-4.67,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Emmett Johnson,RB,started,6.37,9.4,3.03,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Derrick Henry,RB,started,11.79,5.58,-6.21,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Travis Kelce,TE,started,13.1,17.3,4.2,,retrieved later,false
+SpotHeroes,2026,9,LamarsJackedS0n,Stefon Diggs,WR,started,12.81,8.1,-4.71,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Puka Nacua,WR,started,23.46,34.0,10.54,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Tee Higgins,WR,started,16.31,20.2,3.89,,retrieved later,false
-SpotHeroes,2026,9,LamarsJackedS0n,Stefon Diggs,WR,started,12.81,8.1,-4.71,,retrieved later,false
 SpotHeroes,2026,9,LamarsJackedS0n,Lamar Jackson,QB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,9,LamarsJackedS0n,Cam Skattebo,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,9,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,9.84,3.1,-6.74,,retrieved later,false
+SpotHeroes,2026,9,LamarsJackedS0n,Cam Skattebo,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,9,LamarsJackedS0n,Mark Andrews,TE,benched,7.32,2.9,-4.42,,retrieved later,false
-SpotHeroes,2026,9,LamarsJackedS0n,Terry McLaurin,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,9,LamarsJackedS0n,Keenan Allen,WR,benched,11.32,6.6,-4.72,,retrieved later,false
+SpotHeroes,2026,9,LamarsJackedS0n,Terry McLaurin,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Jacksonville Jaguars,DEF,started,7.46,11.0,3.54,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Will Reichard,K,started,9.24,9.0,-0.24,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Brock Purdy,QB,started,21.2,26.28,5.08,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,25.44,13.4,-12.04,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,13.74,13.8,0.06,,retrieved later,false
-SpotHeroes,2026,9,Lisan al Gibbs ,Colston Loveland,TE,started,11.01,9.4,-1.61,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,George Kittle,TE,started,15.61,9.8,-5.81,,retrieved later,false
-SpotHeroes,2026,9,Lisan al Gibbs ,Malik Washington,WR,started,10.96,4.1,-6.86,,retrieved later,false
+SpotHeroes,2026,9,Lisan al Gibbs ,Colston Loveland,TE,started,11.01,9.4,-1.61,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Christian Watson,WR,started,15.88,30.1,14.22,,retrieved later,false
+SpotHeroes,2026,9,Lisan al Gibbs ,Malik Washington,WR,started,10.96,4.1,-6.86,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Drake Maye,QB,benched,20.36,21.26,0.9,,retrieved later,false
-SpotHeroes,2026,9,Lisan al Gibbs ,Omarion Hampton,RB,benched,9.14,6.0,-3.14,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Jordan Mason,RB,benched,8.3,6.2,-2.1,,retrieved later,false
+SpotHeroes,2026,9,Lisan al Gibbs ,Omarion Hampton,RB,benched,9.14,6.0,-3.14,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Jalen Coker,WR,benched,13.71,6.6,-7.11,,retrieved later,false
 SpotHeroes,2026,9,Lisan al Gibbs ,A.J. Brown,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,9,Lisan al Gibbs ,Emeka Egbuka,WR,benched,10.39,6.9,-3.49,,retrieved later,false
@@ -1253,41 +1253,41 @@ SpotHeroes,2026,9,Nicolodeon!,D'Andre Swift,RB,started,19.05,3.1,-15.95,,retriev
 SpotHeroes,2026,9,Nicolodeon!,Jonathan Taylor,RB,started,17.47,8.4,-9.07,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Tyler Warren,TE,started,13.26,8.4,-4.86,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Matthew Golden,WR,started,14.83,32.4,17.57,,retrieved later,false
-SpotHeroes,2026,9,Nicolodeon!,Parker Washington,WR,started,13.96,14.1,0.14,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Nico Collins,WR,started,17.2,15.5,-1.7,,retrieved later,false
+SpotHeroes,2026,9,Nicolodeon!,Parker Washington,WR,started,13.96,14.1,0.14,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Jonah Coleman,RB,benched,14.58,18.8,4.22,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Brenton Strange,TE,benched,9.67,4.2,-5.47,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Hunter Henry,TE,benched,7.59,6.5,-1.09,,retrieved later,false
+SpotHeroes,2026,9,Nicolodeon!,Zay Flowers,WR,benched,13.73,5.3,-8.43,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Chris Godwin Jr.,WR,benched,9.3,4.8,-4.5,,retrieved later,false
 SpotHeroes,2026,9,Nicolodeon!,Mike Evans,WR,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,9,Nicolodeon!,Zay Flowers,WR,benched,13.73,5.3,-8.43,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Chicago Bears,DEF,started,7.84,15.0,7.16,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Nick Folk,K,started,8.02,4.0,-4.02,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Caleb Williams,QB,started,18.46,16.76,-1.7,,retrieved later,false
-SpotHeroes,2026,9,Ward of the Rings,James Cook III,RB,started,15.01,16.7,1.69,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Alvin Kamara,RB,started,12.41,7.9,-4.51,,retrieved later,false
+SpotHeroes,2026,9,Ward of the Rings,James Cook III,RB,started,15.01,16.7,1.69,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Tucker Kraft,TE,started,11.24,1.9,-9.34,,retrieved later,false
-SpotHeroes,2026,9,Ward of the Rings,Amon-Ra St. Brown,WR,started,20.3,16.6,-3.7,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Malik Nabers,WR,started,15.45,8.3,-7.15,,retrieved later,false
+SpotHeroes,2026,9,Ward of the Rings,Amon-Ra St. Brown,WR,started,20.3,16.6,-3.7,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Ladd McConkey,WR,started,12.98,0.0,-12.98,did not play,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Bryce Young,QB,benched,16.54,20.34,3.8,,retrieved later,false
 SpotHeroes,2026,9,Ward of the Rings,Kyle Monangai,RB,benched,,0.0,,did not play,projection unavailable,false
-SpotHeroes,2026,9,Ward of the Rings,Michael Wilson,WR,benched,,12.0,,,projection unavailable,false
 SpotHeroes,2026,9,Ward of the Rings,Garrett Wilson,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,9,Ward of the Rings,Michael Wilson,WR,benched,,12.0,,,projection unavailable,false
 SpotHeroes,2026,9,caseyyydillaaa,Denver Broncos,DEF,started,8.28,9.0,0.72,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Chase McLaughlin,K,started,7.95,10.0,2.05,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Joe Burrow,QB,started,20.42,29.54,9.12,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Saquon Barkley,RB,started,12.51,8.2,-4.31,,retrieved later,false
-SpotHeroes,2026,9,caseyyydillaaa,Devin Singletary,RB,started,14.07,5.9,-8.17,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Blake Corum,RB,started,7.14,11.8,4.66,,retrieved later,false
+SpotHeroes,2026,9,caseyyydillaaa,Devin Singletary,RB,started,14.07,5.9,-8.17,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Sam LaPorta,TE,started,13.4,7.2,-6.2,,retrieved later,false
-SpotHeroes,2026,9,caseyyydillaaa,Chris Olave,WR,started,15.41,16.8,1.39,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,KC Concepcion Jr.,WR,started,10.43,18.8,8.37,,retrieved later,false
+SpotHeroes,2026,9,caseyyydillaaa,Chris Olave,WR,started,15.41,16.8,1.39,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Bo Nix,QB,benched,15.04,15.68,0.64,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Dalton Kincaid,TE,benched,9.52,5.8,-3.72,,retrieved later,false
 SpotHeroes,2026,9,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,9,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,9,caseyyydillaaa,George Pickens,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,9,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,10,Bijan Mustard,Houston Texans,DEF,started,8.19,7.0,-1.19,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,Brandon Aubrey,K,started,8.99,11.0,2.01,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,Josh Allen,QB,started,23.52,23.34,-0.18,,retrieved later,true
@@ -1295,12 +1295,12 @@ SpotHeroes,2026,10,Bijan Mustard,Ollie Gordon II,RB,started,12.98,15.5,2.52,,ret
 SpotHeroes,2026,10,Bijan Mustard,Bijan Robinson,RB,started,20.14,17.7,-2.44,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,Isaiah Likely,TE,started,12.29,26.7,14.41,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,DJ Moore,WR,started,12.0,19.4,7.4,,retrieved later,true
-SpotHeroes,2026,10,Bijan Mustard,Khalil Shakir,WR,started,9.98,7.5,-2.48,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,Tetairoa McMillan,WR,started,15.63,6.5,-9.13,,retrieved later,true
+SpotHeroes,2026,10,Bijan Mustard,Khalil Shakir,WR,started,9.98,7.5,-2.48,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,Minnesota Vikings,DEF,benched,6.71,21.0,14.29,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,C.J. Stroud,QB,benched,17.4,21.44,4.04,,retrieved later,true
-SpotHeroes,2026,10,Bijan Mustard,Quinshon Judkins,RB,benched,9.78,16.1,6.32,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,Ashton Jeanty,RB,benched,11.86,10.4,-1.46,,retrieved later,true
+SpotHeroes,2026,10,Bijan Mustard,Quinshon Judkins,RB,benched,9.78,16.1,6.32,,retrieved later,true
 SpotHeroes,2026,10,Bijan Mustard,T.J. Hockenson,TE,benched,,0.0,,ruled out,projection unavailable,true
 SpotHeroes,2026,10,Bijan Mustard,Tre Tucker,WR,benched,7.64,1.9,-5.74,,retrieved later,true
 SpotHeroes,2026,10,Chase Your Achane,Seattle Seahawks,DEF,started,8.5,10.0,1.5,,retrieved later,false
@@ -1309,67 +1309,67 @@ SpotHeroes,2026,10,Chase Your Achane,Dak Prescott,QB,started,17.87,35.42,17.55,,
 SpotHeroes,2026,10,Chase Your Achane,Rachaad White,RB,started,10.87,6.2,-4.67,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Breece Hall,RB,started,11.82,14.8,2.98,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Mike Gesicki,TE,started,9.75,1.9,-7.85,,retrieved later,false
-SpotHeroes,2026,10,Chase Your Achane,Ja'Marr Chase,WR,started,19.87,33.1,13.23,,retrieved later,false
-SpotHeroes,2026,10,Chase Your Achane,Drake London,WR,started,16.2,16.9,0.7,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Jameson Williams,WR,started,12.45,9.0,-3.45,,retrieved later,false
+SpotHeroes,2026,10,Chase Your Achane,Drake London,WR,started,16.2,16.9,0.7,,retrieved later,false
+SpotHeroes,2026,10,Chase Your Achane,Ja'Marr Chase,WR,started,19.87,33.1,13.23,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Tyler Shough,QB,benched,16.62,9.98,-6.64,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Jadarian Price,RB,benched,8.86,11.4,2.54,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,did not play,projection unavailable,false
-SpotHeroes,2026,10,Chase Your Achane,Devaughn Vele,WR,benched,7.34,3.4,-3.94,,retrieved later,false
 SpotHeroes,2026,10,Chase Your Achane,Germie Bernard,WR,benched,11.01,1.0,-10.01,,retrieved later,false
+SpotHeroes,2026,10,Chase Your Achane,Devaughn Vele,WR,benched,7.34,3.4,-3.94,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Los Angeles Rams,DEF,started,8.69,17.0,8.31,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Ka'imi Fairbairn,K,started,8.47,7.0,-1.47,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Patrick Mahomes,QB,started,19.56,35.42,15.86,,retrieved later,false
-SpotHeroes,2026,10,Glorious Purpose,Bhayshul Tuten,RB,started,13.81,20.3,6.49,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Zach Charbonnet,RB,started,12.41,9.4,-3.01,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Christian McCaffrey,RB,started,22.36,46.3,23.94,,retrieved later,false
+SpotHeroes,2026,10,Glorious Purpose,Bhayshul Tuten,RB,started,13.81,20.3,6.49,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Brock Bowers,TE,started,15.12,3.8,-11.32,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Justin Jefferson,WR,started,18.74,16.4,-2.34,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Omar Cooper Jr.,WR,started,8.52,0.0,-8.52,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Josh Jacobs,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,10,Glorious Purpose,Seth McGowan,RB,benched,6.84,13.7,6.86,,retrieved later,false
-SpotHeroes,2026,10,Glorious Purpose,Denzel Boston,WR,benched,10.68,2.6,-8.08,,retrieved later,false
 SpotHeroes,2026,10,Glorious Purpose,Jordyn Tyson,WR,benched,9.02,19.0,9.98,,retrieved later,false
+SpotHeroes,2026,10,Glorious Purpose,Denzel Boston,WR,benched,10.68,2.6,-8.08,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Indianapolis Colts,DEF,started,8.08,13.0,4.92,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Evan McPherson,K,started,8.92,7.0,-1.92,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Trevor Lawrence,QB,started,20.19,27.78,7.59,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Chase Brown,RB,started,13.54,28.3,14.76,,retrieved later,false
-SpotHeroes,2026,10,GoJags,Corey Kiner,RB,started,5.96,2.5,-3.46,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Kyren Williams,RB,started,16.91,5.2,-11.71,,retrieved later,false
+SpotHeroes,2026,10,GoJags,Corey Kiner,RB,started,5.96,2.5,-3.46,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Harold Fannin Jr.,TE,started,10.83,16.1,5.27,,retrieved later,false
-SpotHeroes,2026,10,GoJags,Rashee Rice,WR,started,14.89,13.2,-1.69,,retrieved later,false
 SpotHeroes,2026,10,GoJags,CeeDee Lamb,WR,started,19.91,20.2,0.29,,retrieved later,false
+SpotHeroes,2026,10,GoJags,Rashee Rice,WR,started,14.89,13.2,-1.69,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Jared Goff,QB,benched,18.24,22.42,4.18,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Braelon Allen,RB,benched,7.88,5.6,-2.28,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Woody Marks,RB,benched,12.07,7.5,-4.57,,retrieved later,false
 SpotHeroes,2026,10,GoJags,Josh Downs,WR,benched,7.38,14.3,6.92,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,10,Kinex35,Cincinnati Bengals,DEF,started,6.35,5.0,-1.35,,retrieved later,false
 SpotHeroes,2026,10,Kinex35,Jordan Love,QB,started,17.05,11.8,-5.25,,retrieved later,false
-SpotHeroes,2026,10,Kinex35,Chuba Hubbard,RB,started,19.08,34.2,15.12,,retrieved later,false
-SpotHeroes,2026,10,Kinex35,Javonte Williams,RB,started,17.35,6.7,-10.65,,retrieved later,false
 SpotHeroes,2026,10,Kinex35,Kenneth Walker III,RB,started,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,10,Kinex35,Javonte Williams,RB,started,17.35,6.7,-10.65,,retrieved later,false
+SpotHeroes,2026,10,Kinex35,Chuba Hubbard,RB,started,19.08,34.2,15.12,,retrieved later,false
 SpotHeroes,2026,10,Kinex35,Trey McBride,TE,started,14.57,8.7,-5.87,,retrieved later,false
 SpotHeroes,2026,10,Kinex35,Jaxon Smith-Njigba,WR,started,22.78,31.1,8.32,,retrieved later,false
 SpotHeroes,2026,10,Kinex35,Carnell Tate,WR,started,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,10,Kinex35,David Montgomery,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,10,Kinex35,Tony Pollard,RB,benched,12.05,23.9,11.85,,retrieved later,false
-SpotHeroes,2026,10,Kinex35,Wan'Dale Robinson,WR,benched,11.21,4.0,-7.21,,retrieved later,false
 SpotHeroes,2026,10,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,10,Kinex35,Wan'Dale Robinson,WR,benched,11.21,4.0,-7.21,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,New England Patriots,DEF,started,5.83,2.0,-3.83,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Jake Bates,K,started,8.38,5.0,-3.38,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Jayden Daniels,QB,started,18.42,22.76,4.34,,retrieved later,false
-SpotHeroes,2026,10,LamarsJackedS0n,Emmett Johnson,RB,started,16.59,34.1,17.51,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Derrick Henry,RB,started,15.24,19.0,3.76,,retrieved later,false
+SpotHeroes,2026,10,LamarsJackedS0n,Emmett Johnson,RB,started,16.59,34.1,17.51,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Travis Kelce,TE,started,12.81,5.0,-7.81,low snaps (possibly left hurt),retrieved later,false
-SpotHeroes,2026,10,LamarsJackedS0n,Tee Higgins,WR,started,17.14,11.6,-5.54,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Keenan Allen,WR,started,6.98,11.1,4.12,,retrieved later,false
+SpotHeroes,2026,10,LamarsJackedS0n,Tee Higgins,WR,started,17.14,11.6,-5.54,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Stefon Diggs,WR,started,10.21,20.3,10.09,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Lamar Jackson,QB,benched,,0.0,,did not play,projection unavailable,false
-SpotHeroes,2026,10,LamarsJackedS0n,Cam Skattebo,RB,benched,12.18,27.2,15.02,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,9.17,12.5,3.33,,retrieved later,false
+SpotHeroes,2026,10,LamarsJackedS0n,Cam Skattebo,RB,benched,12.18,27.2,15.02,,retrieved later,false
 SpotHeroes,2026,10,LamarsJackedS0n,Mark Andrews,TE,benched,6.94,16.2,9.26,,retrieved later,false
-SpotHeroes,2026,10,LamarsJackedS0n,Puka Nacua,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,10,LamarsJackedS0n,Terry McLaurin,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,10,LamarsJackedS0n,Puka Nacua,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,10,Lisan al Gibbs ,Jacksonville Jaguars,DEF,started,8.61,3.0,-5.61,,retrieved later,false
 SpotHeroes,2026,10,Lisan al Gibbs ,Will Reichard,K,started,8.85,12.0,3.15,,retrieved later,false
 SpotHeroes,2026,10,Lisan al Gibbs ,Brock Purdy,QB,started,22.1,31.66,9.56,,retrieved later,false
@@ -1381,20 +1381,20 @@ SpotHeroes,2026,10,Lisan al Gibbs ,Christian Watson,WR,started,15.65,6.7,-8.95,,
 SpotHeroes,2026,10,Lisan al Gibbs ,Jalen Coker,WR,started,13.15,0.3,-12.85,,retrieved later,false
 SpotHeroes,2026,10,Lisan al Gibbs ,Drake Maye,QB,benched,22.84,3.02,-19.82,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,10,Lisan al Gibbs ,Rhamondre Stevenson,RB,benched,12.42,1.5,-10.92,,retrieved later,false
-SpotHeroes,2026,10,Lisan al Gibbs ,Tank Dell,WR,benched,7.66,5.1,-2.56,,retrieved later,false
 SpotHeroes,2026,10,Lisan al Gibbs ,A.J. Brown,WR,benched,14.33,4.7,-9.63,,retrieved later,false
+SpotHeroes,2026,10,Lisan al Gibbs ,Tank Dell,WR,benched,7.66,5.1,-2.56,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,New Orleans Saints,DEF,started,6.18,4.0,-2.18,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Cam Little,K,started,8.8,19.0,10.2,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Kirk Cousins,QB,started,14.61,16.38,1.77,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Jonathan Taylor,RB,started,16.54,11.3,-5.24,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Tyler Warren,TE,started,12.63,2.4,-10.23,,retrieved later,false
-SpotHeroes,2026,10,Nicolodeon!,Matthew Golden,WR,started,15.33,12.0,-3.33,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Nico Collins,WR,started,15.39,24.4,9.01,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Parker Washington,WR,started,14.69,28.2,13.51,,retrieved later,false
-SpotHeroes,2026,10,Nicolodeon!,Brenton Strange,TE,benched,9.89,8.9,-0.99,,retrieved later,false
+SpotHeroes,2026,10,Nicolodeon!,Matthew Golden,WR,started,15.33,12.0,-3.33,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Hunter Henry,TE,benched,10.05,4.2,-5.85,,retrieved later,false
-SpotHeroes,2026,10,Nicolodeon!,Mike Evans,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,10,Nicolodeon!,Brenton Strange,TE,benched,9.89,8.9,-0.99,,retrieved later,false
 SpotHeroes,2026,10,Nicolodeon!,Zay Flowers,WR,benched,16.0,10.4,-5.6,,retrieved later,false
+SpotHeroes,2026,10,Nicolodeon!,Mike Evans,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,10,Ward of the Rings,Green Bay Packers,DEF,started,7.93,4.0,-3.93,,retrieved later,false
 SpotHeroes,2026,10,Ward of the Rings,Spencer Shrader,K,started,10.7,8.0,-2.7,,retrieved later,false
 SpotHeroes,2026,10,Ward of the Rings,Bryce Young,QB,started,19.12,8.1,-11.02,,retrieved later,false
@@ -1402,33 +1402,33 @@ SpotHeroes,2026,10,Ward of the Rings,Rico Dowdle,RB,started,9.81,5.4,-4.41,,retr
 SpotHeroes,2026,10,Ward of the Rings,James Cook III,RB,started,17.43,21.7,4.27,,retrieved later,false
 SpotHeroes,2026,10,Ward of the Rings,Tucker Kraft,TE,started,10.73,2.9,-7.83,,retrieved later,false
 SpotHeroes,2026,10,Ward of the Rings,Garrett Wilson,WR,started,14.18,14.6,0.42,,retrieved later,false
-SpotHeroes,2026,10,Ward of the Rings,Amon-Ra St. Brown,WR,started,19.45,25.8,6.35,,retrieved later,false
 SpotHeroes,2026,10,Ward of the Rings,Malik Nabers,WR,started,16.36,6.4,-9.96,,retrieved later,false
-SpotHeroes,2026,10,Ward of the Rings,Michael Wilson,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,10,Ward of the Rings,Amon-Ra St. Brown,WR,started,19.45,25.8,6.35,,retrieved later,false
 SpotHeroes,2026,10,Ward of the Rings,DK Metcalf,WR,benched,12.38,15.4,3.02,,retrieved later,false
+SpotHeroes,2026,10,Ward of the Rings,Michael Wilson,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,10,Ward of the Rings,Ladd McConkey,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,10,caseyyydillaaa,Baltimore Ravens,DEF,started,8.48,3.0,-5.48,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Tyler Bass,K,started,8.48,7.0,-1.48,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Joe Burrow,QB,started,21.99,33.16,11.17,,retrieved later,false
-SpotHeroes,2026,10,caseyyydillaaa,Devin Singletary,RB,started,7.93,0.3,-7.63,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Blake Corum,RB,started,10.95,20.9,9.95,,retrieved later,false
+SpotHeroes,2026,10,caseyyydillaaa,Devin Singletary,RB,started,7.93,0.3,-7.63,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Jaylen Warren,RB,started,16.93,8.1,-8.83,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Sam LaPorta,TE,started,12.06,2.6,-9.46,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Chris Olave,WR,started,16.09,6.0,-10.09,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,KC Concepcion Jr.,WR,started,10.44,11.7,1.26,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Dalton Kincaid,TE,benched,9.65,7.8,-1.85,,retrieved later,false
+SpotHeroes,2026,10,caseyyydillaaa,George Pickens,WR,benched,13.53,43.5,29.97,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,11.02,25.9,14.88,,retrieved later,false
 SpotHeroes,2026,10,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
-SpotHeroes,2026,10,caseyyydillaaa,George Pickens,WR,benched,13.53,43.5,29.97,,retrieved later,false
 SpotHeroes,2026,11,Bijan Mustard,Minnesota Vikings,DEF,started,5.97,0.0,-5.97,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Brandon Aubrey,K,started,9.83,10.0,0.17,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Josh Allen,QB,started,24.25,14.16,-10.09,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Ollie Gordon II,RB,started,11.28,8.7,-2.58,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Ashton Jeanty,RB,started,12.54,27.9,15.36,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Isaiah Likely,TE,started,14.53,4.5,-10.03,,retrieved later,true
-SpotHeroes,2026,11,Bijan Mustard,Khalil Shakir,WR,started,10.5,15.3,4.8,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Tetairoa McMillan,WR,started,14.8,19.1,4.3,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,DJ Moore,WR,started,12.87,23.1,10.23,,retrieved later,true
+SpotHeroes,2026,11,Bijan Mustard,Khalil Shakir,WR,started,10.5,15.3,4.8,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,Houston Texans,DEF,benched,8.83,15.0,6.17,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,C.J. Stroud,QB,benched,20.07,21.46,1.39,,retrieved later,true
 SpotHeroes,2026,11,Bijan Mustard,T.J. Hockenson,TE,benched,8.9,11.5,2.6,,retrieved later,true
@@ -1440,8 +1440,8 @@ SpotHeroes,2026,11,Chase Your Achane,Breece Hall,RB,started,13.72,19.0,5.28,,ret
 SpotHeroes,2026,11,Chase Your Achane,Rachaad White,RB,started,8.54,0.0,-8.54,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,11,Chase Your Achane,Dallas Goedert,TE,started,9.86,4.8,-5.06,,retrieved later,false
 SpotHeroes,2026,11,Chase Your Achane,Ja'Marr Chase,WR,started,22.01,8.1,-13.91,,retrieved later,false
-SpotHeroes,2026,11,Chase Your Achane,Ryan Flournoy,WR,started,9.95,2.1,-7.85,,retrieved later,false
 SpotHeroes,2026,11,Chase Your Achane,Jameson Williams,WR,started,12.3,19.3,7.0,,retrieved later,false
+SpotHeroes,2026,11,Chase Your Achane,Ryan Flournoy,WR,started,9.95,2.1,-7.85,,retrieved later,false
 SpotHeroes,2026,11,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,11,Chase Your Achane,Mike Gesicki,TE,benched,9.13,12.7,3.57,,retrieved later,false
 SpotHeroes,2026,11,Glorious Purpose,Pittsburgh Steelers,DEF,started,8.22,7.0,-1.22,,retrieved later,false
@@ -1458,12 +1458,12 @@ SpotHeroes,2026,11,Glorious Purpose,DeVonta Smith,WR,benched,13.56,9.1,-4.46,,re
 SpotHeroes,2026,11,GoJags,Indianapolis Colts,DEF,started,4.23,3.0,-1.23,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Evan McPherson,K,started,9.05,10.0,0.95,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Trevor Lawrence,QB,started,19.79,12.74,-7.05,,retrieved later,false
-SpotHeroes,2026,11,GoJags,Chase Brown,RB,started,14.8,8.6,-6.2,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Omarion Hampton,RB,started,10.21,10.3,0.09,,retrieved later,false
+SpotHeroes,2026,11,GoJags,Chase Brown,RB,started,14.8,8.6,-6.2,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Chig Okonkwo,TE,started,10.35,10.6,0.25,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Rome Odunze,WR,started,11.18,8.5,-2.68,,retrieved later,false
-SpotHeroes,2026,11,GoJags,CeeDee Lamb,WR,started,21.02,30.2,9.18,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Rashee Rice,WR,started,15.57,11.3,-4.27,,retrieved later,false
+SpotHeroes,2026,11,GoJags,CeeDee Lamb,WR,started,21.02,30.2,9.18,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Jared Goff,QB,benched,16.75,20.36,3.61,,retrieved later,false
 SpotHeroes,2026,11,GoJags,Woody Marks,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,11,GoJags,Josh Downs,WR,benched,10.09,9.9,-0.19,,retrieved later,false
@@ -1471,16 +1471,16 @@ SpotHeroes,2026,11,GoJags,Jaylen Waddle,WR,benched,11.07,9.1,-1.97,,retrieved la
 SpotHeroes,2026,11,Kinex35,Cincinnati Bengals,DEF,started,6.55,3.0,-3.55,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Cairo Santos,K,started,8.07,7.0,-1.07,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,J.J. McCarthy,QB,started,14.2,14.22,0.02,,retrieved later,false
-SpotHeroes,2026,11,Kinex35,Javonte Williams,RB,started,21.36,24.1,2.74,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Chuba Hubbard,RB,started,16.4,26.0,9.6,,retrieved later,false
+SpotHeroes,2026,11,Kinex35,Javonte Williams,RB,started,21.36,24.1,2.74,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Tony Pollard,RB,started,17.49,11.0,-6.49,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Trey McBride,TE,started,12.84,14.8,1.96,,retrieved later,false
-SpotHeroes,2026,11,Kinex35,Xavier Hutchinson,WR,started,7.65,3.3,-4.35,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Luther Burden III,WR,started,15.03,3.3,-11.73,,retrieved later,false
+SpotHeroes,2026,11,Kinex35,Xavier Hutchinson,WR,started,7.65,3.3,-4.35,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Kenneth Walker III,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,11,Kinex35,David Montgomery,RB,benched,13.91,15.4,1.49,,retrieved later,false
-SpotHeroes,2026,11,Kinex35,Carnell Tate,WR,benched,12.93,13.8,0.87,,retrieved later,false
 SpotHeroes,2026,11,Kinex35,Michael Pittman Jr.,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,11,Kinex35,Carnell Tate,WR,benched,12.93,13.8,0.87,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,San Francisco 49ers,DEF,started,7.56,16.0,8.44,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Jake Bates,K,started,8.71,8.0,-0.71,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Jayden Daniels,QB,started,21.48,17.06,-4.42,,retrieved later,false
@@ -1488,8 +1488,8 @@ SpotHeroes,2026,11,LamarsJackedS0n,Emmett Johnson,RB,started,19.39,24.3,4.91,,re
 SpotHeroes,2026,11,LamarsJackedS0n,Derrick Henry,RB,started,15.37,18.1,2.73,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Cam Skattebo,RB,started,16.21,4.8,-11.41,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Travis Kelce,TE,started,12.98,25.4,12.42,,retrieved later,false
-SpotHeroes,2026,11,LamarsJackedS0n,Tee Higgins,WR,started,18.95,12.3,-6.65,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Stefon Diggs,WR,started,13.39,8.5,-4.89,,retrieved later,false
+SpotHeroes,2026,11,LamarsJackedS0n,Tee Higgins,WR,started,18.95,12.3,-6.65,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Lamar Jackson,QB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,11,LamarsJackedS0n,Aaron Jones Sr.,RB,benched,8.48,11.3,2.82,,retrieved later,false
 SpotHeroes,2026,11,LamarsJackedS0n,Mark Andrews,TE,benched,7.47,3.4,-4.07,,retrieved later,false
@@ -1500,8 +1500,8 @@ SpotHeroes,2026,11,Lisan al Gibbs ,Will Reichard,K,started,8.71,3.0,-5.71,,retri
 SpotHeroes,2026,11,Lisan al Gibbs ,Brock Purdy,QB,started,17.23,22.2,4.97,,retrieved later,false
 SpotHeroes,2026,11,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,23.19,27.8,4.61,,retrieved later,false
 SpotHeroes,2026,11,Lisan al Gibbs ,Travis Etienne Jr.,RB,started,9.87,7.6,-2.27,,retrieved later,false
-SpotHeroes,2026,11,Lisan al Gibbs ,George Kittle,TE,started,12.37,18.4,6.03,,retrieved later,false
 SpotHeroes,2026,11,Lisan al Gibbs ,Colston Loveland,TE,started,10.79,11.9,1.11,,retrieved later,false
+SpotHeroes,2026,11,Lisan al Gibbs ,George Kittle,TE,started,12.37,18.4,6.03,,retrieved later,false
 SpotHeroes,2026,11,Lisan al Gibbs ,Emeka Egbuka,WR,started,10.12,3.8,-6.32,,retrieved later,false
 SpotHeroes,2026,11,Lisan al Gibbs ,Tank Dell,WR,started,7.44,5.7,-1.74,,retrieved later,false
 SpotHeroes,2026,11,Lisan al Gibbs ,Jacksonville Jaguars,DEF,benched,8.0,4.0,-4.0,,retrieved later,false
@@ -1510,23 +1510,23 @@ SpotHeroes,2026,11,Lisan al Gibbs ,Jalen Coker,WR,benched,12.88,8.7,-4.18,,retri
 SpotHeroes,2026,11,Nicolodeon!,New Orleans Saints,DEF,started,3.54,8.0,4.46,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Cam Little,K,started,8.39,13.0,4.61,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Kirk Cousins,QB,started,15.98,7.4,-8.58,,retrieved later,false
-SpotHeroes,2026,11,Nicolodeon!,Jonathan Taylor,RB,started,14.29,6.7,-7.59,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,D'Andre Swift,RB,started,18.99,10.9,-8.09,,retrieved later,false
+SpotHeroes,2026,11,Nicolodeon!,Jonathan Taylor,RB,started,14.29,6.7,-7.59,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Tyler Warren,TE,started,10.71,3.2,-7.51,,retrieved later,false
-SpotHeroes,2026,11,Nicolodeon!,Zay Flowers,WR,started,15.31,16.4,1.09,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Nico Collins,WR,started,16.11,14.8,-1.31,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Parker Washington,WR,started,14.11,18.3,4.19,,retrieved later,false
+SpotHeroes,2026,11,Nicolodeon!,Zay Flowers,WR,started,15.31,16.4,1.09,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Jonah Coleman,RB,benched,17.3,34.9,17.6,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Brenton Strange,TE,benched,8.96,4.6,-4.36,,retrieved later,false
-SpotHeroes,2026,11,Nicolodeon!,Mike Evans,WR,benched,13.77,22.9,9.13,,retrieved later,false
 SpotHeroes,2026,11,Nicolodeon!,Chris Godwin Jr.,WR,benched,8.75,4.3,-4.45,,retrieved later,false
+SpotHeroes,2026,11,Nicolodeon!,Mike Evans,WR,benched,13.77,22.9,9.13,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Spencer Shrader,K,started,9.84,1.0,-8.84,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Bryce Young,QB,started,18.18,16.96,-1.22,,retrieved later,false
-SpotHeroes,2026,11,Ward of the Rings,James Cook III,RB,started,19.4,17.2,-2.2,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Rico Dowdle,RB,started,9.36,7.4,-1.96,,retrieved later,false
-SpotHeroes,2026,11,Ward of the Rings,Garrett Wilson,WR,started,15.62,6.9,-8.72,,retrieved later,false
+SpotHeroes,2026,11,Ward of the Rings,James Cook III,RB,started,19.4,17.2,-2.2,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Malik Nabers,WR,started,15.89,18.5,2.61,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Amon-Ra St. Brown,WR,started,19.26,14.7,-4.56,,retrieved later,false
+SpotHeroes,2026,11,Ward of the Rings,Garrett Wilson,WR,started,15.62,6.9,-8.72,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Tampa Bay Buccaneers,DEF,benched,6.1,0.0,-6.1,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Caleb Williams,QB,benched,19.57,15.34,-4.23,,retrieved later,false
 SpotHeroes,2026,11,Ward of the Rings,Kyle Monangai,RB,benched,8.32,1.8,-6.52,,retrieved later,false
@@ -1539,9 +1539,9 @@ SpotHeroes,2026,11,caseyyydillaaa,Joe Burrow,QB,started,26.03,19.9,-6.13,,retrie
 SpotHeroes,2026,11,caseyyydillaaa,Jaylen Warren,RB,started,15.66,4.9,-10.76,,retrieved later,false
 SpotHeroes,2026,11,caseyyydillaaa,Saquon Barkley,RB,started,12.54,13.5,0.96,,retrieved later,false
 SpotHeroes,2026,11,caseyyydillaaa,Sam LaPorta,TE,started,12.32,9.2,-3.12,,retrieved later,false
-SpotHeroes,2026,11,caseyyydillaaa,George Pickens,WR,started,14.72,23.8,9.08,,retrieved later,false
-SpotHeroes,2026,11,caseyyydillaaa,Chris Olave,WR,started,15.04,19.2,4.16,,retrieved later,false
 SpotHeroes,2026,11,caseyyydillaaa,Deebo Samuel Sr.,WR,started,8.96,7.7,-1.26,,retrieved later,false
+SpotHeroes,2026,11,caseyyydillaaa,Chris Olave,WR,started,15.04,19.2,4.16,,retrieved later,false
+SpotHeroes,2026,11,caseyyydillaaa,George Pickens,WR,started,14.72,23.8,9.08,,retrieved later,false
 SpotHeroes,2026,11,caseyyydillaaa,Bo Nix,QB,benched,17.74,12.5,-5.24,,retrieved later,false
 SpotHeroes,2026,11,caseyyydillaaa,Devin Singletary,RB,benched,4.43,2.0,-2.43,,retrieved later,false
 SpotHeroes,2026,11,caseyyydillaaa,Dalton Kincaid,TE,benched,,0.0,,did not play,projection unavailable,false
@@ -1549,11 +1549,11 @@ SpotHeroes,2026,12,Bijan Mustard,Minnesota Vikings,DEF,started,8.77,19.0,10.23,,
 SpotHeroes,2026,12,Bijan Mustard,Brandon Aubrey,K,started,9.21,9.0,-0.21,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,C.J. Stroud,QB,started,20.99,23.54,2.55,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,Ollie Gordon II,RB,started,12.7,18.3,5.6,,retrieved later,true
-SpotHeroes,2026,12,Bijan Mustard,Bijan Robinson,RB,started,19.43,26.3,6.87,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,Quinshon Judkins,RB,started,13.47,8.6,-4.87,,retrieved later,true
+SpotHeroes,2026,12,Bijan Mustard,Bijan Robinson,RB,started,19.43,26.3,6.87,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,Isaiah Likely,TE,started,14.38,4.0,-10.38,,retrieved later,true
-SpotHeroes,2026,12,Bijan Mustard,Tetairoa McMillan,WR,started,14.09,12.7,-1.39,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,DJ Moore,WR,started,10.07,3.5,-6.57,,retrieved later,true
+SpotHeroes,2026,12,Bijan Mustard,Tetairoa McMillan,WR,started,14.09,12.7,-1.39,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,Houston Texans,DEF,benched,8.35,2.0,-6.35,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,Josh Allen,QB,benched,19.81,5.54,-14.27,,retrieved later,true
 SpotHeroes,2026,12,Bijan Mustard,Ashton Jeanty,RB,benched,13.04,13.8,0.76,,retrieved later,true
@@ -1567,8 +1567,8 @@ SpotHeroes,2026,12,Chase Your Achane,Jordan Mason,RB,started,10.58,13.5,2.92,,re
 SpotHeroes,2026,12,Chase Your Achane,Breece Hall,RB,started,12.42,2.3,-10.12,,retrieved later,false
 SpotHeroes,2026,12,Chase Your Achane,Dallas Goedert,TE,started,10.77,1.9,-8.87,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,12,Chase Your Achane,Drake London,WR,started,14.57,16.8,2.23,,retrieved later,false
-SpotHeroes,2026,12,Chase Your Achane,Ja'Marr Chase,WR,started,20.2,2.5,-17.7,,retrieved later,false
 SpotHeroes,2026,12,Chase Your Achane,Jameson Williams,WR,started,13.71,14.0,0.29,,retrieved later,false
+SpotHeroes,2026,12,Chase Your Achane,Ja'Marr Chase,WR,started,20.2,2.5,-17.7,,retrieved later,false
 SpotHeroes,2026,12,Chase Your Achane,Seattle Seahawks,DEF,benched,6.99,4.0,-2.99,,retrieved later,false
 SpotHeroes,2026,12,Chase Your Achane,Jason Myers,K,benched,7.84,6.0,-1.84,,retrieved later,false
 SpotHeroes,2026,12,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,did not play,projection unavailable,false
@@ -1578,15 +1578,15 @@ SpotHeroes,2026,12,Chase Your Achane,Ryan Flournoy,WR,benched,7.95,0.0,-7.95,,re
 SpotHeroes,2026,12,Glorious Purpose,Los Angeles Rams,DEF,started,7.45,12.0,4.55,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,Ka'imi Fairbairn,K,started,9.37,17.0,7.63,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,Patrick Mahomes,QB,started,16.35,5.16,-11.19,,retrieved later,false
+SpotHeroes,2026,12,Glorious Purpose,Zach Charbonnet,RB,started,9.9,10.0,0.1,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,Christian McCaffrey,RB,started,17.49,19.1,1.61,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,Bucky Irving,RB,started,20.51,28.7,8.19,,retrieved later,false
-SpotHeroes,2026,12,Glorious Purpose,Zach Charbonnet,RB,started,9.9,10.0,0.1,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,Michael Mayer,TE,started,7.78,18.3,10.52,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,Justin Jefferson,WR,started,18.2,15.4,-2.8,,retrieved later,false
 SpotHeroes,2026,12,Glorious Purpose,DeVonta Smith,WR,started,14.09,43.0,28.91,,retrieved later,false
-SpotHeroes,2026,12,Glorious Purpose,Bhayshul Tuten,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,12,Glorious Purpose,Josh Jacobs,RB,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,8.8,15.7,6.9,,retrieved later,false
+SpotHeroes,2026,12,Glorious Purpose,Bhayshul Tuten,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,12,Glorious Purpose,Brock Bowers,TE,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,Glorious Purpose,Denzel Boston,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,Glorious Purpose,Jordyn Tyson,WR,benched,11.47,6.8,-4.67,,retrieved later,false
@@ -1596,36 +1596,36 @@ SpotHeroes,2026,12,GoJags,Trevor Lawrence,QB,started,20.13,16.42,-3.71,,retrieve
 SpotHeroes,2026,12,GoJags,Omarion Hampton,RB,started,11.84,19.9,8.06,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Chase Brown,RB,started,13.66,4.0,-9.66,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Harold Fannin Jr.,TE,started,10.59,10.9,0.31,,retrieved later,false
+SpotHeroes,2026,12,GoJags,Rashee Rice,WR,started,11.88,3.9,-7.98,,retrieved later,false
 SpotHeroes,2026,12,GoJags,CeeDee Lamb,WR,started,19.98,20.4,0.42,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Rome Odunze,WR,started,12.84,26.7,13.86,,retrieved later,false
-SpotHeroes,2026,12,GoJags,Rashee Rice,WR,started,11.88,3.9,-7.98,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Jared Goff,QB,benched,19.88,15.82,-4.06,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Woody Marks,RB,benched,8.49,8.8,0.31,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Kyren Williams,RB,benched,14.57,16.5,1.93,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Chig Okonkwo,TE,benched,9.98,6.8,-3.18,,retrieved later,false
-SpotHeroes,2026,12,GoJags,Josh Downs,WR,benched,6.48,2.3,-4.18,,retrieved later,false
 SpotHeroes,2026,12,GoJags,Jaylen Waddle,WR,benched,10.05,10.3,0.25,,retrieved later,false
+SpotHeroes,2026,12,GoJags,Josh Downs,WR,benched,6.48,2.3,-4.18,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Cincinnati Bengals,DEF,started,8.24,8.0,-0.24,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Cairo Santos,K,started,8.37,8.0,-0.37,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Jordan Love,QB,started,16.85,10.62,-6.23,,retrieved later,false
-SpotHeroes,2026,12,Kinex35,Javonte Williams,RB,started,19.17,33.3,14.13,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Tony Pollard,RB,started,13.8,14.2,0.4,,retrieved later,false
+SpotHeroes,2026,12,Kinex35,Javonte Williams,RB,started,19.17,33.3,14.13,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Chuba Hubbard,RB,started,15.38,44.0,28.62,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Trey McBride,TE,started,15.24,18.7,3.46,,retrieved later,false
-SpotHeroes,2026,12,Kinex35,Luther Burden III,WR,started,16.24,7.5,-8.74,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Jaxon Smith-Njigba,WR,started,23.93,26.8,2.87,,retrieved later,false
+SpotHeroes,2026,12,Kinex35,Luther Burden III,WR,started,16.24,7.5,-8.74,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,J.J. McCarthy,QB,benched,16.62,13.62,-3.0,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Kenneth Walker III,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,12,Kinex35,David Montgomery,RB,benched,10.78,6.9,-3.88,,retrieved later,false
-SpotHeroes,2026,12,Kinex35,Michael Pittman Jr.,WR,benched,5.28,1.7,-3.58,,retrieved later,false
-SpotHeroes,2026,12,Kinex35,Carnell Tate,WR,benched,11.62,22.1,10.48,,retrieved later,false
 SpotHeroes,2026,12,Kinex35,Xavier Hutchinson,WR,benched,8.22,2.1,-6.12,,retrieved later,false
+SpotHeroes,2026,12,Kinex35,Carnell Tate,WR,benched,11.62,22.1,10.48,,retrieved later,false
+SpotHeroes,2026,12,Kinex35,Michael Pittman Jr.,WR,benched,5.28,1.7,-3.58,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Cleveland Browns,DEF,started,8.12,7.0,-1.12,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Jake Bates,K,started,8.43,9.0,0.57,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Jayden Daniels,QB,started,20.96,8.1,-12.86,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Cam Skattebo,RB,started,15.84,7.3,-8.54,,retrieved later,false
-SpotHeroes,2026,12,LamarsJackedS0n,Derrick Henry,RB,started,13.71,9.6,-4.11,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Emmett Johnson,RB,started,18.39,19.6,1.21,,retrieved later,false
+SpotHeroes,2026,12,LamarsJackedS0n,Derrick Henry,RB,started,13.71,9.6,-4.11,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Travis Kelce,TE,started,9.52,11.1,1.58,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Stefon Diggs,WR,started,12.85,13.6,0.75,,retrieved later,false
 SpotHeroes,2026,12,LamarsJackedS0n,Chimere Dike,WR,started,8.36,8.9,0.54,,retrieved later,false
@@ -1644,27 +1644,27 @@ SpotHeroes,2026,12,Lisan al Gibbs ,George Kittle,TE,started,12.02,13.5,1.48,,ret
 SpotHeroes,2026,12,Lisan al Gibbs ,Colston Loveland,TE,started,12.33,-1.5,-13.83,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,12,Lisan al Gibbs ,Antonio Williams,WR,started,9.58,7.2,-2.38,,retrieved later,false
 SpotHeroes,2026,12,Lisan al Gibbs ,Christian Watson,WR,started,16.17,16.5,0.33,,retrieved later,false
-SpotHeroes,2026,12,Lisan al Gibbs ,Fernando Mendoza,QB,benched,11.85,11.96,0.11,,retrieved later,false
 SpotHeroes,2026,12,Lisan al Gibbs ,Brock Purdy,QB,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,12,Lisan al Gibbs ,Fernando Mendoza,QB,benched,11.85,11.96,0.11,,retrieved later,false
 SpotHeroes,2026,12,Lisan al Gibbs ,Rhamondre Stevenson,RB,benched,15.13,41.0,25.87,,retrieved later,false
 SpotHeroes,2026,12,Lisan al Gibbs ,Travis Etienne Jr.,RB,benched,12.83,11.9,-0.93,,retrieved later,false
-SpotHeroes,2026,12,Lisan al Gibbs ,Jalen Coker,WR,benched,10.99,28.2,17.21,,retrieved later,false
 SpotHeroes,2026,12,Lisan al Gibbs ,Emeka Egbuka,WR,benched,9.48,20.4,10.92,,retrieved later,false
+SpotHeroes,2026,12,Lisan al Gibbs ,Jalen Coker,WR,benched,10.99,28.2,17.21,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,New York Jets,DEF,started,8.1,13.0,4.9,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Cam Little,K,started,8.96,15.0,6.04,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Kirk Cousins,QB,started,17.09,10.24,-6.85,,retrieved later,false
-SpotHeroes,2026,12,Nicolodeon!,D'Andre Swift,RB,started,14.79,29.2,14.41,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Jonah Coleman,RB,started,17.36,15.2,-2.16,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Jonathan Taylor,RB,started,15.78,32.9,17.12,,retrieved later,false
+SpotHeroes,2026,12,Nicolodeon!,D'Andre Swift,RB,started,14.79,29.2,14.41,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Tyler Warren,TE,started,10.43,12.3,1.87,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Nico Collins,WR,started,17.43,16.2,-1.23,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Zay Flowers,WR,started,16.43,22.0,5.57,,retrieved later,false
-SpotHeroes,2026,12,Nicolodeon!,Brenton Strange,TE,benched,,10.8,,,projection unavailable,false
 SpotHeroes,2026,12,Nicolodeon!,Hunter Henry,TE,benched,10.16,8.8,-1.36,,retrieved later,false
+SpotHeroes,2026,12,Nicolodeon!,Brenton Strange,TE,benched,,10.8,,,projection unavailable,false
+SpotHeroes,2026,12,Nicolodeon!,Matthew Golden,WR,benched,15.28,4.9,-10.38,,retrieved later,false
+SpotHeroes,2026,12,Nicolodeon!,Chris Godwin Jr.,WR,benched,8.15,8.9,0.75,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Mike Evans,WR,benched,13.47,5.9,-7.57,,retrieved later,false
 SpotHeroes,2026,12,Nicolodeon!,Parker Washington,WR,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,12,Nicolodeon!,Chris Godwin Jr.,WR,benched,8.15,8.9,0.75,,retrieved later,false
-SpotHeroes,2026,12,Nicolodeon!,Matthew Golden,WR,benched,15.28,4.9,-10.38,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Tampa Bay Buccaneers,DEF,started,7.81,1.0,-6.81,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Spencer Shrader,K,started,9.02,14.0,4.98,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Caleb Williams,QB,started,20.57,24.3,3.73,,retrieved later,false
@@ -1672,14 +1672,14 @@ SpotHeroes,2026,12,Ward of the Rings,James Cook III,RB,started,17.11,19.5,2.39,,
 SpotHeroes,2026,12,Ward of the Rings,Rico Dowdle,RB,started,7.83,5.4,-2.43,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Tucker Kraft,TE,started,10.65,2.4,-8.25,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Amon-Ra St. Brown,WR,started,21.03,21.6,0.57,,retrieved later,false
-SpotHeroes,2026,12,Ward of the Rings,Garrett Wilson,WR,started,15.8,10.4,-5.4,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Malik Nabers,WR,started,16.1,10.7,-5.4,,retrieved later,false
+SpotHeroes,2026,12,Ward of the Rings,Garrett Wilson,WR,started,15.8,10.4,-5.4,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Green Bay Packers,DEF,benched,5.86,3.0,-2.86,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Bryce Young,QB,benched,14.83,20.16,5.33,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Kyle Monangai,RB,benched,6.99,15.9,8.91,,retrieved later,false
-SpotHeroes,2026,12,Ward of the Rings,Michael Wilson,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,Ward of the Rings,DK Metcalf,WR,benched,6.84,12.6,5.76,,retrieved later,false
 SpotHeroes,2026,12,Ward of the Rings,Ladd McConkey,WR,benched,11.78,5.8,-5.98,,retrieved later,false
+SpotHeroes,2026,12,Ward of the Rings,Michael Wilson,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,caseyyydillaaa,Baltimore Ravens,DEF,started,5.58,9.0,3.42,,retrieved later,false
 SpotHeroes,2026,12,caseyyydillaaa,Tyler Bass,K,started,7.71,11.0,3.29,,retrieved later,false
 SpotHeroes,2026,12,caseyyydillaaa,Joe Burrow,QB,started,22.1,19.14,-2.96,,retrieved later,false
@@ -1692,18 +1692,18 @@ SpotHeroes,2026,12,caseyyydillaaa,Chris Olave,WR,started,15.33,19.9,4.57,,retrie
 SpotHeroes,2026,12,caseyyydillaaa,Bo Nix,QB,benched,13.74,2.46,-11.28,,retrieved later,false
 SpotHeroes,2026,12,caseyyydillaaa,Dalton Kincaid,TE,benched,7.46,3.3,-4.16,,retrieved later,false
 SpotHeroes,2026,12,caseyyydillaaa,KC Concepcion Jr.,WR,benched,10.73,11.3,0.57,,retrieved later,false
-SpotHeroes,2026,12,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,8.19,16.9,8.71,,retrieved later,false
+SpotHeroes,2026,12,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
 SpotHeroes,2026,12,caseyyydillaaa,A.J. Brown,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,13,Bijan Mustard,Minnesota Vikings,DEF,started,8.88,4.0,-4.88,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,Brandon Aubrey,K,started,8.26,4.0,-4.26,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,Josh Allen,QB,started,21.09,22.68,1.59,,retrieved later,true
-SpotHeroes,2026,13,Bijan Mustard,Ollie Gordon II,RB,started,9.45,5.6,-3.85,low snaps (possibly left hurt),retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,Bijan Robinson,RB,started,20.9,14.2,-6.7,,retrieved later,true
+SpotHeroes,2026,13,Bijan Mustard,Ollie Gordon II,RB,started,9.45,5.6,-3.85,low snaps (possibly left hurt),retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,T.J. Hockenson,TE,started,10.49,10.8,0.31,,retrieved later,true
+SpotHeroes,2026,13,Bijan Mustard,Jakobi Meyers,WR,started,10.64,17.3,6.66,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,Khalil Shakir,WR,started,10.3,20.0,9.7,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,DJ Moore,WR,started,13.08,7.5,-5.58,,retrieved later,true
-SpotHeroes,2026,13,Bijan Mustard,Jakobi Meyers,WR,started,10.64,17.3,6.66,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,C.J. Stroud,QB,benched,16.7,12.82,-3.88,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,Quinshon Judkins,RB,benched,10.73,10.4,-0.33,,retrieved later,true
 SpotHeroes,2026,13,Bijan Mustard,Isaiah Likely,TE,benched,14.19,18.7,4.51,,retrieved later,true
@@ -1711,12 +1711,12 @@ SpotHeroes,2026,13,Bijan Mustard,Tetairoa McMillan,WR,benched,13.35,22.4,9.05,,r
 SpotHeroes,2026,13,Chase Your Achane,Denver Broncos,DEF,started,12.52,8.0,-4.52,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Drew Stevens,K,started,8.25,10.0,1.75,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Dak Prescott,QB,started,15.95,8.82,-7.13,,retrieved later,false
-SpotHeroes,2026,13,Chase Your Achane,RJ Harvey,RB,started,9.68,17.6,7.92,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Jordan Mason,RB,started,11.2,11.5,0.3,,retrieved later,false
+SpotHeroes,2026,13,Chase Your Achane,RJ Harvey,RB,started,9.68,17.6,7.92,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Dallas Goedert,TE,started,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,13,Chase Your Achane,Jameson Williams,WR,started,13.68,3.4,-10.28,,retrieved later,false
-SpotHeroes,2026,13,Chase Your Achane,Ja'Marr Chase,WR,started,17.88,29.2,11.32,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Drake London,WR,started,17.91,22.8,4.89,,retrieved later,false
+SpotHeroes,2026,13,Chase Your Achane,Ja'Marr Chase,WR,started,17.88,29.2,11.32,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Jason Myers,K,benched,8.05,12.0,3.95,,retrieved later,false
 SpotHeroes,2026,13,Chase Your Achane,Jadarian Price,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,13,Chase Your Achane,Jeremiyah Love,RB,benched,,0.0,,ruled out,projection unavailable,false
@@ -1725,52 +1725,52 @@ SpotHeroes,2026,13,Chase Your Achane,Ryan Flournoy,WR,benched,8.2,7.3,-0.9,,retr
 SpotHeroes,2026,13,Glorious Purpose,Los Angeles Rams,DEF,started,6.07,5.0,-1.07,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Ka'imi Fairbairn,K,started,8.45,3.0,-5.45,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Patrick Mahomes,QB,started,17.21,15.2,-2.01,,retrieved later,false
+SpotHeroes,2026,13,Glorious Purpose,Christian McCaffrey,RB,started,20.76,24.8,4.04,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Zach Charbonnet,RB,started,16.05,25.5,9.45,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Bucky Irving,RB,started,20.9,20.8,-0.1,,retrieved later,false
-SpotHeroes,2026,13,Glorious Purpose,Christian McCaffrey,RB,started,20.76,24.8,4.04,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Kyle Pitts Sr.,TE,started,9.93,7.4,-2.53,,retrieved later,false
-SpotHeroes,2026,13,Glorious Purpose,DeVonta Smith,WR,started,15.38,16.0,0.62,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Justin Jefferson,WR,started,17.01,40.9,23.89,,retrieved later,false
-SpotHeroes,2026,13,Glorious Purpose,Bhayshul Tuten,RB,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,13,Glorious Purpose,Josh Jacobs,RB,benched,13.28,10.7,-2.58,,retrieved later,false
+SpotHeroes,2026,13,Glorious Purpose,DeVonta Smith,WR,started,15.38,16.0,0.62,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Jacory Croskey-Merritt,RB,benched,10.74,11.9,1.16,,retrieved later,false
+SpotHeroes,2026,13,Glorious Purpose,Josh Jacobs,RB,benched,13.28,10.7,-2.58,,retrieved later,false
+SpotHeroes,2026,13,Glorious Purpose,Bhayshul Tuten,RB,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,13,Glorious Purpose,Jordyn Tyson,WR,benched,9.62,5.8,-3.82,,retrieved later,false
 SpotHeroes,2026,13,Glorious Purpose,Denzel Boston,WR,benched,8.6,2.9,-5.7,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Washington Commanders,DEF,started,7.29,1.0,-6.29,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Evan McPherson,K,started,8.03,4.0,-4.03,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Trevor Lawrence,QB,started,16.2,11.56,-4.64,,retrieved later,false
-SpotHeroes,2026,13,GoJags,Omarion Hampton,RB,started,12.75,4.9,-7.85,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Chase Brown,RB,started,11.85,10.3,-1.55,,retrieved later,false
+SpotHeroes,2026,13,GoJags,Omarion Hampton,RB,started,12.75,4.9,-7.85,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Harold Fannin Jr.,TE,started,9.99,11.1,1.11,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Rashee Rice,WR,started,13.56,9.2,-4.36,,retrieved later,false
-SpotHeroes,2026,13,GoJags,CeeDee Lamb,WR,started,17.4,20.9,3.5,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Rome Odunze,WR,started,12.12,29.9,17.78,,retrieved later,false
+SpotHeroes,2026,13,GoJags,CeeDee Lamb,WR,started,17.4,20.9,3.5,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Jared Goff,QB,benched,19.31,15.32,-3.99,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Kyren Williams,RB,benched,12.23,2.5,-9.73,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Woody Marks,RB,benched,6.94,7.9,0.96,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Chig Okonkwo,TE,benched,9.97,3.2,-6.77,,retrieved later,false
-SpotHeroes,2026,13,GoJags,Josh Downs,WR,benched,7.97,16.6,8.63,,retrieved later,false
 SpotHeroes,2026,13,GoJags,Jaylen Waddle,WR,benched,11.69,10.6,-1.09,,retrieved later,false
+SpotHeroes,2026,13,GoJags,Josh Downs,WR,benched,7.97,16.6,8.63,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Cincinnati Bengals,DEF,started,8.18,4.0,-4.18,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Cairo Santos,K,started,7.32,9.0,1.68,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Jordan Love,QB,started,20.26,24.76,4.5,,retrieved later,false
-SpotHeroes,2026,13,Kinex35,Javonte Williams,RB,started,14.02,7.6,-6.42,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Chuba Hubbard,RB,started,15.3,13.2,-2.1,,retrieved later,false
+SpotHeroes,2026,13,Kinex35,Javonte Williams,RB,started,14.02,7.6,-6.42,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Kenneth Walker III,RB,started,16.93,19.0,2.07,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Trey McBride,TE,started,15.54,12.4,-3.14,,retrieved later,false
-SpotHeroes,2026,13,Kinex35,Jaxon Smith-Njigba,WR,started,26.34,5.2,-21.14,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Luther Burden III,WR,started,14.72,8.5,-6.22,,retrieved later,false
+SpotHeroes,2026,13,Kinex35,Jaxon Smith-Njigba,WR,started,26.34,5.2,-21.14,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,J.J. McCarthy,QB,benched,15.01,16.02,1.01,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,David Montgomery,RB,benched,9.08,7.9,-1.18,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Tony Pollard,RB,benched,14.37,11.7,-2.67,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Xavier Hutchinson,WR,benched,4.9,12.3,7.4,,retrieved later,false
-SpotHeroes,2026,13,Kinex35,Carnell Tate,WR,benched,13.12,30.7,17.58,,retrieved later,false
 SpotHeroes,2026,13,Kinex35,Michael Pittman Jr.,WR,benched,6.12,4.9,-1.22,,retrieved later,false
+SpotHeroes,2026,13,Kinex35,Carnell Tate,WR,benched,13.12,30.7,17.58,,retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Cleveland Browns,DEF,started,5.39,14.0,8.61,,retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Jake Bates,K,started,8.5,7.0,-1.5,,retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Jayden Daniels,QB,started,19.06,0.4,-18.66,low snaps (possibly left hurt),retrieved later,false
-SpotHeroes,2026,13,LamarsJackedS0n,Tyler Allgeier,RB,started,13.36,20.8,7.44,,retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Aaron Jones Sr.,RB,started,11.77,16.8,5.03,,retrieved later,false
+SpotHeroes,2026,13,LamarsJackedS0n,Tyler Allgeier,RB,started,13.36,20.8,7.44,,retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Emmett Johnson,RB,started,7.43,6.0,-1.43,low snaps (possibly left hurt),retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Travis Kelce,TE,started,11.72,6.4,-5.32,,retrieved later,false
 SpotHeroes,2026,13,LamarsJackedS0n,Stefon Diggs,WR,started,12.69,6.0,-6.69,,retrieved later,false
@@ -1781,9 +1781,9 @@ SpotHeroes,2026,13,LamarsJackedS0n,Tee Higgins,WR,benched,,0.0,,did not play,pro
 SpotHeroes,2026,13,Lisan al Gibbs ,San Francisco 49ers,DEF,started,8.06,5.0,-3.06,,retrieved later,false
 SpotHeroes,2026,13,Lisan al Gibbs ,Will Reichard,K,started,9.55,13.0,3.45,,retrieved later,false
 SpotHeroes,2026,13,Lisan al Gibbs ,Brock Purdy,QB,started,19.97,28.32,8.35,,retrieved later,false
-SpotHeroes,2026,13,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,27.87,23.5,-4.37,,retrieved later,false
-SpotHeroes,2026,13,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,14.0,15.6,1.6,,retrieved later,false
 SpotHeroes,2026,13,Lisan al Gibbs ,Chris Rodriguez Jr.,RB,started,12.51,3.2,-9.31,,retrieved later,false
+SpotHeroes,2026,13,Lisan al Gibbs ,Rhamondre Stevenson,RB,started,14.0,15.6,1.6,,retrieved later,false
+SpotHeroes,2026,13,Lisan al Gibbs ,Jahmyr Gibbs,RB,started,27.87,23.5,-4.37,,retrieved later,false
 SpotHeroes,2026,13,Lisan al Gibbs ,George Kittle,TE,started,14.12,14.8,0.68,,retrieved later,false
 SpotHeroes,2026,13,Lisan al Gibbs ,Emeka Egbuka,WR,started,9.96,9.7,-0.26,,retrieved later,false
 SpotHeroes,2026,13,Lisan al Gibbs ,Christian Watson,WR,started,17.31,20.3,2.99,,retrieved later,false
@@ -1795,23 +1795,23 @@ SpotHeroes,2026,13,Lisan al Gibbs ,Jalen Coker,WR,benched,11.54,2.0,-9.54,,retri
 SpotHeroes,2026,13,Nicolodeon!,Buffalo Bills,DEF,started,8.77,6.0,-2.77,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Cam Little,K,started,8.0,2.0,-6.0,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Kirk Cousins,QB,started,16.69,22.68,5.99,,retrieved later,false
+SpotHeroes,2026,13,Nicolodeon!,Jonah Coleman,RB,started,17.48,16.3,-1.18,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Dylan Sampson,RB,started,7.68,10.1,2.42,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,D'Andre Swift,RB,started,14.78,3.5,-11.28,,retrieved later,false
-SpotHeroes,2026,13,Nicolodeon!,Jonah Coleman,RB,started,17.48,16.3,-1.18,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Hunter Henry,TE,started,7.99,11.3,3.31,,retrieved later,false
-SpotHeroes,2026,13,Nicolodeon!,Mike Evans,WR,started,17.04,9.4,-7.64,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Nico Collins,WR,started,14.52,4.5,-10.02,,retrieved later,false
+SpotHeroes,2026,13,Nicolodeon!,Mike Evans,WR,started,17.04,9.4,-7.64,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Brenton Strange,TE,benched,,0.0,,ruled out,projection unavailable,false
-SpotHeroes,2026,13,Nicolodeon!,Matthew Golden,WR,benched,17.14,25.6,8.46,,retrieved later,false
 SpotHeroes,2026,13,Nicolodeon!,Parker Washington,WR,benched,,0.0,,ruled out,projection unavailable,false
+SpotHeroes,2026,13,Nicolodeon!,Matthew Golden,WR,benched,17.14,25.6,8.46,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Tampa Bay Buccaneers,DEF,started,8.77,10.0,1.23,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Caleb Williams,QB,started,16.86,21.16,4.3,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Rico Dowdle,RB,started,8.8,0.3,-8.5,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,James Cook III,RB,started,18.39,14.3,-4.09,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Tucker Kraft,TE,started,11.7,3.7,-8.0,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Ladd McConkey,WR,started,11.92,17.2,5.28,,retrieved later,false
-SpotHeroes,2026,13,Ward of the Rings,Amon-Ra St. Brown,WR,started,21.27,12.1,-9.17,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Malik Nabers,WR,started,15.24,4.7,-10.54,,retrieved later,false
+SpotHeroes,2026,13,Ward of the Rings,Amon-Ra St. Brown,WR,started,21.27,12.1,-9.17,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Green Bay Packers,DEF,benched,8.4,12.0,3.6,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Bryce Young,QB,benched,14.24,20.2,5.96,,retrieved later,false
 SpotHeroes,2026,13,Ward of the Rings,Kyle Monangai,RB,benched,6.73,6.8,0.07,,retrieved later,false
@@ -1820,15 +1820,15 @@ SpotHeroes,2026,13,Ward of the Rings,Michael Wilson,WR,benched,,0.0,,did not pla
 SpotHeroes,2026,13,caseyyydillaaa,Philadelphia Eagles,DEF,started,8.26,15.0,6.74,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Tyler Bass,K,started,8.45,7.0,-1.45,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Joe Burrow,QB,started,19.15,11.24,-7.91,,retrieved later,false
-SpotHeroes,2026,13,caseyyydillaaa,Blake Corum,RB,started,14.11,13.0,-1.11,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Jaylen Warren,RB,started,12.8,11.7,-1.1,,retrieved later,false
+SpotHeroes,2026,13,caseyyydillaaa,Blake Corum,RB,started,14.11,13.0,-1.11,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Saquon Barkley,RB,started,10.67,23.8,13.13,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Sam LaPorta,TE,started,12.88,5.3,-7.58,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Chris Olave,WR,started,14.63,1.9,-12.73,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,George Pickens,WR,started,13.38,5.3,-8.08,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Bo Nix,QB,benched,17.11,22.42,5.31,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Dalton Kincaid,TE,benched,9.69,14.1,4.41,,retrieved later,false
-SpotHeroes,2026,13,caseyyydillaaa,KC Concepcion Jr.,WR,benched,9.59,17.4,7.81,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,Deebo Samuel Sr.,WR,benched,,0.0,,ruled out,projection unavailable,false
 SpotHeroes,2026,13,caseyyydillaaa,Davante Adams,WR,benched,,0.0,,did not play,projection unavailable,false
+SpotHeroes,2026,13,caseyyydillaaa,KC Concepcion Jr.,WR,benched,9.59,17.4,7.81,,retrieved later,false
 SpotHeroes,2026,13,caseyyydillaaa,A.J. Brown,WR,benched,,0.0,,did not play,projection unavailable,false
