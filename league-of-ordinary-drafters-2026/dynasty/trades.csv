@@ -3,8 +3,8 @@ date,week,team_name,with,received,value_on_trade_day,net_value_on_trade_day,valu
 2026-07-17,1,Monstars,Team Awesome 🌪️ - L,Mark Andrews,327.0,-964.0,140.0,-838.0,103.8,25.3,43.9,43.9
 2026-07-18,1,Team Awesome 🌪️ - L,JJ McCarthy Truther,Chris Godwin Jr.; 2026 Pick 1.01 (orig. JJ McCarthy Truther) → Jeremiyah Love,6586.0,2720.0,6180.0,2463.0,129.9,51.4,47.1,47.1
 2026-07-18,1,JJ McCarthy Truther,Team Awesome 🌪️ - L,2027 1st (orig. Team Awesome 🌪️ - L); 2027 2nd (orig. Team Awesome 🌪️ - L); 2026 Pick 1.07 (orig. Kalamazaddies) → Kenyon Sadiq,3866.0,-2720.0,3717.0,-2463.0,78.5,-51.4,0.0,-47.1
-2026-07-19,1,JJ McCarthy Truther,Monstars,2026 Pick 2.12 (orig. Monstars) → Malachi Fields; 2026 Pick 3.12 (orig. Monstars) → Kevin Coleman Jr.,157.0,-279.0,282.0,-517.0,132.3,-24.7,0.0,-75.7
-2026-07-19,1,Monstars,JJ McCarthy Truther,Blake Corum,436.0,279.0,799.0,517.0,157.0,24.7,75.7,75.7
+2026-07-18,1,JJ McCarthy Truther,Monstars,2026 Pick 2.12 (orig. Monstars) → Malachi Fields; 2026 Pick 3.12 (orig. Monstars) → Kevin Coleman Jr.,157.0,-279.0,282.0,-517.0,132.3,-24.7,0.0,-75.7
+2026-07-18,1,Monstars,JJ McCarthy Truther,Blake Corum,436.0,279.0,799.0,517.0,157.0,24.7,75.7,75.7
 2026-07-21,1,Team Awesome 🌪️ - L,JJ McCarthy Truther,Chig Okonkwo,337.0,-304.0,290.0,16.0,90.4,70.4,34.0,27.6
 2026-07-21,1,JJ McCarthy Truther,Team Awesome 🌪️ - L,Jayden Reed; 2026 Pick 5.10 (orig. bbaudler) → Isaiah Bond,641.0,304.0,274.0,-16.0,20.0,-70.4,6.4,-27.6
 2026-07-22,1,GoFish!,Tush Push,2027 5th (orig. Tush Push),6.0,6.0,9.0,9.0,0.0,-112.0,0.0,-112.0
@@ -19,7 +19,7 @@ date,week,team_name,with,received,value_on_trade_day,net_value_on_trade_day,valu
 2026-10-22,7,JJ McCarthy Truther,HaNacua Matata,Darius Cooper; 2028 3rd (orig. HaNacua Matata),48.0,-336.0,61.0,-342.0,34.4,-74.0,18.2,-88.7
 2026-10-30,8,Team Awesome 🌪️ - L,JJ McCarthy Truther,TreVeyon Henderson,1875.0,1274.0,775.0,221.0,0.0,0.0,0.0,0.0
 2026-10-30,8,JJ McCarthy Truther,Team Awesome 🌪️ - L,Jayden Higgins; 2028 3rd (orig. Team Awesome 🌪️ - L),601.0,-1274.0,554.0,-221.0,0.0,0.0,0.0,0.0
-2026-11-07,9,Team Awesome 🌪️ - L,Monstars,Ollie Gordon II; 2027 2nd (orig. Monstars),447.0,-2439.0,563.0,-1961.0,55.5,23.9,55.5,47.66
-2026-11-07,9,Monstars,Team Awesome 🌪️ - L,Carson Wentz; Jaylen Waddle,2886.0,2439.0,2524.0,1961.0,31.6,-23.9,7.84,-47.66
-2026-11-11,9,Tush Push,JJ McCarthy Truther,Chris Rodriguez Jr.,120.0,97.0,128.0,100.0,30.6,30.6,25.0,25.0
-2026-11-11,9,JJ McCarthy Truther,Tush Push,2027 4th (orig. Tush Push); 2028 5th (orig. Tush Push),23.0,-97.0,28.0,-100.0,0.0,-30.6,0.0,-25.0
+2026-11-06,9,Team Awesome 🌪️ - L,Monstars,Ollie Gordon II; 2027 2nd (orig. Monstars),447.0,-2439.0,563.0,-1961.0,55.5,23.9,55.5,47.66
+2026-11-06,9,Monstars,Team Awesome 🌪️ - L,Carson Wentz; Jaylen Waddle,2886.0,2439.0,2524.0,1961.0,31.6,-23.9,7.84,-47.66
+2026-11-10,9,Tush Push,JJ McCarthy Truther,Chris Rodriguez Jr.,120.0,97.0,128.0,100.0,30.6,30.6,25.0,25.0
+2026-11-10,9,JJ McCarthy Truther,Tush Push,2027 4th (orig. Tush Push); 2028 5th (orig. Tush Push),23.0,-97.0,28.0,-100.0,0.0,-30.6,0.0,-25.0
