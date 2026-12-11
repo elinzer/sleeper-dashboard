@@ -1,10 +1,10 @@
 week,bench_player,starter,bench_projected,starter_projected,bench_points,starter_points,missed,Bench player had the higher projection,"Bench player at home, starter away",Bench player's team favored by more,Bench player's game had the higher over/under,Bench player had the easier matchup (opponent allows more to the position),"Starter's game outdoors, bench player's indoors",Starter's game cold (under 40°F) or windy (15+ mph),Bench player had more rest days,Starter listed questionable or doubtful,Bench player had the higher snap share the week before,Starter did not play or was ruled out,Starter's snaps dropped sharply (possibly left hurt),Bench player had the higher snap share that week
 1,Justin Herbert,Josh Allen,16.99,19.03,14.26,34.66,false,false,true,true,true,,false,,false,false,,false,false,false
 1,Quentin Johnston,Quinshon Judkins,10.99,10.69,3.7,7.0,false,true,true,true,true,,true,false,false,false,,false,false,true
-1,Dallas Goedert,Isaiah Likely,9.93,10.47,23.7,26.8,false,false,false,true,false,,false,false,false,false,,false,false,true
+1,Jordan Addison,Quinshon Judkins,11.64,10.69,0.0,7.0,false,true,true,true,true,,true,false,false,false,,false,false,true
 1,MarShawn Lloyd,Quinshon Judkins,9.4,10.69,3.7,7.0,false,false,false,true,true,,true,false,false,false,,false,false,false
 1,RJ Harvey,Quinshon Judkins,9.53,10.69,8.1,7.0,true,false,false,true,true,,false,false,false,false,,false,false,false
-1,Jordan Addison,Quinshon Judkins,11.64,10.69,0.0,7.0,false,true,true,true,true,,true,false,false,false,,false,false,true
+1,Dallas Goedert,Isaiah Likely,9.93,10.47,23.7,26.8,false,false,false,true,false,,false,false,false,false,,false,false,true
 2,Justin Herbert,Josh Allen,16.43,21.56,6.88,39.82,false,false,false,true,false,false,true,false,true,false,false,false,false,false
 2,MarShawn Lloyd,Isaiah Likely,11.64,11.76,7.6,8.3,false,false,false,true,false,false,false,,false,false,false,false,false,false
 2,Quentin Johnston,Isaiah Likely,9.76,11.76,2.4,8.3,false,false,true,true,false,true,false,,false,false,true,false,false,true
@@ -26,35 +26,35 @@ week,bench_player,starter,bench_projected,starter_projected,bench_points,starter
 5,Ashton Jeanty,Quinshon Judkins,12.64,11.36,10.7,8.0,true,true,false,false,true,false,false,,false,false,true,false,false,false
 6,Tre Tucker,Rashod Bateman,9.04,6.19,26.7,0.0,true,true,true,false,true,true,true,,false,false,false,false,true,true
 6,Sam Darnold,Josh Allen,13.74,24.8,13.02,18.3,false,false,false,false,false,false,false,,false,false,false,false,false,false
-7,Sam Darnold,C.J. Stroud,14.8,17.77,14.98,16.52,false,false,false,false,true,false,false,,true,false,false,false,false,false
 7,Rashod Bateman,Tre Tucker,5.41,9.03,5.3,21.3,false,false,false,true,false,true,false,,false,false,false,false,false,false
 7,Quinshon Judkins,Ollie Gordon II,11.03,13.14,23.4,17.3,true,false,false,true,false,false,false,,false,false,,false,false,false
+7,Sam Darnold,C.J. Stroud,14.8,17.77,14.98,16.52,false,false,false,false,true,false,false,,true,false,false,false,false,false
 8,DJ Moore,Tre Tucker,13.95,11.1,15.6,0.0,true,true,true,true,true,true,false,,true,false,,false,false,true
 8,Quinshon Judkins,Ollie Gordon II,10.6,12.84,6.9,6.9,false,false,false,true,false,false,false,,false,false,false,false,false,false
 8,Sam Darnold,Josh Allen,15.85,23.95,18.52,27.56,false,false,false,false,false,true,false,,false,false,,false,false,true
 8,Khalil Shakir,Tre Tucker,9.19,11.1,11.4,0.0,true,false,true,true,true,true,false,,true,false,,false,false,true
 9,C.J. Stroud,Josh Allen,16.39,22.04,36.36,13.86,true,false,false,true,false,true,false,,true,false,,false,false,false
 9,Minnesota Vikings,Houston Texans,6.34,8.56,6.0,13.0,false,false,true,false,true,false,false,,false,false,,false,false,
-9,Tre Tucker,Quinshon Judkins,10.95,11.97,9.5,5.5,true,false,false,false,true,false,false,,false,false,true,false,false,true
-9,Khalil Shakir,Quinshon Judkins,9.01,11.97,9.8,5.5,true,false,false,true,true,false,false,,true,false,true,false,false,true
 9,T.J. Hockenson,Isaiah Likely,11.08,11.08,7.3,16.3,false,false,true,false,true,true,true,,false,false,,false,false,true
 9,Ollie Gordon II,Quinshon Judkins,14.73,11.97,7.4,5.5,true,true,true,false,true,false,false,,false,false,true,false,false,true
+9,Tre Tucker,Quinshon Judkins,10.95,11.97,9.5,5.5,true,false,false,false,true,false,false,,false,false,true,false,false,true
+9,Khalil Shakir,Quinshon Judkins,9.01,11.97,9.8,5.5,true,false,false,true,true,false,false,,true,false,true,false,false,true
 10,Minnesota Vikings,Houston Texans,6.71,8.19,21.0,7.0,true,false,false,false,true,false,false,,false,false,,false,false,
+10,Ashton Jeanty,DJ Moore,11.86,12.0,10.4,19.4,false,false,true,false,false,true,true,,true,false,true,false,false,true
 10,Quinshon Judkins,DJ Moore,9.78,12.0,16.1,19.4,false,false,true,false,false,true,false,,true,false,false,false,false,false
 10,C.J. Stroud,Josh Allen,17.4,23.52,21.44,23.34,false,false,false,false,false,false,false,,true,false,false,false,false,true
-10,Ashton Jeanty,DJ Moore,11.86,12.0,10.4,19.4,false,false,true,false,false,true,true,,true,false,true,false,false,true
 10,Tre Tucker,Khalil Shakir,7.64,9.98,1.9,7.5,false,false,true,false,false,false,true,,true,false,true,false,false,true
-11,Tre Tucker,Khalil Shakir,9.58,10.5,7.0,15.3,false,false,false,false,false,true,false,,false,false,true,false,false,false
-11,Houston Texans,Minnesota Vikings,8.83,5.97,15.0,0.0,true,true,true,true,false,true,false,,false,false,,false,false,
-11,C.J. Stroud,Josh Allen,20.07,24.25,21.46,14.16,true,false,false,false,false,true,false,,false,false,true,false,false,true
 11,T.J. Hockenson,DJ Moore,8.9,12.87,11.5,23.1,false,false,false,false,false,true,false,,false,false,,false,false,false
+11,Houston Texans,Minnesota Vikings,8.83,5.97,15.0,0.0,true,true,true,true,false,true,false,,false,false,,false,false,
+11,Tre Tucker,Khalil Shakir,9.58,10.5,7.0,15.3,false,false,false,false,false,true,false,,false,false,true,false,false,false
+11,C.J. Stroud,Josh Allen,20.07,24.25,21.46,14.16,true,false,false,false,false,true,false,,false,false,true,false,false,true
+12,Ashton Jeanty,Ollie Gordon II,13.04,12.7,13.8,18.3,false,true,false,false,false,false,false,,false,false,true,false,false,false
 12,Khalil Shakir,DJ Moore,7.37,10.07,6.3,3.5,true,false,false,false,false,false,false,,false,false,true,false,false,false
 12,T.J. Hockenson,Quinshon Judkins,10.74,13.47,18.3,8.6,true,false,false,false,true,false,true,,false,false,,false,false,true
-12,Ashton Jeanty,Ollie Gordon II,13.04,12.7,13.8,18.3,false,true,false,false,false,false,false,,false,false,true,false,false,false
 12,Tre Tucker,DJ Moore,8.45,10.07,3.4,3.5,false,false,false,false,false,true,false,,true,false,true,false,false,false
 12,Josh Allen,C.J. Stroud,19.81,20.99,5.54,23.54,false,false,false,false,false,false,false,,false,false,false,false,false,false
 12,Houston Texans,Minnesota Vikings,8.35,8.77,2.0,19.0,false,false,false,false,true,false,false,,true,false,,false,false,
-13,Tetairoa McMillan,Khalil Shakir,13.35,10.3,22.4,20.0,true,true,false,false,false,false,true,,false,false,true,false,false,true
+13,Isaiah Likely,Khalil Shakir,14.19,10.3,18.7,20.0,false,true,true,false,true,false,false,,false,false,true,false,false,true
 13,C.J. Stroud,Josh Allen,16.7,21.09,12.82,22.68,false,false,false,false,false,false,false,,false,false,false,false,false,false
 13,Quinshon Judkins,Ollie Gordon II,10.73,9.45,10.4,5.6,true,true,true,true,true,false,false,,false,false,false,false,true,true
-13,Isaiah Likely,Khalil Shakir,14.19,10.3,18.7,20.0,false,true,true,false,true,false,false,,false,false,true,false,false,true
+13,Tetairoa McMillan,Khalil Shakir,13.35,10.3,22.4,20.0,true,true,false,false,false,false,true,,false,false,true,false,false,true
