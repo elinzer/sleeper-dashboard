@@ -4,6 +4,7 @@ week,group,player,is_pick
 14,RB,Audric Estime,true
 14,RB,J.K. Dobbins,false
 14,RB,Kimani Vidal,false
+14,RB,Sione Vaki,false
 14,WR,Xavier Worthy,true
 14,WR,Keon Coleman,false
 14,WR,Elic Ayomanor,false
@@ -14,4 +15,3 @@ week,group,player,is_pick
 14,FLEX,Kayshon Boutte,false
 14,FLEX,Keon Coleman,true
 14,FLEX,Elic Ayomanor,false
-14,FLEX,Gunnar Helm,false
