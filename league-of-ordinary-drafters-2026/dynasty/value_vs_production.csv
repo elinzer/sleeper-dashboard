@@ -1,302 +1,302 @@
 player,position,team_name,age,value,value_rank,ppg,games,points_rank,rank_gap,gap_note
-Jahmyr Gibbs,RB,GoFish!,24.0,10765,1,29.41,12,1,0,
-Jaxon Smith-Njigba,WR,Uptown Sillynannies,24.0,10032,1,24.6,12,2,-1,
-Josh Allen,QB,Kalamazaddies,30.0,9782,1,24.37,12,4,-3,
-Bijan Robinson,RB,HaNacua Matata,24.0,9299,2,19.93,12,5,-3,
-Ja'Marr Chase,WR,HaNacua Matata,26.0,9261,2,19.47,12,5,-3,
-Caleb Williams,QB,HaNacua Matata,25.0,7782,2,22.35,9,7,-5,
-Brock Bowers,TE,Kalamazaddies,24.0,7714,1,21.85,8,1,0,
-Joe Burrow,QB,Kalamazaddies,30.0,7713,3,28.46,12,1,2,
-CeeDee Lamb,WR,Team Awesome 🌪️ - L,27.0,7307,3,22.58,13,3,0,
+Jahmyr Gibbs,RB,GoFish!,24.0,10863,1,29.41,12,1,0,
+Jaxon Smith-Njigba,WR,Uptown Sillynannies,24.0,9961,1,24.6,12,2,-1,
+Josh Allen,QB,Kalamazaddies,30.0,9800,1,24.37,12,4,-3,
+Ja'Marr Chase,WR,HaNacua Matata,26.0,9252,2,19.47,12,5,-3,
+Bijan Robinson,RB,HaNacua Matata,24.0,9252,2,19.93,12,5,-3,
+Caleb Williams,QB,HaNacua Matata,25.0,7789,2,22.35,9,7,-5,
+Joe Burrow,QB,Kalamazaddies,30.0,7744,3,28.46,12,1,2,
+Brock Bowers,TE,Kalamazaddies,24.0,7669,1,21.85,8,1,0,
+CeeDee Lamb,WR,Team Awesome 🌪️ - L,27.0,7328,3,22.58,13,3,0,
 Amon-Ra St. Brown,WR,bbaudler,27.0,7235,4,19.32,12,6,-2,
-Brock Purdy,QB,bbaudler,26.0,7068,4,28.04,11,2,2,
-Trey McBride,TE,Alaskan Bull Worms,27.0,6502,2,20.49,13,2,0,
-Justin Jefferson,WR,Chef BoyarBee,27.0,6329,5,16.51,11,11,-6,
-Puka Nacua,WR,HaNacua Matata,25.0,6107,6,24.8,7,1,5,
-Drake Maye,QB,Uptown Sillynannies,24.0,6062,5,21.82,10,10,-5,
-Malik Nabers,WR,Alaskan Bull Worms,23.0,6029,7,14.34,12,20,-13,costs more than he scores (young)
-Kenneth Walker III,RB,GoFish!,26.0,5978,3,23.93,9,2,1,
-Trevor Lawrence,QB,Chef BoyarBee,27.0,5715,6,21.47,12,11,-5,
-Patrick Mahomes,QB,Alaskan Bull Worms,31.0,5501,7,22.23,12,8,-1,
-James Cook III,RB,bbaudler,27.0,5303,4,18.43,12,7,-3,
-Bucky Irving,RB,chifsu,24.0,5245,5,19.05,12,6,-1,
-Jordan Love,QB,Alaskan Bull Worms,28.0,5234,8,23.02,12,6,2,
-C.J. Stroud,QB,bbaudler,25.0,5234,8,24.28,12,5,3,
-Jeremiyah Love,RB,Team Awesome 🌪️ - L,21.0,5162,6,8.9,6,40,-34,costs more than he scores (young)
-Carnell Tate,WR,Tush Push,21.0,5127,8,14.39,10,19,-11,costs more than he scores (young)
-Drake London,WR,chifsu,25.0,5107,9,14.84,12,18,-9,costs more than he scores
-Ashton Jeanty,RB,Tush Push,23.0,5026,7,15.95,12,12,-5,
-Matthew Golden,WR,Alaskan Bull Worms,23.0,4977,10,17.2,12,9,1,
-Lamar Jackson,QB,Team Awesome 🌪️ - L,29.0,4967,10,18.22,5,17,-7,
-Jayden Daniels,QB,bbaudler,25.0,4872,11,18.05,10,20,-9,costs more than he scores
-Fernando Mendoza,QB,chifsu,23.0,4635,12,14.74,4,28,-16,costs more than he scores (young)
-Zay Flowers,WR,Tush Push,26.0,4561,11,16.12,11,12,-1,
-Tetairoa McMillan,WR,Uptown Sillynannies,23.0,4554,12,15.52,12,16,-4,
-Dak Prescott,QB,Team Awesome 🌪️ - L,33.0,4480,13,25.16,13,3,10,scores more than he costs
-Christian McCaffrey,RB,Kalamazaddies,30.0,4313,8,22.59,12,3,5,
-Christian Watson,WR,Alaskan Bull Worms,27.0,4298,13,18.37,12,7,6,
-Jonathan Taylor,RB,Alaskan Bull Worms,27.0,4260,9,17.12,12,9,0,
-Cam Ward,QB,Uptown Sillynannies,24.0,4181,14,18.2,12,18,-4,
-Chris Olave,WR,bbaudler,26.0,4168,14,15.7,12,14,0,
-Parker Washington,WR,Tush Push,24.0,4154,15,15.61,10,15,0,
-George Pickens,WR,GoFish!,25.0,4068,16,15.72,12,13,3,
-Nico Collins,WR,Monstars,27.0,3958,17,15.15,10,17,0,
-Tee Higgins,WR,Monstars,27.0,3951,18,18.37,10,7,11,scores more than he costs
-Colston Loveland,TE,GoFish!,22.0,3840,3,10.47,11,15,-12,costs more than he scores (young)
-Jared Goff,QB,Monstars,32.0,3836,15,21.94,12,9,6,
-Chuba Hubbard,RB,Monstars,27.0,3805,10,22.0,12,4,6,
-Luther Burden III,WR,Tush Push,23.0,3801,19,12.97,12,25,-6,
-De'Von Achane,RB,Team Awesome 🌪️ - L,25.0,3769,11,8.2,3,,,
-Bryce Young,QB,Tush Push,25.0,3745,16,21.25,12,12,4,
-Jaxson Dart,QB,Monstars,23.0,3707,17,16.7,2,,,
-Jonah Coleman,RB,chifsu,23.0,3677,12,16.16,8,11,1,
-Justin Herbert,QB,GoFish!,28.0,3602,18,12.75,11,34,-16,costs more than he scores
-Harold Fannin Jr.,TE,Alaskan Bull Worms,22.0,3596,4,13.99,12,6,-2,
-Isaiah Likely,TE,Team Awesome 🌪️ - L,26.0,3570,5,17.97,12,3,2,
-Omarion Hampton,RB,bbaudler,23.0,3546,13,10.07,12,34,-21,costs more than he scores (young)
-Garrett Wilson,WR,Kalamazaddies,26.0,3518,20,13.42,11,23,-3,
-DeVonta Smith,WR,Kalamazaddies,28.0,3508,21,19.59,7,4,17,scores more than he costs
-Rome Odunze,WR,Tush Push,24.0,3463,22,12.83,12,26,-4,
-Javonte Williams,RB,bbaudler,26.0,3454,14,17.87,13,8,6,
-Bo Nix,QB,chifsu,26.0,3410,19,16.35,12,25,-6,
-Tyler Warren,TE,Team Awesome 🌪️ - L,24.0,3279,6,12.55,10,8,-2,
-Bhayshul Tuten,RB,Tush Push,23.0,3245,15,15.58,10,14,1,
-KC Concepcion Jr.,WR,Alaskan Bull Worms,22.0,3110,23,10.73,12,35,-12,costs more than he scores (young)
-Jalen Hurts,QB,Tush Push,28.0,3088,20,19.2,5,15,5,
-Breece Hall,RB,chifsu,25.0,3083,16,12.9,7,21,-5,
-Sam LaPorta,TE,chifsu,25.0,3021,7,12.3,12,9,-2,
-Jordyn Tyson,WR,GoFish!,22.0,2928,24,7.72,5,63,-39,costs more than he scores (young)
-Blake Corum,RB,Monstars,26.0,2906,17,13.08,12,20,-3,
-George Kittle,TE,Monstars,33.0,2871,8,16.7,12,4,4,
-Ladd McConkey,WR,HaNacua Matata,25.0,2838,25,10.59,9,36,-11,costs more than he scores
-Jameson Williams,WR,Team Awesome 🌪️ - L,25.0,2757,26,12.62,12,27,-1,
-D'Andre Swift,RB,Chef BoyarBee,27.0,2752,18,16.53,12,10,8,scores more than he costs
-Emeka Egbuka,WR,Chef BoyarBee,24.0,2728,27,11.29,10,32,-5,
-Zach Charbonnet,RB,Chef BoyarBee,25.0,2681,19,12.28,5,23,-4,
-Quinshon Judkins,RB,Team Awesome 🌪️ - L,23.0,2555,20,11.56,11,27,-7,
-Tyler Shough,QB,Chef BoyarBee,27.0,2549,21,19.74,11,14,7,
-Tucker Kraft,TE,HaNacua Matata,26.0,2471,9,10.12,12,17,-8,costs more than he scores
-Kyren Williams,RB,Monstars,26.0,2404,21,15.28,12,15,6,
-Baker Mayfield,QB,HaNacua Matata,31.0,2402,22,13.14,9,32,-10,costs more than he scores
-Saquon Barkley,RB,Chef BoyarBee,29.0,2400,22,9.67,10,36,-14,costs more than he scores
+Brock Purdy,QB,bbaudler,26.0,7074,4,28.04,11,2,2,
+Trey McBride,TE,Alaskan Bull Worms,27.0,6500,2,20.49,13,2,0,
+Justin Jefferson,WR,Chef BoyarBee,27.0,6318,5,16.51,11,11,-6,
+Puka Nacua,WR,HaNacua Matata,25.0,6109,6,24.8,7,1,5,
+Drake Maye,QB,Uptown Sillynannies,24.0,6057,5,21.82,10,10,-5,
+Malik Nabers,WR,Alaskan Bull Worms,23.0,6043,7,14.34,12,20,-13,costs more than he scores (young)
+Kenneth Walker III,RB,GoFish!,26.0,5971,3,23.93,9,2,1,
+Trevor Lawrence,QB,Chef BoyarBee,27.0,5701,6,21.47,12,11,-5,
+Patrick Mahomes,QB,Alaskan Bull Worms,31.0,5504,7,22.23,12,8,-1,
+James Cook III,RB,bbaudler,27.0,5287,4,18.43,12,7,-3,
+Bucky Irving,RB,chifsu,24.0,5240,5,19.05,12,6,-1,
+Jordan Love,QB,Alaskan Bull Worms,28.0,5220,8,23.02,12,6,2,
+Jeremiyah Love,RB,Team Awesome 🌪️ - L,21.0,5184,6,8.9,6,40,-34,costs more than he scores (young)
+C.J. Stroud,QB,bbaudler,25.0,5179,9,24.28,12,5,4,
+Carnell Tate,WR,Tush Push,21.0,5155,8,14.39,10,19,-11,costs more than he scores (young)
+Drake London,WR,chifsu,25.0,5103,9,14.84,12,18,-9,costs more than he scores
+Matthew Golden,WR,Alaskan Bull Worms,23.0,5016,10,17.2,12,9,1,
+Ashton Jeanty,RB,Tush Push,23.0,4990,7,15.95,12,12,-5,
+Lamar Jackson,QB,Team Awesome 🌪️ - L,29.0,4928,10,18.22,5,17,-7,
+Jayden Daniels,QB,bbaudler,25.0,4879,11,18.05,10,20,-9,costs more than he scores
+Fernando Mendoza,QB,chifsu,23.0,4640,12,14.74,4,28,-16,costs more than he scores (young)
+Tetairoa McMillan,WR,Uptown Sillynannies,23.0,4547,11,15.52,12,16,-5,
+Zay Flowers,WR,Tush Push,26.0,4507,12,16.12,11,12,0,
+Dak Prescott,QB,Team Awesome 🌪️ - L,33.0,4463,13,25.16,13,3,10,scores more than he costs
+Christian McCaffrey,RB,Kalamazaddies,30.0,4317,8,22.59,12,3,5,
+Jonathan Taylor,RB,Alaskan Bull Worms,27.0,4300,9,17.12,12,9,0,
+Christian Watson,WR,Alaskan Bull Worms,27.0,4275,13,18.37,12,7,6,
+Cam Ward,QB,Uptown Sillynannies,24.0,4186,14,18.2,12,18,-4,
+Chris Olave,WR,bbaudler,26.0,4181,14,15.7,12,14,0,
+Parker Washington,WR,Tush Push,24.0,4163,15,15.61,10,15,0,
+George Pickens,WR,GoFish!,25.0,4047,16,15.72,12,13,3,
+Nico Collins,WR,Monstars,27.0,3995,17,15.15,10,17,0,
+Tee Higgins,WR,Monstars,27.0,3955,18,18.37,10,7,11,scores more than he costs
+Chuba Hubbard,RB,Monstars,27.0,3849,10,22.0,12,4,6,
+Jared Goff,QB,Monstars,32.0,3826,15,21.94,12,9,6,
+Colston Loveland,TE,GoFish!,22.0,3817,3,10.47,11,15,-12,costs more than he scores (young)
+Luther Burden III,WR,Tush Push,23.0,3810,19,12.97,12,25,-6,
+De'Von Achane,RB,Team Awesome 🌪️ - L,25.0,3776,11,8.2,3,,,
+Bryce Young,QB,Tush Push,25.0,3762,16,21.25,12,12,4,
+Jaxson Dart,QB,Monstars,23.0,3722,17,16.7,2,,,
+Jonah Coleman,RB,chifsu,23.0,3705,12,16.16,8,11,1,
+Justin Herbert,QB,GoFish!,28.0,3628,18,12.75,11,34,-16,costs more than he scores
+Harold Fannin Jr.,TE,Alaskan Bull Worms,22.0,3590,4,13.99,12,6,-2,
+Omarion Hampton,RB,bbaudler,23.0,3565,13,10.07,12,34,-21,costs more than he scores (young)
+Isaiah Likely,TE,Team Awesome 🌪️ - L,26.0,3557,5,17.97,12,3,2,
+Garrett Wilson,WR,Kalamazaddies,26.0,3532,20,13.42,11,23,-3,
+Rome Odunze,WR,Tush Push,24.0,3481,21,12.83,12,26,-5,
+DeVonta Smith,WR,Kalamazaddies,28.0,3452,22,19.59,7,4,18,scores more than he costs
+Javonte Williams,RB,bbaudler,26.0,3425,14,17.87,13,8,6,
+Bo Nix,QB,chifsu,26.0,3412,19,16.35,12,25,-6,
+Bhayshul Tuten,RB,Tush Push,23.0,3337,15,15.58,10,14,1,
+Tyler Warren,TE,Team Awesome 🌪️ - L,24.0,3306,6,12.55,10,8,-2,
+KC Concepcion Jr.,WR,Alaskan Bull Worms,22.0,3123,23,10.73,12,35,-12,costs more than he scores (young)
+Breece Hall,RB,chifsu,25.0,3122,16,12.9,7,21,-5,
+Jalen Hurts,QB,Tush Push,28.0,3082,20,19.2,5,15,5,
+Sam LaPorta,TE,chifsu,25.0,3016,7,12.3,12,9,-2,
+Jordyn Tyson,WR,GoFish!,22.0,2979,24,7.72,5,63,-39,costs more than he scores (young)
+George Kittle,TE,Monstars,33.0,2953,8,16.7,12,4,4,
+Blake Corum,RB,Monstars,26.0,2903,17,13.08,12,20,-3,
+Ladd McConkey,WR,HaNacua Matata,25.0,2842,25,10.59,9,36,-11,costs more than he scores
+Zach Charbonnet,RB,Chef BoyarBee,25.0,2768,18,12.28,5,23,-5,
+D'Andre Swift,RB,Chef BoyarBee,27.0,2762,19,16.53,12,10,9,scores more than he costs
+Jameson Williams,WR,Team Awesome 🌪️ - L,25.0,2756,26,12.62,12,27,-1,
+Emeka Egbuka,WR,Chef BoyarBee,24.0,2739,27,11.29,10,32,-5,
+Tyler Shough,QB,Chef BoyarBee,27.0,2548,21,19.74,11,14,7,
+Quinshon Judkins,RB,Team Awesome 🌪️ - L,23.0,2541,20,11.56,11,27,-7,
+Tucker Kraft,TE,HaNacua Matata,26.0,2467,9,10.12,12,17,-8,costs more than he scores
+Saquon Barkley,RB,Chef BoyarBee,29.0,2413,21,9.67,10,36,-15,costs more than he scores
+Baker Mayfield,QB,HaNacua Matata,31.0,2403,22,13.14,9,32,-10,costs more than he scores
+Kyren Williams,RB,Monstars,26.0,2393,22,15.28,12,15,7,
 Josh Downs,WR,chifsu,25.0,2380,28,9.17,13,53,-25,costs more than he scores
-Denzel Boston,WR,JJ McCarthy Truther,23.0,2348,29,9.84,11,44,-15,costs more than he scores (young)
-Rashee Rice,WR,bbaudler,26.0,2326,30,10.38,10,41,-11,costs more than he scores
-Chase Brown,RB,chifsu,26.0,2325,23,12.72,12,22,1,
-Makai Lemon,WR,Uptown Sillynannies,22.0,2324,31,8.02,12,60,-29,costs more than he scores (young)
-Josh Jacobs,RB,Alaskan Bull Worms,28.0,2309,24,13.62,4,19,5,
-Cam Skattebo,RB,Uptown Sillynannies,24.0,2227,25,11.07,10,29,-4,
-Shedeur Sanders,QB,GoFish!,24.0,2208,23,10.52,5,36,-13,costs more than he scores (young)
-Omar Cooper Jr.,WR,Chef BoyarBee,23.0,2183,32,10.43,6,39,-7,
-Derrick Henry,RB,Kalamazaddies,32.0,2165,26,15.83,12,13,13,scores more than he costs
-Michael Wilson,WR,bbaudler,26.0,2163,33,13.41,9,24,9,scores more than he costs
-Jaylen Warren,RB,GoFish!,28.0,2160,27,14.34,12,18,9,scores more than he costs
-Emmett Johnson,RB,Monstars,23.0,2149,28,12.15,12,24,4,
-Sam Darnold,QB,Monstars,29.0,2144,24,15.29,9,27,-3,
-Jadarian Price,RB,Tush Push,23.0,2094,29,6.76,7,51,-22,costs more than he scores (young)
-Travis Etienne Jr.,RB,HaNacua Matata,27.0,2051,30,10.03,7,35,-5,
-Ty Simpson,QB,Uptown Sillynannies,23.0,2051,25,,0,,,
-Tony Pollard,RB,Kalamazaddies,29.0,2048,31,14.77,12,16,15,scores more than he costs
-J.J. McCarthy,QB,JJ McCarthy Truther,23.0,2030,26,12.99,8,33,-7,
-DJ Moore,WR,HaNacua Matata,29.0,2016,34,11.3,10,31,3,
-Matthew Stafford,QB,GoFish!,38.0,2000,27,18.04,12,21,6,
-T.J. Hockenson,TE,bbaudler,29.0,1997,10,13.76,11,7,3,
-Kenyon Sadiq,TE,JJ McCarthy Truther,21.0,1989,11,6.54,12,32,-21,costs more than he scores (young)
-Kirk Cousins,QB,Team Awesome 🌪️ - L,38.0,1980,28,21.23,13,13,15,scores more than he costs
-Kyle Monangai,RB,GoFish!,24.0,1974,32,12.11,7,26,6,
-Rhamondre Stevenson,RB,HaNacua Matata,28.0,1963,33,14.4,12,17,16,scores more than he costs
-Dalton Kincaid,TE,GoFish!,27.0,1962,12,11.74,11,10,2,
+Chase Brown,RB,chifsu,26.0,2363,23,12.72,12,22,1,
+Denzel Boston,WR,JJ McCarthy Truther,23.0,2362,29,9.84,11,44,-15,costs more than he scores (young)
+Josh Jacobs,RB,Alaskan Bull Worms,28.0,2347,24,13.62,4,19,5,
+Rashee Rice,WR,bbaudler,26.0,2343,30,10.38,10,41,-11,costs more than he scores
+Makai Lemon,WR,Uptown Sillynannies,22.0,2329,31,8.02,12,60,-29,costs more than he scores (young)
+Cam Skattebo,RB,Uptown Sillynannies,24.0,2259,25,11.07,10,29,-4,
+Shedeur Sanders,QB,GoFish!,24.0,2241,23,10.52,5,36,-13,costs more than he scores (young)
+Omar Cooper Jr.,WR,Chef BoyarBee,23.0,2181,32,10.43,6,39,-7,
+Derrick Henry,RB,Kalamazaddies,32.0,2162,26,15.83,12,13,13,scores more than he costs
+Michael Wilson,WR,bbaudler,26.0,2158,33,13.41,9,24,9,scores more than he costs
+Jaylen Warren,RB,GoFish!,28.0,2158,27,14.34,12,18,9,scores more than he costs
+Sam Darnold,QB,Monstars,29.0,2147,24,15.29,9,27,-3,
+Tony Pollard,RB,Kalamazaddies,29.0,2138,28,14.77,12,16,12,scores more than he costs
+Emmett Johnson,RB,Monstars,23.0,2112,29,12.15,12,24,5,
+Jadarian Price,RB,Tush Push,23.0,2073,30,6.76,7,51,-21,costs more than he scores (young)
+Travis Etienne Jr.,RB,HaNacua Matata,27.0,2061,31,10.03,7,35,-4,
+Ty Simpson,QB,Uptown Sillynannies,23.0,2055,25,,0,,,
+J.J. McCarthy,QB,JJ McCarthy Truther,23.0,2052,26,12.99,8,33,-7,
+DJ Moore,WR,HaNacua Matata,29.0,2008,34,11.3,10,31,3,
+Kenyon Sadiq,TE,JJ McCarthy Truther,21.0,2007,10,6.54,12,32,-22,costs more than he scores (young)
+Dalton Kincaid,TE,GoFish!,27.0,1998,11,11.74,11,10,1,
+T.J. Hockenson,TE,bbaudler,29.0,1992,12,13.76,11,7,5,
+Matthew Stafford,QB,GoFish!,38.0,1991,27,18.04,12,21,6,
+Kirk Cousins,QB,Team Awesome 🌪️ - L,38.0,1985,28,21.23,13,13,15,scores more than he costs
+Kyle Monangai,RB,GoFish!,24.0,1977,32,12.11,7,26,6,
 Marvin Harrison Jr.,WR,bbaudler,24.0,1960,35,6.96,9,72,-37,costs more than he scores (young)
-Jalen Coker,WR,Tush Push,25.0,1891,36,11.38,11,30,6,
-Braelon Allen,RB,Kalamazaddies,22.0,1878,34,10.7,12,31,3,
-A.J. Brown,WR,Tush Push,29.0,1846,37,5.95,4,80,-43,costs more than he scores
-Antonio Williams,WR,Team Awesome 🌪️ - L,22.0,1845,38,9.18,11,52,-14,costs more than he scores (young)
-Davante Adams,WR,Monstars,33.0,1826,39,17.0,6,10,29,scores more than he costs
-RJ Harvey,RB,Uptown Sillynannies,25.0,1817,35,12.14,7,25,10,scores more than he costs
-Anthony Richardson Sr.,QB,Tush Push,24.0,1809,29,6.11,3,,,
-Mike Evans,WR,Kalamazaddies,33.0,1791,40,14.13,9,21,19,scores more than he costs
-Kyle Pitts Sr.,TE,Uptown Sillynannies,26.0,1787,13,8.98,12,23,-10,costs more than he scores
-Jaylen Waddle,WR,Monstars,28.0,1776,41,9.33,12,49,-8,costs more than he scores
-TreVeyon Henderson,RB,Team Awesome 🌪️ - L,24.0,1770,36,5.63,6,55,-19,costs more than he scores (young)
-Jordan Addison,WR,chifsu,24.0,1767,42,7.5,8,65,-23,costs more than he scores (young)
-Pat Bryant,WR,Tush Push,24.0,1734,43,11.68,8,29,14,scores more than he costs
-Brian Thomas Jr.,WR,HaNacua Matata,24.0,1709,44,4.17,12,94,-50,costs more than he scores (young)
-Ollie Gordon II,RB,Team Awesome 🌪️ - L,22.0,1707,37,10.64,12,32,5,
-Alec Pierce,WR,HaNacua Matata,26.0,1674,45,6.1,2,,,
-Travis Kelce,TE,Tush Push,37.0,1656,14,14.27,12,5,9,scores more than he costs
-De'Zhaun Stribling,WR,Alaskan Bull Worms,23.0,1656,46,0.0,1,,,
-Malik Willis,QB,Alaskan Bull Worms,27.0,1645,30,14.63,8,29,1,
-Brenton Strange,TE,Tush Push,25.0,1585,15,10.54,11,14,1,
-Caleb Douglas,WR,bbaudler,23.0,1573,47,10.51,9,37,10,scores more than he costs
-Michael Penix Jr.,QB,Tush Push,26.0,1554,31,13.53,10,31,0,
-Kaelon Black,RB,Team Awesome 🌪️ - L,25.0,1549,38,4.96,12,57,-19,costs more than he scores
-Germie Bernard,WR,bbaudler,23.0,1549,48,7.16,12,69,-21,costs more than he scores (young)
-Jacory Croskey-Merritt,RB,Team Awesome 🌪️ - L,25.0,1541,39,11.03,8,30,9,scores more than he costs
-Joe Milton,QB,Tush Push,26.0,1531,32,17.51,4,22,10,scores more than he costs
-Malachi Fields,WR,JJ McCarthy Truther,23.0,1530,49,7.99,12,61,-12,costs more than he scores (young)
-Woody Marks,RB,Monstars,25.0,1523,40,8.65,11,42,-2,
-Eli Raridon,TE,bbaudler,22.0,1516,16,7.92,11,27,-11,costs more than he scores (young)
-Eli Stowers,TE,bbaudler,23.0,1502,17,2.67,6,40,-23,costs more than he scores (young)
-Geno Smith,QB,GoFish!,36.0,1465,33,16.78,12,24,9,scores more than he costs
-Khalil Shakir,WR,Uptown Sillynannies,26.0,1461,50,10.44,12,38,12,scores more than he costs
-DK Metcalf,WR,Alaskan Bull Worms,29.0,1448,51,9.75,12,45,6,
-Tyler Allgeier,RB,HaNacua Matata,26.0,1437,41,10.22,13,33,8,scores more than he costs
+Rhamondre Stevenson,RB,HaNacua Matata,28.0,1959,33,14.4,12,17,16,scores more than he costs
+Jalen Coker,WR,Tush Push,25.0,1895,36,11.38,11,30,6,
+A.J. Brown,WR,Tush Push,29.0,1866,37,5.95,4,80,-43,costs more than he scores
+Braelon Allen,RB,Kalamazaddies,22.0,1862,34,10.7,12,31,3,
+Antonio Williams,WR,Team Awesome 🌪️ - L,22.0,1850,38,9.18,11,52,-14,costs more than he scores (young)
+Anthony Richardson Sr.,QB,Tush Push,24.0,1832,29,6.11,3,,,
+Davante Adams,WR,Monstars,33.0,1820,39,17.0,6,10,29,scores more than he costs
+RJ Harvey,RB,Uptown Sillynannies,25.0,1806,35,12.14,7,25,10,scores more than he costs
+Kyle Pitts Sr.,TE,Uptown Sillynannies,26.0,1798,13,8.98,12,23,-10,costs more than he scores
+Jordan Addison,WR,chifsu,24.0,1793,40,7.5,8,65,-25,costs more than he scores (young)
+Jaylen Waddle,WR,Monstars,28.0,1791,41,9.33,12,49,-8,costs more than he scores
+TreVeyon Henderson,RB,Team Awesome 🌪️ - L,24.0,1766,36,5.63,6,55,-19,costs more than he scores (young)
+Mike Evans,WR,Kalamazaddies,33.0,1756,42,14.13,9,21,21,scores more than he costs
+Pat Bryant,WR,Tush Push,24.0,1727,43,11.68,8,29,14,scores more than he costs
+Ollie Gordon II,RB,Team Awesome 🌪️ - L,22.0,1702,37,10.64,12,32,5,
+Brian Thomas Jr.,WR,HaNacua Matata,24.0,1687,44,4.17,12,94,-50,costs more than he scores (young)
+Alec Pierce,WR,HaNacua Matata,26.0,1678,45,6.1,2,,,
+De'Zhaun Stribling,WR,Alaskan Bull Worms,23.0,1670,46,0.0,1,,,
+Malik Willis,QB,Alaskan Bull Worms,27.0,1659,30,14.63,8,29,1,
+Travis Kelce,TE,Tush Push,37.0,1610,14,14.27,12,5,9,scores more than he costs
+Brenton Strange,TE,Tush Push,25.0,1588,15,10.54,11,14,1,
+Caleb Douglas,WR,bbaudler,23.0,1578,47,10.51,9,37,10,scores more than he costs
+Kaelon Black,RB,Team Awesome 🌪️ - L,25.0,1557,38,4.96,12,57,-19,costs more than he scores
+Michael Penix Jr.,QB,Tush Push,26.0,1556,31,13.53,10,31,0,
+Germie Bernard,WR,bbaudler,23.0,1546,48,7.16,12,69,-21,costs more than he scores (young)
+Jacory Croskey-Merritt,RB,Team Awesome 🌪️ - L,25.0,1543,39,11.03,8,30,9,scores more than he costs
+Malachi Fields,WR,JJ McCarthy Truther,23.0,1541,49,7.99,12,61,-12,costs more than he scores (young)
+Joe Milton,QB,Tush Push,26.0,1526,32,17.51,4,22,10,scores more than he costs
+Eli Raridon,TE,bbaudler,22.0,1518,16,7.92,11,27,-11,costs more than he scores (young)
+Eli Stowers,TE,bbaudler,23.0,1498,17,2.67,6,40,-23,costs more than he scores (young)
+Woody Marks,RB,Monstars,25.0,1484,40,8.65,11,42,-2,
+Geno Smith,QB,GoFish!,36.0,1482,33,16.78,12,24,9,scores more than he costs
+DK Metcalf,WR,Alaskan Bull Worms,29.0,1448,50,9.75,12,45,5,
+Jakobi Meyers,WR,Alaskan Bull Worms,30.0,1446,51,10.32,12,42,9,scores more than he costs
+Khalil Shakir,WR,Uptown Sillynannies,26.0,1442,52,10.44,12,38,14,scores more than he costs
+Tyler Allgeier,RB,HaNacua Matata,26.0,1435,41,10.22,13,33,8,scores more than he costs
 Terrance Ferguson,TE,Monstars,23.0,1435,18,7.6,3,,,
-Jakobi Meyers,WR,Alaskan Bull Worms,30.0,1422,52,10.32,12,42,10,scores more than he costs
-Chig Okonkwo,TE,Team Awesome 🌪️ - L,27.0,1406,19,9.04,10,22,-3,
-David Montgomery,RB,chifsu,29.0,1405,42,9.46,8,38,4,
-Dylan Sampson,RB,Chef BoyarBee,22.0,1397,43,7.9,7,44,-1,
-Michael Mayer,TE,Team Awesome 🌪️ - L,25.0,1374,20,10.73,12,13,7,
-Mac Jones,QB,Team Awesome 🌪️ - L,28.0,1352,34,5.1,4,41,-7,
-Jordan Mason,RB,Alaskan Bull Worms,27.0,1331,44,7.81,8,45,-1,
-Mike Washington Jr.,RB,Uptown Sillynannies,23.0,1327,45,3.95,12,63,-18,costs more than he scores (young)
-Deebo Samuel Sr.,WR,Chef BoyarBee,30.0,1321,53,13.86,8,22,31,scores more than he costs
-Ted Hurst III,WR,Chef BoyarBee,22.0,1318,54,5.81,12,82,-28,costs more than he scores (young)
+Chig Okonkwo,TE,Team Awesome 🌪️ - L,27.0,1405,19,9.04,10,22,-3,
+Dylan Sampson,RB,Chef BoyarBee,22.0,1404,42,7.9,7,44,-2,
+David Montgomery,RB,chifsu,29.0,1397,43,9.46,8,38,5,
+Michael Mayer,TE,Team Awesome 🌪️ - L,25.0,1372,20,10.73,12,13,7,
+Mac Jones,QB,Team Awesome 🌪️ - L,28.0,1360,34,5.1,4,41,-7,
+Ted Hurst III,WR,Chef BoyarBee,22.0,1331,53,5.81,12,82,-29,costs more than he scores (young)
+Mike Washington Jr.,RB,Uptown Sillynannies,23.0,1331,44,3.95,12,63,-19,costs more than he scores (young)
+Jordan Mason,RB,Alaskan Bull Worms,27.0,1321,45,7.81,8,45,0,
+Deebo Samuel Sr.,WR,Chef BoyarBee,30.0,1314,54,13.86,8,22,32,scores more than he costs
 Stefon Diggs,WR,Chef BoyarBee,33.0,1311,55,12.61,11,28,27,scores more than he costs
-Jayden Higgins,WR,JJ McCarthy Truther,23.0,1309,56,,0,,,
-Ricky Pearsall,WR,Tush Push,26.0,1287,57,,0,,,
-Adonai Mitchell,WR,Alaskan Bull Worms,24.0,1283,58,9.74,8,46,12,scores more than he costs
-Aaron Jones Sr.,RB,Uptown Sillynannies,32.0,1278,46,11.46,12,28,18,scores more than he costs
-Ja'Kobi Lane,WR,Monstars,22.0,1278,59,3.38,8,96,-37,costs more than he scores (young)
-AJ Barner,TE,Tush Push,24.0,1267,21,8.78,12,24,-3,
-Jacoby Brissett,QB,GoFish!,34.0,1258,35,15.92,11,26,9,scores more than he costs
-Wan'Dale Robinson,WR,Kalamazaddies,25.0,1233,60,9.03,9,54,6,
+Jayden Higgins,WR,JJ McCarthy Truther,23.0,1310,56,,0,,,
+Adonai Mitchell,WR,Alaskan Bull Worms,24.0,1293,57,9.74,8,46,11,scores more than he costs
+Ricky Pearsall,WR,Tush Push,26.0,1287,58,,0,,,
+Ja'Kobi Lane,WR,Monstars,22.0,1279,59,3.38,8,96,-37,costs more than he scores (young)
+Aaron Jones Sr.,RB,Uptown Sillynannies,32.0,1277,46,11.46,12,28,18,scores more than he costs
+AJ Barner,TE,Tush Push,24.0,1269,21,8.78,12,24,-3,
+Jacoby Brissett,QB,GoFish!,34.0,1251,35,15.92,11,26,9,scores more than he costs
+Chris Bell,WR,Tush Push,22.0,1236,60,4.21,11,93,-33,costs more than he scores (young)
+Wan'Dale Robinson,WR,Kalamazaddies,25.0,1233,61,9.03,9,54,7,
 Pat Freiermuth,TE,Alaskan Bull Worms,28.0,1231,22,10.99,12,11,11,scores more than he costs
-Chris Bell,WR,Tush Push,22.0,1230,61,4.21,11,93,-32,costs more than he scores (young)
-Hunter Henry,TE,GoFish!,32.0,1213,23,10.41,12,16,7,
-Daniel Jones,QB,JJ McCarthy Truther,29.0,1205,36,9.52,11,38,-2,
-Jake Ferguson,TE,Chef BoyarBee,27.0,1199,24,7.12,9,30,-6,
-Romeo Doubs,WR,Monstars,26.0,1167,62,8.86,7,57,5,
-Oronde Gadsden,TE,Chef BoyarBee,23.0,1166,25,4.51,12,37,-12,costs more than he scores (young)
-Chris Rodriguez Jr.,RB,Tush Push,27.0,1151,47,7.08,12,50,-3,
-Brandon Aiyuk,WR,Team Awesome 🌪️ - L,28.0,1144,63,0.0,1,,,
-Jayden Reed,WR,JJ McCarthy Truther,26.0,1141,64,3.2,2,,,
-Rico Dowdle,RB,Monstars,28.0,1136,48,7.12,9,49,-1,
-Kedon Slovis,QB,HaNacua Matata,25.0,1132,37,18.09,2,,,
-Mark Andrews,TE,Monstars,31.0,1131,26,8.65,12,25,1,
-Jonathon Brooks,RB,Kalamazaddies,23.0,1121,49,4.03,3,,,
-Terry McLaurin,WR,Team Awesome 🌪️ - L,31.0,1119,65,9.2,5,51,14,scores more than he costs
-Kyler Murray,QB,Chef BoyarBee,29.0,1108,38,13.93,6,30,8,scores more than he costs
-Quentin Johnston,WR,Uptown Sillynannies,25.0,1107,66,5.14,11,84,-18,costs more than he scores
-Tre' Harris,WR,Tush Push,24.0,1094,67,7.29,11,67,0,
-Harrison Wallace III,WR,HaNacua Matata,23.0,1092,68,7.78,5,62,6,
-Keenan Allen,WR,HaNacua Matata,34.0,1092,68,10.43,12,39,29,scores more than he costs
-Devaughn Vele,WR,HaNacua Matata,29.0,1091,70,10.93,12,34,36,scores more than he costs
-Tank Dell,WR,chifsu,27.0,1086,71,8.95,6,55,16,scores more than he costs
-Tre Tucker,WR,Kalamazaddies,25.0,1080,72,10.13,12,43,29,scores more than he costs
-Konata Mumpfield,WR,Chef BoyarBee,24.0,1079,73,5.12,12,85,-12,costs more than he scores (young)
-Xavier Worthy,WR,JJ McCarthy Truther,23.0,1076,74,7.26,12,68,6,
-Mason Rudolph,QB,chifsu,31.0,1068,39,4.73,6,42,-3,
-Spencer Rattler,QB,Chef BoyarBee,26.0,1066,40,5.69,3,,,
-Tommy DeVito,QB,GoFish!,28.0,1056,41,11.16,5,35,6,
-Travis Hunter,WR,Tush Push,23.0,1054,75,2.6,12,101,-26,costs more than he scores (young)
-Sione Vaki,RB,JJ McCarthy Truther,25.0,1049,50,3.66,12,64,-14,costs more than he scores
-Michael Pittman Jr.,WR,Kalamazaddies,29.0,1024,76,4.5,5,90,-14,costs more than he scores
-Elic Ayomanor,WR,JJ McCarthy Truther,23.0,1018,77,6.66,12,75,2,
-Seth McGowan,RB,Team Awesome 🌪️ - L,25.0,1017,51,4.38,11,61,-10,costs more than he scores
-Josh Cameron,WR,JJ McCarthy Truther,23.0,1003,78,5.89,12,81,-3,
-Nicholas Singleton,RB,Uptown Sillynannies,22.0,999,52,0.32,6,72,-20,costs more than he scores (young)
-Cade Otton,TE,Kalamazaddies,27.0,990,27,6.93,12,31,-4,
-Isiah Pacheco,RB,Uptown Sillynannies,27.0,985,53,,0,,,
-Justice Hill,RB,GoFish!,29.0,984,54,8.5,12,43,11,scores more than he costs
-Carson Beck,QB,Alaskan Bull Worms,24.0,967,42,0.42,1,,,
-Cyrus Allen,WR,Team Awesome 🌪️ - L,23.0,960,79,3.03,12,99,-20,costs more than he scores (young)
-Mason Taylor,TE,Uptown Sillynannies,22.0,959,28,7.87,10,28,0,
-Malik Washington,WR,JJ McCarthy Truther,25.0,953,80,9.23,11,50,30,scores more than he costs
-Ryan Flournoy,WR,JJ McCarthy Truther,27.0,934,81,8.64,13,58,23,scores more than he costs
-Gunnar Helm,TE,JJ McCarthy Truther,24.0,932,29,5.43,12,35,-6,
-Keon Coleman,WR,JJ McCarthy Truther,23.0,929,82,7.02,11,70,12,scores more than he costs
-Tank Bigsby,RB,Uptown Sillynannies,24.0,926,55,4.28,4,62,-7,
-Dalton Schultz,TE,bbaudler,30.0,925,30,9.6,12,19,11,scores more than he costs
-Mike Gesicki,TE,JJ McCarthy Truther,31.0,913,31,9.38,12,20,11,scores more than he costs
-Jaylin Noel,WR,Alaskan Bull Worms,24.0,912,83,9.53,7,47,36,scores more than he costs
-Darren Waller,TE,Chef BoyarBee,34.0,904,32,9.92,12,18,14,scores more than he costs
-Jack Bech,WR,JJ McCarthy Truther,23.0,898,84,5.6,8,83,1,
-Xavier Hutchinson,WR,GoFish!,26.0,893,85,8.32,12,59,26,scores more than he costs
-J.K. Dobbins,RB,JJ McCarthy Truther,27.0,876,56,6.25,10,52,4,
-Dallas Goedert,TE,chifsu,31.0,864,33,10.8,9,12,21,scores more than he costs
-Chimere Dike,WR,Chef BoyarBee,25.0,862,86,4.7,11,89,-3,
+Hunter Henry,TE,GoFish!,32.0,1217,23,10.41,12,16,7,
+Daniel Jones,QB,JJ McCarthy Truther,29.0,1200,36,9.52,11,38,-2,
+Jake Ferguson,TE,Chef BoyarBee,27.0,1196,24,7.12,9,30,-6,
+Romeo Doubs,WR,Monstars,26.0,1166,62,8.86,7,57,5,
+Chris Rodriguez Jr.,RB,Tush Push,27.0,1162,47,7.08,12,50,-3,
+Oronde Gadsden,TE,Chef BoyarBee,23.0,1159,25,4.51,12,37,-12,costs more than he scores (young)
+Kedon Slovis,QB,HaNacua Matata,25.0,1134,37,18.09,2,,,
+Terry McLaurin,WR,Team Awesome 🌪️ - L,31.0,1131,63,9.2,5,51,12,scores more than he costs
+Jonathon Brooks,RB,Kalamazaddies,23.0,1128,48,4.03,3,,,
+Rico Dowdle,RB,Monstars,28.0,1123,49,7.12,9,49,0,
+Mark Andrews,TE,Monstars,31.0,1116,26,8.65,12,25,1,
+Quentin Johnston,WR,Uptown Sillynannies,25.0,1111,64,5.14,11,84,-20,costs more than he scores
+Jayden Reed,WR,JJ McCarthy Truther,26.0,1096,65,3.2,2,,,
+Keenan Allen,WR,HaNacua Matata,34.0,1094,66,10.43,12,39,27,scores more than he costs
+Brandon Aiyuk,WR,Team Awesome 🌪️ - L,28.0,1092,67,0.0,1,,,
+Harrison Wallace III,WR,HaNacua Matata,23.0,1091,68,7.78,5,62,6,
+Tre' Harris,WR,Tush Push,24.0,1089,69,7.29,11,67,2,
+Devaughn Vele,WR,HaNacua Matata,29.0,1089,69,10.93,12,34,35,scores more than he costs
+Tank Dell,WR,chifsu,27.0,1087,71,8.95,6,55,16,scores more than he costs
+Konata Mumpfield,WR,Chef BoyarBee,24.0,1080,72,5.12,12,85,-13,costs more than he scores (young)
+Xavier Worthy,WR,JJ McCarthy Truther,23.0,1076,73,7.26,12,68,5,
+Tre Tucker,WR,Kalamazaddies,25.0,1075,74,10.13,12,43,31,scores more than he costs
+Mason Rudolph,QB,chifsu,31.0,1074,38,4.73,6,42,-4,
+Spencer Rattler,QB,Chef BoyarBee,26.0,1073,39,5.69,3,,,
+Michael Pittman Jr.,WR,Kalamazaddies,29.0,1066,75,4.5,5,90,-15,costs more than he scores
+Kyler Murray,QB,Chef BoyarBee,29.0,1059,40,13.93,6,30,10,scores more than he costs
+Tommy DeVito,QB,GoFish!,28.0,1058,41,11.16,5,35,6,
+Sione Vaki,RB,JJ McCarthy Truther,25.0,1057,50,3.66,12,64,-14,costs more than he scores
+Travis Hunter,WR,Tush Push,23.0,1052,76,2.6,12,101,-25,costs more than he scores (young)
+Malik Washington,WR,JJ McCarthy Truther,25.0,1025,77,9.23,11,50,27,scores more than he costs
+Seth McGowan,RB,Team Awesome 🌪️ - L,25.0,1020,51,4.38,11,61,-10,costs more than he scores
+Elic Ayomanor,WR,JJ McCarthy Truther,23.0,1019,78,6.66,12,75,3,
+Josh Cameron,WR,JJ McCarthy Truther,23.0,1011,79,5.89,12,81,-2,
+Isiah Pacheco,RB,Uptown Sillynannies,27.0,994,52,,0,,,
+Cade Otton,TE,Kalamazaddies,27.0,991,27,6.93,12,31,-4,
+Justice Hill,RB,GoFish!,29.0,989,53,8.5,12,43,10,scores more than he costs
+Nicholas Singleton,RB,Uptown Sillynannies,22.0,978,54,0.32,6,72,-18,costs more than he scores (young)
+Keon Coleman,WR,JJ McCarthy Truther,23.0,973,80,7.02,11,70,10,scores more than he costs
+Mason Taylor,TE,Uptown Sillynannies,22.0,964,28,7.87,10,28,0,
+Cyrus Allen,WR,Team Awesome 🌪️ - L,23.0,961,81,3.03,12,99,-18,costs more than he scores (young)
+Carson Beck,QB,Alaskan Bull Worms,24.0,954,42,0.42,1,,,
+Mike Gesicki,TE,JJ McCarthy Truther,31.0,941,29,9.38,12,20,9,scores more than he costs
+Gunnar Helm,TE,JJ McCarthy Truther,24.0,929,30,5.43,12,35,-5,
+Jack Bech,WR,JJ McCarthy Truther,23.0,922,82,5.6,8,83,-1,
+Dalton Schultz,TE,bbaudler,30.0,910,31,9.6,12,19,12,scores more than he costs
+Tank Bigsby,RB,Uptown Sillynannies,24.0,909,55,4.28,4,62,-7,
+Xavier Hutchinson,WR,GoFish!,26.0,897,83,8.32,12,59,24,scores more than he costs
+Juwan Johnson,TE,Kalamazaddies,30.0,892,32,9.14,11,21,11,scores more than he costs
+Ryan Flournoy,WR,JJ McCarthy Truther,27.0,891,84,8.64,13,58,26,scores more than he costs
+Jaylin Noel,WR,Alaskan Bull Worms,24.0,888,85,9.53,7,47,38,scores more than he costs
+J.K. Dobbins,RB,JJ McCarthy Truther,27.0,886,56,6.25,10,52,4,
+Darren Waller,TE,Chef BoyarBee,34.0,863,33,9.92,12,18,15,scores more than he costs
 Audric Estime,RB,JJ McCarthy Truther,23.0,848,57,7.48,5,46,11,scores more than he costs
-Emanuel Wilson,RB,Uptown Sillynannies,27.0,843,58,9.56,9,37,21,scores more than he costs
-Greg Dulcich,TE,bbaudler,26.0,816,34,7.96,12,26,8,scores more than he costs
-Juwan Johnson,TE,Kalamazaddies,30.0,813,35,9.14,11,21,14,scores more than he costs
-Zachariah Branch,WR,GoFish!,22.0,800,87,2.16,9,103,-16,costs more than he scores (young)
-Drew Allar,QB,Chef BoyarBee,22.0,788,43,,0,,,
-Tyrone Tracy Jr.,RB,Kalamazaddies,27.0,777,59,4.56,7,59,0,
-Chris Brazzell II,WR,Uptown Sillynannies,23.0,776,88,,0,,,
-Drew Lock,QB,JJ McCarthy Truther,30.0,761,44,19.09,4,16,28,scores more than he costs
-Isaac TeSlaa,WR,JJ McCarthy Truther,24.0,757,89,4.36,12,91,-2,
-Deshaun Watson,QB,HaNacua Matata,31.0,744,45,17.27,10,23,22,scores more than he costs
-Kenny Gainwell,RB,Chef BoyarBee,27.0,738,60,7.25,11,47,13,scores more than he costs
-Jaylen Wright,RB,Team Awesome 🌪️ - L,23.0,732,61,1.21,10,69,-8,costs more than he scores (young)
-Andy Dalton,QB,Team Awesome 🌪️ - L,39.0,730,46,5.21,2,,,
-Kyle McCord,QB,JJ McCarthy Truther,24.0,713,47,10.08,4,37,10,scores more than he costs
-DeMario Douglas,WR,chifsu,26.0,712,90,9.53,12,47,43,scores more than he costs
-Zavion Thomas,WR,HaNacua Matata,22.0,711,91,3.0,12,100,-9,costs more than he scores (young)
-Max Klare,TE,HaNacua Matata,23.0,686,36,1.01,9,43,-7,
-Jerry Jeudy,WR,Chef BoyarBee,27.0,661,92,6.28,12,78,14,scores more than he costs
-Kayshon Boutte,WR,JJ McCarthy Truther,24.0,616,93,7.49,10,66,27,scores more than he costs
-Dontayvion Wicks,WR,Chef BoyarBee,25.0,606,94,8.9,6,56,38,scores more than he costs
-Roman Wilson,WR,bbaudler,25.0,597,95,7.61,8,64,31,scores more than he costs
-Alvin Kamara,RB,chifsu,31.0,590,62,9.19,11,39,23,scores more than he costs
-Brian Robinson Jr.,RB,Monstars,27.0,584,63,8.85,6,41,22,scores more than he costs
-Jalon Daniels,QB,chifsu,24.0,575,48,8.21,5,39,9,scores more than he costs
-Jalen Milroe,QB,Alaskan Bull Worms,24.0,571,49,,0,,,
-Cooper Kupp,WR,GoFish!,33.0,563,96,7.02,12,70,26,scores more than he costs
-Keaton Mitchell,RB,Uptown Sillynannies,24.0,535,64,4.9,11,58,6,
-Adam Randall,RB,Team Awesome 🌪️ - L,22.0,532,65,,0,,,
-Jalen McMillan,WR,bbaudler,25.0,531,97,0.0,3,,,
-Rashid Shaheed,WR,Kalamazaddies,28.0,526,98,4.82,10,88,10,scores more than he costs
-Tyjae Spears,RB,JJ McCarthy Truther,25.0,498,66,4.41,7,60,6,
-Tyler Higbee,TE,Team Awesome 🌪️ - L,33.0,490,37,7.84,12,29,8,scores more than he costs
-Sean Tucker,RB,Kalamazaddies,25.0,469,67,2.19,10,66,1,
-Cade Klubnik,QB,chifsu,23.0,458,50,6.08,1,,,
-Xavier Restrepo,WR,Uptown Sillynannies,24.0,454,99,4.24,5,92,7,
-Rachaad White,RB,Alaskan Bull Worms,27.0,427,68,7.14,11,48,20,scores more than he costs
-Kaytron Allen,RB,JJ McCarthy Truther,23.0,418,69,1.21,11,69,0,
-Treylon Burks,WR,Team Awesome 🌪️ - L,26.0,408,100,6.94,10,73,27,scores more than he costs
-David Njoku,TE,Chef BoyarBee,30.0,404,38,5.35,6,36,2,
-Oscar Delp,TE,Tush Push,23.0,403,39,0.92,11,44,-5,
-Kimani Vidal,RB,JJ McCarthy Truther,25.0,396,70,5.59,11,56,14,scores more than he costs
-Tua Tagovailoa,QB,chifsu,28.0,388,51,-0.64,1,,,
-Darius Cooper,WR,JJ McCarthy Truther,25.0,373,101,6.69,12,74,27,scores more than he costs
-Jack Endries,TE,Chef BoyarBee,22.0,368,40,3.51,9,38,2,
-Rashod Bateman,WR,Kalamazaddies,27.0,359,102,6.44,12,77,25,scores more than he costs
-MarShawn Lloyd,RB,Alaskan Bull Worms,25.0,352,71,6.13,10,53,18,scores more than he costs
-Joe Mixon,RB,Team Awesome 🌪️ - L,30.0,338,72,,0,,,
-Skyler Bell,WR,Tush Push,24.0,337,103,0.0,4,109,-6,
-Elijah Sarratt,WR,Chef BoyarBee,23.0,299,104,2.3,1,,,
-Aaron Rodgers,QB,HaNacua Matata,42.0,298,52,18.07,10,19,33,scores more than he costs
-Dohnte Meyers,WR,HaNacua Matata,26.0,293,105,4.89,12,86,19,scores more than he costs
-Evan Engram,TE,Tush Push,32.0,292,41,5.91,12,33,8,scores more than he costs
-Elijah Arroyo,TE,bbaudler,23.0,284,42,0.53,6,45,-3,
-Savion Williams,WR,Monstars,25.0,234,106,6.17,7,79,27,scores more than he costs
-Bryce Lance,WR,Kalamazaddies,24.0,220,107,1.73,12,105,2,
-Joe Flacco,QB,GoFish!,41.0,211,53,0.23,4,43,10,scores more than he costs
-CJ Daniels,WR,Alaskan Bull Worms,24.0,209,108,0.53,6,108,0,
-Kendre Miller,RB,Uptown Sillynannies,24.0,197,73,5.77,7,54,19,scores more than he costs
-Deion Burks,WR,Kalamazaddies,23.0,191,109,1.4,12,107,2,
-Zonovan Knight,RB,Uptown Sillynannies,25.0,181,74,3.45,11,65,9,scores more than he costs
-Tyquan Thornton,WR,GoFish!,26.0,180,110,11.22,4,33,77,scores more than he costs
-Trevor Etienne,RB,Monstars,22.0,167,75,1.31,8,68,7,
-Brenen Thompson,WR,Monstars,23.0,160,111,1.15,2,,,
-Xavier Legette,WR,chifsu,25.0,151,112,1.68,5,106,6,
-Noah Gray,TE,Uptown Sillynannies,27.0,138,43,5.62,12,34,9,scores more than he costs
-Andrei Iosivas,WR,HaNacua Matata,27.0,128,113,4.88,4,87,26,scores more than he costs
-Jalen Royals,WR,chifsu,23.0,124,114,1.98,11,104,10,scores more than he costs
-Jauan Jennings,WR,Kalamazaddies,29.0,122,115,2.3,8,102,13,scores more than he costs
-Tanner Koziol,TE,HaNacua Matata,22.0,103,44,1.39,10,42,2,
-Quinn Ewers,QB,chifsu,23.0,101,54,0.16,2,,,
-Garrett Nussmeier,QB,JJ McCarthy Truther,24.0,100,55,,0,,,
-Jalen Nailor,WR,Uptown Sillynannies,27.0,98,116,3.25,11,98,18,scores more than he costs
-Gavin Bartholomew,TE,JJ McCarthy Truther,23.0,97,45,2.79,12,39,6,
-DJ Giddens,RB,chifsu,23.0,91,76,1.77,4,67,9,scores more than he costs
-Jordan James,RB,Uptown Sillynannies,22.0,84,77,0.6,10,71,6,
-Justin Joly,TE,Kalamazaddies,22.0,82,46,0.0,1,,,
-Ben Sinnott,TE,GoFish!,24.0,80,47,2.02,12,41,6,
-Kendrick Bourne,WR,Chef BoyarBee,31.0,75,117,6.54,8,76,41,scores more than he costs
-Carson Wentz,QB,Monstars,33.0,67,56,7.48,4,40,16,scores more than he costs
-Tanner McKee,QB,Monstars,26.0,65,57,11.37,3,,,
+Emanuel Wilson,RB,Uptown Sillynannies,27.0,840,58,9.56,9,37,21,scores more than he costs
+Chimere Dike,WR,Chef BoyarBee,25.0,825,86,4.7,11,89,-3,
+Dallas Goedert,TE,chifsu,31.0,825,34,10.8,9,12,22,scores more than he costs
+Zachariah Branch,WR,GoFish!,22.0,821,87,2.16,9,103,-16,costs more than he scores (young)
+Greg Dulcich,TE,bbaudler,26.0,802,35,7.96,12,26,9,scores more than he costs
+Chris Brazzell II,WR,Uptown Sillynannies,23.0,787,88,,0,,,
+Drew Allar,QB,Chef BoyarBee,22.0,781,43,,0,,,
+Kyle McCord,QB,JJ McCarthy Truther,24.0,767,44,10.08,4,37,7,
+Drew Lock,QB,JJ McCarthy Truther,30.0,755,45,19.09,4,16,29,scores more than he costs
+Deshaun Watson,QB,HaNacua Matata,31.0,745,46,17.27,10,23,23,scores more than he costs
+Tyrone Tracy Jr.,RB,Kalamazaddies,27.0,740,59,4.56,7,59,0,
+Andy Dalton,QB,Team Awesome 🌪️ - L,39.0,735,47,5.21,2,,,
+Jaylen Wright,RB,Team Awesome 🌪️ - L,23.0,733,60,1.21,10,69,-9,costs more than he scores (young)
+Kenny Gainwell,RB,Chef BoyarBee,27.0,727,61,7.25,11,47,14,scores more than he costs
+Isaac TeSlaa,WR,JJ McCarthy Truther,24.0,723,89,4.36,12,91,-2,
+DeMario Douglas,WR,chifsu,26.0,702,90,9.53,12,47,43,scores more than he costs
+Max Klare,TE,HaNacua Matata,23.0,701,36,1.01,9,43,-7,
+Zavion Thomas,WR,HaNacua Matata,22.0,695,91,3.0,12,100,-9,costs more than he scores (young)
+Jerry Jeudy,WR,Chef BoyarBee,27.0,652,92,6.28,12,78,14,scores more than he costs
+Kayshon Boutte,WR,JJ McCarthy Truther,24.0,608,93,7.49,10,66,27,scores more than he costs
+Dontayvion Wicks,WR,Chef BoyarBee,25.0,605,94,8.9,6,56,38,scores more than he costs
+Brian Robinson Jr.,RB,Monstars,27.0,577,62,8.85,6,41,21,scores more than he costs
+Jalen Milroe,QB,Alaskan Bull Worms,24.0,570,48,,0,,,
+Roman Wilson,WR,bbaudler,25.0,570,95,7.61,8,64,31,scores more than he costs
+Alvin Kamara,RB,chifsu,31.0,564,63,9.19,11,39,24,scores more than he costs
+Jalen McMillan,WR,bbaudler,25.0,560,96,0.0,3,,,
+Jalon Daniels,QB,chifsu,24.0,548,49,8.21,5,39,10,scores more than he costs
+Cooper Kupp,WR,GoFish!,33.0,535,97,7.02,12,70,27,scores more than he costs
+Rashid Shaheed,WR,Kalamazaddies,28.0,527,98,4.82,10,88,10,scores more than he costs
+Keaton Mitchell,RB,Uptown Sillynannies,24.0,518,64,4.9,11,58,6,
+Adam Randall,RB,Team Awesome 🌪️ - L,22.0,507,65,,0,,,
+Tyjae Spears,RB,JJ McCarthy Truther,25.0,500,66,4.41,7,60,6,
+Tyler Higbee,TE,Team Awesome 🌪️ - L,33.0,492,37,7.84,12,29,8,scores more than he costs
+Sean Tucker,RB,Kalamazaddies,25.0,476,67,2.19,10,66,1,
+Xavier Restrepo,WR,Uptown Sillynannies,24.0,445,99,4.24,5,92,7,
+Cade Klubnik,QB,chifsu,23.0,445,50,6.08,1,,,
+Rachaad White,RB,Alaskan Bull Worms,27.0,440,68,7.14,11,48,20,scores more than he costs
+Oscar Delp,TE,Tush Push,23.0,407,38,0.92,11,44,-6,
+David Njoku,TE,Chef BoyarBee,30.0,407,38,5.35,6,36,2,
+Kaytron Allen,RB,JJ McCarthy Truther,23.0,399,69,1.21,11,69,0,
+Treylon Burks,WR,Team Awesome 🌪️ - L,26.0,388,100,6.94,10,73,27,scores more than he costs
+Darius Cooper,WR,JJ McCarthy Truther,25.0,378,101,6.69,12,74,27,scores more than he costs
+Kimani Vidal,RB,JJ McCarthy Truther,25.0,377,70,5.59,11,56,14,scores more than he costs
+Jack Endries,TE,Chef BoyarBee,22.0,373,40,3.51,9,38,2,
+Tua Tagovailoa,QB,chifsu,28.0,370,51,-0.64,1,,,
+MarShawn Lloyd,RB,Alaskan Bull Worms,25.0,358,71,6.13,10,53,18,scores more than he costs
+Rashod Bateman,WR,Kalamazaddies,27.0,341,102,6.44,12,77,25,scores more than he costs
+Joe Mixon,RB,Team Awesome 🌪️ - L,30.0,321,72,,0,,,
+Skyler Bell,WR,Tush Push,24.0,320,103,0.0,4,109,-6,
+Elijah Sarratt,WR,Chef BoyarBee,23.0,285,104,2.3,1,,,
+Aaron Rodgers,QB,HaNacua Matata,42.0,280,52,18.07,10,19,33,scores more than he costs
+Dohnte Meyers,WR,HaNacua Matata,26.0,278,105,4.89,12,86,19,scores more than he costs
+Evan Engram,TE,Tush Push,32.0,277,41,5.91,12,33,8,scores more than he costs
+Elijah Arroyo,TE,bbaudler,23.0,270,42,0.53,6,45,-3,
+Joe Flacco,QB,GoFish!,41.0,234,53,0.23,4,43,10,scores more than he costs
+Savion Williams,WR,Monstars,25.0,222,106,6.17,7,79,27,scores more than he costs
+Bryce Lance,WR,Kalamazaddies,24.0,209,107,1.73,12,105,2,
+CJ Daniels,WR,Alaskan Bull Worms,24.0,196,108,0.53,6,108,0,
+Kendre Miller,RB,Uptown Sillynannies,24.0,185,73,5.77,7,54,19,scores more than he costs
+Deion Burks,WR,Kalamazaddies,23.0,179,109,1.4,12,107,2,
+Zonovan Knight,RB,Uptown Sillynannies,25.0,169,74,3.45,11,65,9,scores more than he costs
+Tyquan Thornton,WR,GoFish!,26.0,168,110,11.22,4,33,77,scores more than he costs
+Trevor Etienne,RB,Monstars,22.0,157,75,1.31,8,68,7,
+Brenen Thompson,WR,Monstars,23.0,152,111,1.15,2,,,
+Xavier Legette,WR,chifsu,25.0,141,112,1.68,5,106,6,
+Noah Gray,TE,Uptown Sillynannies,27.0,130,43,5.62,12,34,9,scores more than he costs
+Andrei Iosivas,WR,HaNacua Matata,27.0,122,113,4.88,4,87,26,scores more than he costs
+Tanner Koziol,TE,HaNacua Matata,22.0,117,44,1.39,10,42,2,
+Jalen Royals,WR,chifsu,23.0,117,114,1.98,11,104,10,scores more than he costs
+Jauan Jennings,WR,Kalamazaddies,29.0,111,115,2.3,8,102,13,scores more than he costs
+Garrett Nussmeier,QB,JJ McCarthy Truther,24.0,93,54,,0,,,
+Gavin Bartholomew,TE,JJ McCarthy Truther,23.0,91,45,2.79,12,39,6,
+Quinn Ewers,QB,chifsu,23.0,91,55,0.16,2,,,
+Jalen Nailor,WR,Uptown Sillynannies,27.0,88,116,3.25,11,98,18,scores more than he costs
+DJ Giddens,RB,chifsu,23.0,82,76,1.77,4,67,9,scores more than he costs
+Jordan James,RB,Uptown Sillynannies,22.0,77,77,0.6,10,71,6,
+Justin Joly,TE,Kalamazaddies,22.0,75,46,0.0,1,,,
+Ben Sinnott,TE,GoFish!,24.0,74,47,2.02,12,41,6,
+Kendrick Bourne,WR,Chef BoyarBee,31.0,59,117,6.54,8,76,41,scores more than he costs
+Tanner McKee,QB,Monstars,26.0,47,56,11.37,3,,,
+Carson Wentz,QB,Monstars,33.0,38,57,7.48,4,40,17,scores more than he costs
 Max Hurleman,WR,HaNacua Matata,25.0,,,8.57,3,,,
 Brandin Cooks,WR,Uptown Sillynannies,33.0,,,3.36,5,97,,
 Cody White,WR,chifsu,28.0,,,3.53,12,95,,
