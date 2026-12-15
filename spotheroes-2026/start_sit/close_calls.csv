@@ -1,6 +1,6 @@
 week,group,player,is_pick
-14,QB,Josh Allen,true
-14,QB,C.J. Stroud,false
-14,WR,DJ Moore,false
-14,WR,Khalil Shakir,true
-14,WR,Jakobi Meyers,false
+15,QB,Josh Allen,true
+15,QB,C.J. Stroud,false
+15,WR,DJ Moore,true
+15,WR,Khalil Shakir,false
+15,WR,Jakobi Meyers,false
