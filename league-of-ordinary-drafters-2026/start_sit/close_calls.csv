@@ -1,13 +1,15 @@
 week,group,player,is_pick
-15,QB,Kyle McCord,true
-15,QB,Daniel Jones,false
-15,RB,Audric Estime,true
 15,RB,J.K. Dobbins,false
+15,RB,Audric Estime,true
 15,WR,Malachi Fields,false
-15,WR,Elic Ayomanor,false
+15,WR,Keon Coleman,false
 15,WR,Darius Cooper,true
 15,TE,Mike Gesicki,true
 15,TE,Kenyon Sadiq,false
+15,TE,Gunnar Helm,false
+15,FLEX,Xavier Worthy,true
 15,FLEX,Keon Coleman,false
-15,FLEX,Elic Ayomanor,false
-15,FLEX,Darius Cooper,true
+15,FLEX,Kenyon Sadiq,false
+15,FLEX,Darius Cooper,false
+15,SUPER_FLEX,Kyle McCord,true
+15,SUPER_FLEX,Daniel Jones,false

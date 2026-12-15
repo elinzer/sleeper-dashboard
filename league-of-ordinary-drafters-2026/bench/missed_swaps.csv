@@ -2,6 +2,7 @@ week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,st
 11,Jack Bech,WR,22.8,5.42,Ryan Flournoy,WR,2.1,9.99,20.7,,,uncertain
 4,Keon Coleman,WR,23.6,4.82,TreVeyon Henderson,FLEX,4.2,9.6,19.4,,,uncertain
 10,Ryan Flournoy,WR,19.1,8.95,J.K. Dobbins,FLEX,0.0,,19.1,,did not play,uncertain
+14,Gunnar Helm,TE,18.3,9.28,Darius Cooper,FLEX,2.2,5.22,16.1,,,snapshot
 8,Gunnar Helm,TE,17.1,8.08,Keon Coleman,SUPER_FLEX,1.4,8.27,15.7,,,uncertain
 10,Malik Washington,WR,15.36,9.42,J.K. Dobbins,FLEX,0.0,,15.36,,did not play,uncertain
 2,TreVeyon Henderson,RB,13.6,9.54,Mike Gesicki,SUPER_FLEX,0.0,6.99,13.6,,,uncertain
@@ -17,6 +18,8 @@ week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,st
 8,Kyle Williams,WR,11.3,8.64,Keon Coleman,SUPER_FLEX,1.4,8.27,9.9,,,uncertain
 10,Isaac TeSlaa,WR,9.9,4.11,J.K. Dobbins,FLEX,0.0,,9.9,,did not play,uncertain
 11,Kayshon Boutte,WR,12.0,6.77,Ryan Flournoy,WR,2.1,9.99,9.9,,,uncertain
+14,Josh Cameron,WR,9.9,9.41,Xavier Worthy,WR,0.0,6.74,9.9,,,snapshot
+14,J.K. Dobbins,RB,10.7,1.05,Audric Estime,RB,0.8,9.0,9.9,,,snapshot
 11,Xavier Worthy,WR,11.8,6.81,Ryan Flournoy,WR,2.1,9.99,9.7,,,uncertain
 4,Isaac TeSlaa,WR,13.5,4.45,TreVeyon Henderson,FLEX,4.2,9.6,9.3,,,uncertain
 10,Jahan Dotson,WR,9.3,6.85,J.K. Dobbins,FLEX,0.0,,9.3,,did not play,uncertain
@@ -26,6 +29,7 @@ week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,st
 6,George Holani,RB,8.0,6.03,Josh Cameron,FLEX,0.0,3.52,8.0,,,uncertain
 9,Chris Rodriguez Jr.,RB,11.2,5.89,J.K. Dobbins,RB,3.2,9.66,8.0,,,uncertain
 11,Darius Cooper,WR,9.9,3.7,Ryan Flournoy,WR,2.1,9.99,7.8,,,uncertain
+14,Jack Bech,WR,7.4,6.06,Xavier Worthy,WR,0.0,6.74,7.4,,,snapshot
 2,Ryan Flournoy,WR,7.3,7.74,Mike Gesicki,SUPER_FLEX,0.0,6.99,7.3,,,uncertain
 13,Isaac TeSlaa,WR,10.8,3.52,Josh Cameron,FLEX,3.5,8.42,7.3,,,uncertain
 5,Ryan Flournoy,WR,12.0,8.33,TreVeyon Henderson,FLEX,4.8,10.93,7.2,,,uncertain
@@ -59,6 +63,7 @@ week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,st
 3,Rhamondre Stevenson,RB,6.8,10.75,TreVeyon Henderson,RB,3.9,12.63,2.9,,,uncertain
 5,Josh Cameron,WR,7.3,3.37,TreVeyon Henderson,FLEX,4.8,10.93,2.5,,,uncertain
 8,Darius Cooper,WR,3.9,7.95,Keon Coleman,SUPER_FLEX,1.4,8.27,2.5,,,uncertain
+14,Keon Coleman,WR,2.5,7.73,Xavier Worthy,WR,0.0,6.74,2.5,,,snapshot
 8,Davis Allen,TE,3.8,3.88,Keon Coleman,SUPER_FLEX,1.4,8.27,2.4,,,uncertain
 10,Mike Gesicki,TE,2.4,11.32,J.K. Dobbins,FLEX,0.0,,2.4,,did not play,uncertain
 12,Darius Cooper,WR,2.4,2.94,Xavier Worthy,SUPER_FLEX,0.0,5.02,2.4,,,uncertain
@@ -75,6 +80,7 @@ week,bench_player,bench_pos,bench_points,bench_projected,starter,starter_slot,st
 11,Gunnar Helm,TE,4.4,9.59,Kyle McCord,SUPER_FLEX,2.98,11.49,1.42,,,uncertain
 2,Chris Rodriguez Jr.,RB,1.3,6.58,Mike Gesicki,SUPER_FLEX,0.0,6.99,1.3,,,uncertain
 6,Elic Ayomanor,WR,1.3,6.09,Josh Cameron,FLEX,0.0,3.52,1.3,,,uncertain
+14,Isaac TeSlaa,WR,1.2,6.46,Xavier Worthy,WR,0.0,6.74,1.2,,,snapshot
 11,Daniel Jones,QB,4.06,,Kyle McCord,SUPER_FLEX,2.98,11.49,1.08,,,uncertain
 7,Daniel Jones,QB,3.62,11.41,Darius Cooper,SUPER_FLEX,2.7,9.58,0.92,,,uncertain
 7,George Holani,RB,3.3,7.12,Darius Cooper,SUPER_FLEX,2.7,9.58,0.6,,,uncertain
