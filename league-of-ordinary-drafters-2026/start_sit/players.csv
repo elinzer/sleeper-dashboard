@@ -1,32 +1,32 @@
 id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sleeper_proj,available,locked,actual
-9504,WR,Kayshon Boutte,"",7.5,13.5,3.5,6.8,1.06,22.0,1.98,true,false,0.0
-11579,RB,Audric Estime,Starting now,6.4,4.5,2.1,9.9,0.83,18.5,6.14,true,false,0.0
-5870,QB,Daniel Jones,"",9.5,7.9,7.6,11.7,1.11,19.0,,true,false,0.0
-11565,QB,J.J. McCarthy,Starting now,13.1,15.6,10.2,18.0,0.89,22.2,15.78,true,false,0.0
-4993,TE,Mike Gesicki,Starting now,9.2,4.1,2.7,14.5,0.97,29.2,9.65,true,false,0.0
-12499,WR,Elic Ayomanor,Starting now,6.8,9.7,3.2,8.9,0.98,24.0,8.43,true,false,0.0
-12502,TE,Gunnar Helm,Starting now,6.4,8.4,4.0,8.3,0.95,24.0,8.18,true,false,0.0
-13404,QB,Garrett Nussmeier,"",,,,,0.97,24.0,,true,false,0.0
-13285,WR,Malachi Fields,"",7.4,9.5,4.0,9.2,0.94,22.2,7.1,true,false,0.0
+9504,WR,Kayshon Boutte,"Out, Game started",7.5,13.5,3.5,6.8,1.06,22.0,,false,true,0.0
+11579,RB,Audric Estime,"Starting now, Game started",6.4,4.5,2.1,9.9,0.83,18.5,6.16,true,true,21.3
+5870,QB,Daniel Jones,Game started,9.5,7.9,7.6,11.7,1.11,19.0,,true,true,0.0
+11565,QB,J.J. McCarthy,"Starting now, Game started",13.1,15.6,10.2,18.0,0.89,21.5,15.52,true,true,10.52
+4993,TE,Mike Gesicki,"Starting now, Game started",9.2,4.1,2.7,14.5,0.97,30.0,9.84,true,true,0.0
+12499,WR,Elic Ayomanor,"Starting now, Game started",6.8,9.7,3.2,8.9,0.98,24.5,8.47,true,true,19.0
+12502,TE,Gunnar Helm,"Starting now, Game started",6.4,8.4,4.0,8.3,0.95,24.5,8.27,true,true,17.6
+13404,QB,Garrett Nussmeier,"",,,,,0.97,23.5,,true,false,0.0
+13285,WR,Malachi Fields,Game started,7.4,9.5,4.0,9.2,0.94,21.5,7.02,true,true,1.5
 11637,WR,Keon Coleman,Game started,6.6,2.1,1.9,8.8,0.96,29.8,6.79,true,true,11.3
-11783,WR,Ryan Flournoy,"",8.6,3.1,4.2,12.0,0.85,24.0,6.84,true,false,0.0
-6806,RB,J.K. Dobbins,Starting now,6.7,4.6,3.4,9.5,0.95,18.5,5.11,true,false,0.0
+11783,WR,Ryan Flournoy,Game started,8.6,3.1,4.2,12.0,0.85,23.5,6.9,true,true,2.0
+6806,RB,J.K. Dobbins,"Starting now, Game started",6.7,4.6,3.4,9.5,0.95,18.5,5.18,true,true,6.6
 5854,QB,Drew Lock,"IR, Game started",19.1,20.5,14.7,21.6,1.19,26.0,,false,true,0.0
-13330,TE,Kenyon Sadiq,"",6.5,5.6,2.1,7.5,1.19,24.0,5.42,true,false,0.0
-11792,K,Will Reichard,Starting now,8.2,6.3,6.0,12.0,0.49,25.0,9.92,true,false,0.0
-11624,WR,Xavier Worthy,Starting now,6.7,2.8,4.0,11.0,1.13,24.0,4.32,true,false,0.0
-13405,RB,Kaytron Allen,"",1.7,3.5,0.0,2.6,1.21,15.5,6.01,true,false,0.0
-9508,RB,Tyjae Spears,IR,4.4,5.1,1.7,6.7,1.0,24.0,,false,false,0.0
-12472,RB,Raheim Sanders,Starting now,5.8,8.0,1.9,6.5,0.94,19.2,10.65,true,false,0.0
-11729,RB,Sione Vaki,Out,3.9,5.4,2.7,5.5,0.83,20.5,,false,false,0.0
-12494,QB,Kyle McCord,"",12.1,14.9,11.8,12.8,0.91,15.5,,true,false,0.0
-12484,WR,Jayden Higgins,IR,,,,,1.06,22.0,,false,false,0.0
-11610,WR,Malik Washington,IR,9.2,8.6,6.4,12.1,1.07,15.5,,false,false,0.0
-10222,WR,Jayden Reed,IR,3.2,3.2,,,0.93,29.0,,false,false,0.0
+13330,TE,Kenyon Sadiq,Game started,6.5,5.6,2.1,7.5,1.19,24.0,5.42,true,true,8.3
+11792,K,Will Reichard,Starting now,8.2,6.3,6.0,12.0,0.49,25.0,9.82,true,false,0.0
+11624,WR,Xavier Worthy,Starting now,6.7,2.8,4.0,11.0,1.13,23.5,4.32,true,false,0.0
+13405,RB,Kaytron Allen,Game started,1.7,3.5,0.0,2.6,1.21,16.0,6.07,true,true,0.7
+9508,RB,Tyjae Spears,"IR, Game started",4.4,5.1,1.7,6.7,1.0,24.5,,false,true,0.0
+12472,RB,Raheim Sanders,"Starting now, Game started",5.8,8.0,1.9,6.5,0.94,19.0,10.49,true,true,12.2
+11729,RB,Sione Vaki,Out,3.9,5.4,2.7,5.5,0.83,21.5,,false,false,0.0
+12494,QB,Kyle McCord,Game started,12.1,14.9,11.8,12.8,0.91,16.0,,true,true,0.0
+12484,WR,Jayden Higgins,"IR, Game started",,,,,1.06,22.0,,false,true,0.0
+11610,WR,Malik Washington,"IR, Game started",9.2,8.6,6.4,12.1,1.07,16.0,,false,true,0.0
+10222,WR,Jayden Reed,"IR, Game started",3.2,3.2,,,0.93,29.5,,false,true,0.0
 11647,RB,Kimani Vidal,"Out, Game started",5.6,5.9,3.2,7.2,0.85,20.5,,false,true,0.0
-12535,WR,Isaac TeSlaa,"",4.1,4.0,0.0,9.6,0.83,20.5,3.06,true,false,0.0
-CLE,DEF,Cleveland Browns,Starting now,14.3,18.3,12.2,19.8,1.13,19.2,9.11,true,false,0.0
-12483,WR,Jack Bech,Questionable,5.8,10.5,1.3,7.4,0.86,19.5,4.7,true,false,0.0
-13394,WR,Josh Cameron,"",6.2,8.1,1.6,9.9,1.02,18.5,4.32,true,false,0.0
+12535,WR,Isaac TeSlaa,"",4.1,4.0,0.0,9.6,0.83,21.5,3.14,true,false,0.0
+CLE,DEF,Cleveland Browns,"Starting now, Game started",14.3,18.3,12.2,19.8,1.13,19.0,9.1,true,true,10.0
+12483,WR,Jack Bech,"Out, Game started",5.8,10.5,1.3,7.4,0.86,19.0,,false,true,0.0
+13394,WR,Josh Cameron,Game started,6.2,8.1,1.6,9.9,1.02,18.5,4.52,true,true,4.5
 13150,WR,Darius Cooper,"Out, Game started",6.3,5.2,2.2,10.6,0.7,14.5,,false,true,0.0
-13346,WR,Denzel Boston,Questionable,9.3,2.9,3.1,13.7,1.04,19.2,9.97,true,false,0.0
+13346,WR,Denzel Boston,Game started,9.3,2.9,3.1,13.7,1.04,19.0,9.87,true,true,2.6

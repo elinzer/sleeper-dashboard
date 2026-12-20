@@ -1,16 +1,3 @@
 week,group,player,is_pick
-15,RB,J.K. Dobbins,false
-15,RB,Audric Estime,true
-15,RB,Raheim Sanders,false
-15,WR,Kayshon Boutte,false
-15,WR,Elic Ayomanor,false
 15,WR,Xavier Worthy,true
-15,TE,Mike Gesicki,true
-15,TE,Kenyon Sadiq,false
-15,TE,Gunnar Helm,false
-15,FLEX,Malachi Fields,false
-15,FLEX,Elic Ayomanor,false
-15,FLEX,Xavier Worthy,true
-15,FLEX,Gunnar Helm,false
-15,SUPER_FLEX,Kyle McCord,true
-15,SUPER_FLEX,Daniel Jones,false
+15,WR,Isaac TeSlaa,false
