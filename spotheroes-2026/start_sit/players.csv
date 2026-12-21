@@ -4,7 +4,7 @@ id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sle
 8134,WR,Khalil Shakir,"Starting now, Game started",11.2,15.9,7.5,13.4,0.96,29.8,10.88,true,true,25.0
 9509,RB,Bijan Robinson,"Starting now, Questionable, Game started",19.1,18.3,14.2,26.3,0.89,19.0,17.76,true,true,10.5
 9758,QB,C.J. Stroud,Game started,19.7,16.9,14.5,23.1,0.91,22.0,16.62,true,true,9.9
-5844,TE,T.J. Hockenson,Game started,11.3,13.0,7.0,14.2,1.44,25.5,11.65,true,true,15.2
+5844,TE,T.J. Hockenson,Game started,11.3,13.0,7.0,14.2,1.44,25.5,11.83,true,true,15.2
 5947,WR,Jakobi Meyers,Game started,11.4,17.7,6.3,13.3,1.03,18.5,8.63,true,true,0.0
 10213,WR,Tre Tucker,Game started,10.9,10.0,4.7,19.7,0.85,19.0,9.26,true,true,9.5
 12495,RB,Ollie Gordon II,"Out, Game started",10.6,10.9,6.6,15.9,1.21,16.0,,false,true,0.0
@@ -13,4 +13,4 @@ id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sle
 8131,TE,Isaiah Likely,"Starting now, Game started",15.5,14.1,4.5,23.9,1.03,21.5,13.02,true,true,4.0
 12527,RB,Ashton Jeanty,"Starting now, Game started",15.7,18.1,10.4,18.6,1.0,19.0,13.49,true,true,21.5
 4983,WR,DJ Moore,"Starting now, Game started",11.9,10.0,5.0,19.2,0.96,29.8,13.96,true,true,29.3
-MIN,DEF,Minnesota Vikings,"Starting now, Game started",11.0,11.3,7.0,17.0,0.45,25.5,6.95,true,true,1.0
+MIN,DEF,Minnesota Vikings,"Starting now, Game started",11.0,11.3,7.0,17.0,0.45,25.5,7.05,true,true,1.0
