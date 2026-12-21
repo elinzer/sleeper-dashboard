@@ -6,7 +6,7 @@ id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sle
 4993,TE,Mike Gesicki,"Starting now, Game started",9.2,4.1,2.7,14.5,0.97,30.0,9.84,true,true,0.0
 12499,WR,Elic Ayomanor,"Starting now, Game started",6.8,9.7,3.2,8.9,0.98,24.5,8.47,true,true,19.0
 12502,TE,Gunnar Helm,"Starting now, Game started",6.4,8.4,4.0,8.3,0.95,24.5,8.27,true,true,17.6
-13404,QB,Garrett Nussmeier,"",,,,,0.97,24.0,,true,false,0.0
+13404,QB,Garrett Nussmeier,"",,,,,0.97,23.5,,true,false,0.0
 13285,WR,Malachi Fields,Game started,7.4,9.5,4.0,9.2,0.94,21.5,7.02,true,true,1.5
 11637,WR,Keon Coleman,Game started,6.6,2.1,1.9,8.8,0.96,29.8,6.79,true,true,11.3
 11783,WR,Ryan Flournoy,Game started,8.6,3.1,4.2,12.0,0.85,23.5,6.9,true,true,8.2
@@ -14,7 +14,7 @@ id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sle
 5854,QB,Drew Lock,"IR, Game started",19.1,20.5,14.7,21.6,1.19,26.0,,false,true,0.0
 13330,TE,Kenyon Sadiq,Game started,6.5,5.6,2.1,7.5,1.19,24.0,5.42,true,true,16.8
 11792,K,Will Reichard,"Starting now, Game started",8.2,6.3,6.0,12.0,0.49,25.5,9.97,true,true,6.0
-11624,WR,Xavier Worthy,Starting now,6.7,2.8,4.0,11.0,1.13,24.0,4.32,true,false,0.0
+11624,WR,Xavier Worthy,Starting now,6.7,2.8,4.0,11.0,1.13,23.5,4.3,true,false,0.0
 13405,RB,Kaytron Allen,Game started,1.7,3.5,0.0,2.6,1.21,16.0,6.07,true,true,0.7
 9508,RB,Tyjae Spears,"IR, Game started",4.4,5.1,1.7,6.7,1.0,24.5,,false,true,0.0
 12472,RB,Raheim Sanders,"Starting now, Game started",5.8,8.0,1.9,6.5,0.94,19.0,10.49,true,true,12.2
