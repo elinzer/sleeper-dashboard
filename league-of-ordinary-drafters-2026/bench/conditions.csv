@@ -1,14 +1,14 @@
 condition,known_before_kickoff,share_of_all_choices,choices_with_data,share_of_missed_choices,missed_choices_with_data,difference_pts
-Bench player had the higher snap share that week,no (after the fact),36.2,138,43.5,62,7.3
-Bench player had the higher snap share the week before,yes,32.0,103,39.0,41,7.0
-Bench player had the higher projection,yes,37.0,138,41.9,62,5.0
-Bench player had more rest days,yes,15.2,138,19.4,62,4.1
-Bench player's team favored by more,yes,39.9,138,43.5,62,3.7
-Bench player had the easier matchup (opponent allows more to the position),yes,19.7,127,22.8,57,3.1
-Starter listed questionable or doubtful,yes,8.0,138,8.1,62,0.1
+Bench player had the higher snap share the week before,yes,33.6,107,41.9,43,8.2
+Bench player had the higher snap share that week,no (after the fact),37.3,142,44.6,65,7.3
+Bench player had the higher projection,yes,38.2,144,44.6,65,6.4
+Bench player had more rest days,yes,15.3,144,20.0,65,4.7
+Bench player's team favored by more,yes,38.2,144,41.5,65,3.3
+Bench player had the easier matchup (opponent allows more to the position),yes,18.8,133,21.7,60,2.9
+Starter listed questionable or doubtful,yes,7.6,144,7.7,65,0.1
 Starter's game cold (under 40°F) or windy (15+ mph),yes,0.0,34,0.0,13,0.0
-Starter did not play or was ruled out,no (after the fact),0.0,138,0.0,62,0.0
-Starter's snaps dropped sharply (possibly left hurt),no (after the fact),0.0,138,0.0,62,0.0
-"Starter's game outdoors, bench player's indoors",yes,27.5,138,22.6,62,-5.0
-Bench player's game had the higher over/under,yes,50.7,138,43.5,62,-7.2
-"Bench player at home, starter away",yes,25.4,138,14.5,62,-10.8
+Starter did not play or was ruled out,no (after the fact),0.0,144,0.0,65,0.0
+Starter's snaps dropped sharply (possibly left hurt),no (after the fact),0.0,144,0.0,65,0.0
+"Starter's game outdoors, bench player's indoors",yes,29.9,144,24.6,65,-5.2
+Bench player's game had the higher over/under,yes,52.8,144,46.2,65,-6.6
+"Bench player at home, starter away",yes,24.3,144,13.8,65,-10.5

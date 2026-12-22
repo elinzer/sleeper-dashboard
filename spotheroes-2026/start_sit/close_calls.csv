@@ -1,7 +1,7 @@
 week,group,player,is_pick
 16,WR,DJ Moore,true
-16,WR,Khalil Shakir,false
 16,WR,Tre Tucker,false
-16,FLEX,Jakobi Meyers,true
+16,WR,Jakobi Meyers,false
+16,FLEX,Khalil Shakir,true
 16,FLEX,T.J. Hockenson,false
-16,FLEX,Khalil Shakir,false
+16,FLEX,Tre Tucker,false

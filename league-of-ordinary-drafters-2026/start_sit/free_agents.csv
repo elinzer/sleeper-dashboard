@@ -1,7 +1,5 @@
 group,player,position,season_avg,last_3,matchup,team_total
-RB,Chris Rodriguez Jr.,RB,7.1,10.0,,28.5
-WR,Mack Hollins,WR,9.2,8.3,,19.0
-FLEX,Mack Hollins,WR,9.2,8.3,,19.0
-FLEX,Kalif Raymond,WR,7.4,7.8,,26.5
-FLEX,Chris Rodriguez Jr.,RB,7.1,10.0,,28.5
-SUPER_FLEX,Marcus Mariota,QB,12.3,8.2,,17.2
+WR,Mack Hollins,WR,9.1,6.9,0.91,19.5
+FLEX,Mack Hollins,WR,9.1,6.9,0.91,19.5
+FLEX,Jahan Dotson,WR,7.7,9.7,0.97,19.8
+FLEX,Kalif Raymond,WR,7.4,8.6,1.04,26.5

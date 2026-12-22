@@ -1,16 +1,17 @@
 week,group,player,is_pick
-16,RB,J.K. Dobbins,true
-16,RB,Audric Estime,false
+16,RB,Audric Estime,true
+16,RB,J.K. Dobbins,false
 16,RB,Raheim Sanders,false
 16,WR,Ryan Flournoy,true
-16,WR,Xavier Worthy,false
+16,WR,Malachi Fields,false
 16,WR,Keon Coleman,false
 16,TE,Mike Gesicki,true
 16,TE,Kenyon Sadiq,false
-16,TE,Gunnar Helm,false
-16,FLEX,Elic Ayomanor,true
+16,FLEX,Gunnar Helm,true
+16,FLEX,Kenyon Sadiq,false
+16,FLEX,Malachi Fields,false
+16,FLEX,J.K. Dobbins,false
+16,FLEX,Raheim Sanders,false
 16,FLEX,Xavier Worthy,false
-16,FLEX,Keon Coleman,false
-16,FLEX,Gunnar Helm,false
 16,SUPER_FLEX,Kyle McCord,true
 16,SUPER_FLEX,Daniel Jones,false
