@@ -1,32 +1,32 @@
 id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sleeper_proj,available,locked,actual
-9504,WR,Kayshon Boutte,Out,7.5,13.5,3.5,6.8,1.22,21.8,2.52,false,false,0.0
-11579,RB,Audric Estime,Starting now,8.5,10.9,2.1,12.6,1.06,25.5,7.77,true,false,0.0
-5870,QB,Daniel Jones,"",9.5,7.9,7.6,11.7,0.83,19.8,11.85,true,false,0.0
+9504,WR,Kayshon Boutte,"",7.5,13.5,3.5,6.8,1.22,21.8,2.52,true,false,0.0
+11579,RB,Audric Estime,Starting now,8.5,10.9,2.1,12.6,1.06,25.2,7.77,true,false,0.0
+5870,QB,Daniel Jones,"",9.5,7.9,7.6,11.7,0.83,19.8,11.79,true,false,0.0
 11565,QB,J.J. McCarthy,Starting now,12.9,14.2,10.3,17.6,1.25,22.5,18.8,true,false,0.0
 4993,TE,Mike Gesicki,Starting now,8.5,3.2,2.6,14.4,0.98,30.2,9.16,true,false,0.0
 12499,WR,Elic Ayomanor,Starting now,7.6,12.4,3.8,10.0,1.11,24.5,10.47,true,false,0.0
 12502,TE,Gunnar Helm,Starting now,7.2,12.0,4.1,8.7,1.2,24.5,9.4,true,false,0.0
-13404,QB,Garrett Nussmeier,Out,,,,,0.99,21.8,,false,false,0.0
+13404,QB,Garrett Nussmeier,"",,,,,0.99,21.8,,true,false,0.0
 13285,WR,Malachi Fields,"",7.0,2.0,3.9,8.6,1.11,22.5,8.34,true,false,0.0
 11637,WR,Keon Coleman,"",7.0,4.6,2.1,11.3,0.82,27.8,6.5,true,false,0.0
 11783,WR,Ryan Flournoy,"",8.6,5.2,5.0,11.8,1.08,25.5,8.22,true,false,0.0
 6806,RB,J.K. Dobbins,Starting now,6.6,5.8,3.5,8.9,1.25,29.0,6.0,true,false,0.0
 5854,QB,Drew Lock,IR,19.1,20.5,14.7,21.6,0.88,22.0,,false,false,0.0
-13330,TE,Kenyon Sadiq,"",7.2,8.7,2.2,10.1,0.83,21.0,6.05,true,false,0.0
+8119,WR,Jahan Dotson,"",7.7,9.7,2.7,12.0,0.97,19.8,6.91,true,false,0.0
+13330,TE,Kenyon Sadiq,"",7.2,8.7,2.2,10.1,0.83,21.0,6.03,true,false,0.0
 11792,K,Will Reichard,Starting now,8.1,7.0,6.0,11.2,1.02,24.8,10.89,true,false,0.0
-11624,WR,Xavier Worthy,Starting now,6.4,3.6,2.7,10.9,1.03,21.8,5.79,true,false,0.0
-13405,RB,Kaytron Allen,"",1.7,3.8,0.0,2.4,1.2,18.5,3.96,true,false,0.0
+11624,WR,Xavier Worthy,Starting now,6.4,3.6,2.7,10.9,1.03,21.8,5.8,true,false,0.0
+13405,RB,Kaytron Allen,"",1.7,3.8,0.0,2.4,1.2,18.5,3.95,true,false,0.0
 9508,RB,Tyjae Spears,IR,4.4,5.1,1.7,6.7,1.12,24.5,,false,false,0.0
-12472,RB,Raheim Sanders,Starting now,6.5,12.1,2.1,9.1,0.9,18.8,6.24,true,false,0.0
-11729,RB,Sione Vaki,Out,3.9,5.4,2.7,5.5,0.94,28.0,2.26,false,false,0.0
+12472,RB,Raheim Sanders,Starting now,6.5,12.1,2.1,9.1,0.9,18.8,6.22,true,false,0.0
 12494,QB,Kyle McCord,"",12.1,14.9,11.8,12.8,1.03,18.5,,true,false,0.0
 12484,WR,Jayden Higgins,IR,,,,,1.22,21.8,,false,false,0.0
 11610,WR,Malik Washington,IR,9.2,8.6,6.4,12.1,1.01,18.5,,false,false,0.0
-10222,WR,Jayden Reed,IR,3.2,3.2,,,1.04,22.5,,false,false,0.0
-11647,RB,Kimani Vidal,Out,5.6,5.9,3.2,7.2,1.18,23.0,3.59,false,false,0.0
+10222,WR,Jayden Reed,IR,3.2,3.2,,,1.04,22.0,,false,false,0.0
+11647,RB,Kimani Vidal,Doubtful,5.6,5.9,3.2,7.2,1.18,23.0,3.53,true,false,0.0
 12535,WR,Isaac TeSlaa,"",3.9,4.6,0.0,8.3,0.99,28.0,4.3,true,false,0.0
 CLE,DEF,Cleveland Browns,Starting now,14.0,15.1,12.1,18.9,1.02,18.8,10.6,true,false,0.0
-12483,WR,Jack Bech,Out,5.8,10.5,1.3,7.4,1.29,27.0,6.54,false,false,0.0
+12483,WR,Jack Bech,Questionable,5.8,10.5,1.3,7.4,1.29,27.0,6.54,true,false,0.0
 13394,WR,Josh Cameron,"",6.1,6.0,2.1,9.5,1.16,29.0,6.13,true,false,0.0
-13150,WR,Darius Cooper,Out,6.3,5.2,2.2,10.6,0.98,14.8,4.8,false,false,0.0
+13150,WR,Darius Cooper,Questionable,6.3,5.2,2.2,10.6,0.98,14.8,4.8,true,false,0.0
 13346,WR,Denzel Boston,"",8.8,2.9,2.9,13.6,1.05,18.8,11.02,true,false,0.0
