@@ -1,16 +1,16 @@
 id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sleeper_proj,available,locked,actual
-11576,RB,Braelon Allen,"",11.1,12.4,6.3,16.3,1.02,21.5,10.95,true,false,0.0
-12526,WR,Tetairoa McMillan,Starting now,16.8,24.9,10.1,18.9,0.93,22.8,15.01,true,false,0.0
-11533,K,Brandon Aubrey,Starting now,8.4,6.0,5.0,10.8,0.98,25.5,9.84,true,false,0.0
+6083,K,Matt Gay,Starting now,10.1,13.3,8.0,12.8,1.25,27.2,10.17,true,false,0.0
+11576,RB,Braelon Allen,"",11.1,12.4,6.3,16.3,1.02,22.2,10.97,true,false,0.0
+12526,WR,Tetairoa McMillan,Starting now,16.8,24.9,10.1,18.9,0.93,22.8,15.13,true,false,0.0
 8134,WR,Khalil Shakir,Starting now,12.2,22.1,7.9,14.8,0.81,27.8,11.05,true,false,0.0
-9509,RB,Bijan Robinson,"Starting now, Questionable",18.5,13.0,11.9,26.1,0.9,19.8,15.9,true,false,0.0
-9758,QB,C.J. Stroud,"",19.0,12.3,14.3,22.7,1.15,21.2,16.56,true,false,0.0
-5844,TE,T.J. Hockenson,Questionable,11.6,11.9,7.3,15.2,1.39,24.8,11.77,true,false,0.0
+9509,RB,Bijan Robinson,"Starting now, Questionable",18.5,13.0,11.9,26.1,0.9,19.8,15.96,true,false,0.0
+9758,QB,C.J. Stroud,"",19.0,12.3,14.3,22.7,1.15,21.2,15.55,true,false,0.0
+5844,TE,T.J. Hockenson,Starting now,11.6,11.9,7.3,15.2,1.39,24.8,11.77,true,false,0.0
 10213,WR,Tre Tucker,"",10.8,10.9,5.3,17.1,1.3,27.2,9.95,true,false,0.0
 12495,RB,Ollie Gordon II,Questionable,10.6,10.9,6.6,15.9,1.21,18.5,8.75,true,false,0.0
 12512,RB,Quinshon Judkins,Questionable,11.6,11.7,7.5,13.2,0.89,19.2,5.44,true,false,0.0
 4984,QB,Josh Allen,Starting now,24.1,30.5,18.3,33.0,1.03,27.8,22.95,true,false,0.0
-8131,TE,Isaiah Likely,Starting now,14.7,14.1,4.1,22.8,1.43,22.5,14.42,true,false,0.0
+8131,TE,Isaiah Likely,"",14.7,14.1,4.1,22.8,1.43,22.2,14.35,true,false,0.0
 12527,RB,Ashton Jeanty,Starting now,16.1,15.9,10.5,20.8,1.0,27.2,16.31,true,false,0.0
 4983,WR,DJ Moore,Starting now,13.4,18.6,5.8,19.8,0.81,27.8,13.94,true,false,0.0
 MIN,DEF,Minnesota Vikings,Starting now,10.3,5.3,6.2,15.5,0.9,24.8,8.66,true,false,0.0
