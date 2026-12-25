@@ -1,7 +1,5 @@
 group,player,position,season_avg,last_3,matchup,team_total
-QB,Andy Dalton,QB,15.7,21.6,0.83,19.8
-QB,Kedon Slovis,QB,13.0,13.0,1.05,19.0
+QB,Andy Dalton,QB,15.7,21.6,0.83,19.2
 WR,Mack Hollins,WR,9.1,6.9,0.91,19.2
 FLEX,Mack Hollins,WR,9.1,6.9,0.91,19.2
-SUPER_FLEX,Andy Dalton,QB,15.7,21.6,0.83,19.8
-SUPER_FLEX,Kedon Slovis,QB,13.0,13.0,1.05,19.0
+SUPER_FLEX,Andy Dalton,QB,15.7,21.6,0.83,19.2
