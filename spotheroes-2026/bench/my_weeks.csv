@@ -14,3 +14,4 @@ week,actual,best_possible,left_on_bench,opponent_score,result,best_lineup_would_
 13,106.08,133.68,27.6,133.42,L,true,uncertain (today's lists)
 14,152.54,170.44,17.9,128.34,W,true,snapshot
 15,163.94,175.14,11.2,89.68,W,true,snapshot
+16,167.44,169.24,1.8,85.94,W,true,snapshot

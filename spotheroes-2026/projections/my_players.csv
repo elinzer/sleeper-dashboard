@@ -1,21 +1,22 @@
 player,position,games,beat_projection,fell_short,avg_diff,avg_projected,avg_actual,flagged_games_excluded
 Dallas Goedert,TE,1,1,0,13.77,9.93,23.7,1
-Khalil Shakir,WR,9,7,2,4.77,9.68,14.44,0
+Braelon Allen,RB,1,1,0,9.03,10.97,20.0,0
+Khalil Shakir,WR,10,8,2,5.41,9.82,15.23,0
 Jakobi Meyers,WR,3,2,1,4.2,9.5,13.7,0
-Minnesota Vikings,DEF,14,9,5,2.66,7.63,10.29,0
-Isaiah Likely,TE,14,8,6,2.34,12.32,14.66,0
+Isaiah Likely,TE,15,9,6,2.71,12.48,15.19,0
+Tetairoa McMillan,WR,15,9,6,2.51,14.63,17.14,0
+Minnesota Vikings,DEF,15,9,6,2.37,7.69,10.07,0
 Michael Mayer,TE,2,1,1,2.33,6.37,8.7,0
-Tetairoa McMillan,WR,14,8,6,2.22,14.6,16.81,0
-DJ Moore,WR,11,7,4,2.01,12.58,14.58,1
-T.J. Hockenson,TE,7,5,2,1.88,10.8,12.67,0
-Josh Allen,QB,14,7,7,1.82,22.25,24.08,0
-Ashton Jeanty,RB,14,7,7,1.77,14.33,16.1,0
-C.J. Stroud,QB,8,4,4,1.41,18.13,19.54,0
-Matt Gay,K,2,1,1,1.32,9.18,10.5,0
-Ollie Gordon II,RB,8,5,3,1.04,12.32,13.36,1
-Tre Tucker,WR,12,4,8,1.01,9.25,10.27,0
+Ashton Jeanty,RB,15,8,7,2.22,14.46,16.67,0
+Josh Allen,QB,15,8,7,1.91,22.3,24.21,0
+DJ Moore,WR,12,7,5,1.76,12.69,14.45,1
+Ollie Gordon II,RB,9,6,3,1.62,11.91,13.52,1
+T.J. Hockenson,TE,8,5,3,1.23,10.91,12.14,0
+C.J. Stroud,QB,9,4,5,1.09,17.84,18.93,0
+Matt Gay,K,3,1,2,0.82,9.51,10.33,0
 Houston Texans,DEF,4,2,2,0.77,8.48,9.25,0
-Quinshon Judkins,RB,11,3,8,0.22,11.34,11.56,0
+Tre Tucker,WR,13,4,9,0.31,9.31,9.62,0
+Quinshon Judkins,RB,12,3,9,0.17,10.85,11.02,0
 Rashod Bateman,WR,4,1,3,-0.48,7.68,7.2,1
 Evan McPherson,K,3,1,2,-0.49,8.16,7.67,0
 Brandon Aubrey,K,7,3,4,-0.64,9.21,8.57,0
