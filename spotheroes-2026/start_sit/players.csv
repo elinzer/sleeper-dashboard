@@ -1,16 +1,16 @@
 id,position,player,status,season_avg,last_3,floor,ceiling,matchup,team_total,sleeper_proj,available,locked,actual
-6083,K,Matt Gay,Starting now,10.1,12.3,8.0,12.5,1.12,26.2,10.01,true,false,0.0
-11576,RB,Braelon Allen,"",11.7,16.3,7.0,18.5,0.9,17.0,9.33,true,false,0.0
-12526,WR,Tetairoa McMillan,Starting now,17.1,24.6,10.7,20.4,0.72,21.0,14.76,true,false,0.0
-8134,WR,Khalil Shakir,Starting now,12.9,22.9,8.2,17.6,0.95,29.5,12.0,true,false,0.0
-9509,RB,Bijan Robinson,Starting now,18.5,13.0,11.9,26.1,1.26,21.5,18.01,true,false,0.0
-9758,QB,C.J. Stroud,"",18.7,12.7,14.2,22.3,0.87,19.0,14.79,true,false,0.0
-5844,TE,T.J. Hockenson,"",11.4,11.1,7.6,14.8,1.02,21.5,11.05,true,false,0.0
-10213,WR,Tre Tucker,"",10.2,10.3,4.0,14.6,1.01,26.2,9.21,true,false,0.0
-12495,RB,Ollie Gordon II,Questionable,11.0,12.9,6.9,15.5,1.06,14.0,10.44,true,false,0.0
-12512,RB,Quinshon Judkins,"",11.0,8.0,7.0,11.8,1.05,23.8,10.32,true,false,0.0
-4984,QB,Josh Allen,Starting now,24.2,31.6,18.4,32.5,1.09,29.5,24.27,true,false,0.0
-8131,TE,Isaiah Likely,Starting now,15.2,15.4,4.2,23.2,0.95,25.5,14.65,true,false,0.0
-12527,RB,Ashton Jeanty,Starting now,16.7,19.6,10.6,21.6,1.11,26.2,15.35,true,false,0.0
-4983,WR,DJ Moore,"Starting now, Questionable",13.3,20.4,6.6,19.4,0.95,29.5,14.4,true,false,0.0
-MIN,DEF,Minnesota Vikings,Starting now,10.1,6.3,6.5,14.0,0.91,21.5,8.36,true,false,0.0
+6083,K,Matt Gay,Starting now,10.1,12.3,8.0,12.5,1.12,26.0,10.01,true,false,0.0
+11576,RB,Braelon Allen,"",11.7,16.3,7.0,18.5,0.9,17.5,9.37,true,false,0.0
+12526,WR,Tetairoa McMillan,Starting now,17.1,24.6,10.7,20.4,0.72,21.0,14.69,true,false,0.0
+8134,WR,Khalil Shakir,Starting now,12.9,22.9,8.2,17.6,0.95,30.0,12.33,true,false,0.0
+9509,RB,Bijan Robinson,Starting now,18.5,13.0,11.9,26.1,1.26,21.5,18.08,true,false,0.0
+9758,QB,C.J. Stroud,"",18.7,12.7,14.2,22.3,0.87,18.5,14.79,true,false,0.0
+5844,TE,T.J. Hockenson,"",11.4,11.1,7.6,14.8,1.02,21.0,11.0,true,false,0.0
+10213,WR,Tre Tucker,"",10.2,10.3,4.0,14.6,1.01,26.0,9.21,true,false,0.0
+12495,RB,Ollie Gordon II,Questionable,11.0,12.9,6.9,15.5,1.06,13.5,10.27,true,false,0.0
+12512,RB,Quinshon Judkins,"",11.0,8.0,7.0,11.8,1.05,24.0,10.38,true,false,0.0
+4984,QB,Josh Allen,Starting now,24.2,31.6,18.4,32.5,1.09,30.0,24.53,true,false,0.0
+8131,TE,Isaiah Likely,Starting now,15.2,15.4,4.2,23.2,0.95,25.2,14.5,true,false,0.0
+12527,RB,Ashton Jeanty,Starting now,16.7,19.6,10.6,21.6,1.11,26.0,15.35,true,false,0.0
+4983,WR,DJ Moore,"Starting now, Questionable",13.3,20.4,6.6,19.4,0.95,30.0,14.47,true,false,0.0
+MIN,DEF,Minnesota Vikings,Starting now,10.1,6.3,6.5,14.0,0.91,21.0,8.35,true,false,0.0
