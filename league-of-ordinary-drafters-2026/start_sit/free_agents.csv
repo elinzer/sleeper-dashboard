@@ -1,8 +1,7 @@
 group,player,position,season_avg,last_3,matchup,team_total
 QB,Andy Dalton,QB,15.7,21.6,0.99,21.5
-QB,Kedon Slovis,QB,13.0,13.0,1.22,21.0
 WR,Mack Hollins,WR,8.3,3.9,0.85,18.0
 FLEX,Mack Hollins,WR,8.3,3.9,0.85,18.0
 SUPER_FLEX,Andy Dalton,QB,15.7,21.6,0.99,21.5
-SUPER_FLEX,Kedon Slovis,QB,13.0,13.0,1.22,21.0
 SUPER_FLEX,Marcus Mariota,QB,10.4,6.7,0.9,18.5
+SUPER_FLEX,Case Keenum,QB,9.7,9.7,1.23,27.2
